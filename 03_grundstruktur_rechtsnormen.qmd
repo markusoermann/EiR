@@ -3,6 +3,8 @@ title: "Die Grundstruktur von Rechtsnormen"
 subtitle: "Einführung in das Recht – Einheit 3: Rechtsquellen, Tatbestand und Rechtsfolge"
 date: last-modified
 lang: de
+toc-depth: 1
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
 
 # Autoren-Daten
 author:
@@ -12,116 +14,268 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Einführung in das Recht"
-version: "1.0"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
-format: moodle-html
+format:
+  moodle-html: default
+  reader-typst: default
 ---
 
-# Vom System zum Detail: Die Mikro-Ebene
+::: {.callout-tip title="Lernziele"}
+Nach dieser Einheit können Sie:
 
-Nachdem wir uns in der letzten Einheit durch die Architektur des Rechtssystems – das Privatrecht, das Öffentliche Recht und das Strafrecht – bewegt haben, zoomen wir heute tiefer hinein. Wir verlassen die Makro-Perspektive der großen Rechtsbereiche und schauen uns an, wie eine einzelne Rechtsnorm im Detail aufgebaut ist. 
+- die Rechtsquellen der deutschen Rechtsordnung benennen und ihren Entstehungsweg beschreiben,
+- eine Rechtsnorm in Tatbestand und Rechtsfolge zerlegen,
+- die Tatbestandsmerkmale einer Norm vollständig herausarbeiten,
+- deskriptive von normativen Tatbestandsmerkmalen unterscheiden und analysieren, welche Merkmale Wertungsspielräume eröffnen.
+:::
 
-Wenn das Recht das Betriebssystem der Gesellschaft ist, dann sind die einzelnen Paragraphen die Zeilen im Sourcecode. Wir lernen heute, diesen Code zu lesen und seine logische Struktur zu verstehen. Bevor wir jedoch die Mechanik einer Norm zerlegen, müssen wir klären, woher diese "Anweisungen" eigentlich stammen.
+# Vom System zum Detail: die Mikro-Ebene
+
+In der letzten Einheit haben wir die Architektur des Rechtssystems vermessen, also Privatrecht, öffentliches Recht und Strafrecht. Heute zoomen wir hinein. Wir verlassen die Makro-Perspektive der großen Rechtsbereiche und sehen uns an, wie eine einzelne Rechtsnorm im Detail gebaut ist.
+
+Wenn das Recht das Betriebssystem der Gesellschaft ist, dann sind die einzelnen Paragraphen die Zeilen im Sourcecode. Heute lernen Sie, diesen Code zu lesen. Bevor wir aber die Mechanik einer Norm zerlegen, klären wir, woher diese Anweisungen überhaupt stammen.
 
 # Woher kommt das Recht? Die Quellen der Ordnung
 
-In Deutschland herrscht das Prinzip des **geschriebenen Rechts**. Das klingt banaler, als es ist: Es bedeutet, dass wir uns (größtenteils) darauf verlassen können, dass das, was gilt, auch irgendwo nachlesbar ist. Das schafft Orientierungssicherheit und begrenzt staatliche Willkür. 
+Als **Rechtsquellen** bezeichnet man die anerkannten Erscheinungsformen verbindlichen Rechts. Die deutsche Rechtsordnung kennt davon drei, und die dritte ist umstritten.
 
-Doch nicht jede Zeile Text hat das gleiche Gewicht. Wir unterscheiden verschiedene Typen von Rechtsquellen, die in einer hierarchischen Beziehung zueinander stehen.
+1. das **geschriebene Recht**, also das Gesetz im weiten Sinn,
+2. das **Gewohnheitsrecht**,
+3. das **Richterrecht**, das nach herrschender Auffassung gerade *keine* eigenständige Rechtsquelle ist, sondern nur Erkenntnisquelle.
+
+In Deutschland dominiert das geschriebene Recht. Das klingt banaler, als es ist: Es bedeutet, dass wir uns weitgehend darauf verlassen können, dass das, was gilt, auch nachlesbar ist. Das schafft Orientierungssicherheit und begrenzt staatliche Willkür. Sie erkennen die Sicherheitsfunktion aus Einheit 1 wieder.
+
+## Zwei Bedeutungen von „Gesetz"
+
+Bevor wir weitergehen, eine Unterscheidung, die bei jeder Falllösung gebraucht wird und die man nur einmal sauber lernen muss.
+
+**Gesetz im materiellen Sinn** ist jede abstrakt-generelle Rechtsnorm, unabhängig davon, wer sie erlassen hat. Darunter fallen die Verfassung, das Parlamentsgesetz, die Rechtsverordnung der Exekutive und die Satzung einer Selbstverwaltungskörperschaft.
+
+**Gesetz im formellen Sinn** ist dagegen nur die vom Parlament in Gesetzesform erlassene Norm.
+
+Die beiden Mengen überschneiden sich, sind aber nicht deckungsgleich. Eine Rechtsverordnung ist Gesetz im materiellen, nicht im formellen Sinn.
+
+## Die Typen des geschriebenen Rechts
+
+Nicht jede Zeile Text hat dasselbe Gewicht. Die Normtypen stehen in einem hierarchischen Verhältnis zueinander, das wir in Einheit 6 vollständig entfalten. Hier zunächst die Bausteine.
 
 ::: {.flip-card}
 #### Europäisches Recht
-Die "Supranationale" Ebene. Wir unterscheiden das **Primärrecht** (die Verträge wie der AEUV, quasi die "Verfassung" der EU) und das **Sekundärrecht** (Verordnungen, die direkt gelten, und Richtlinien, die erst in nationales Recht umgesetzt werden müssen).
+Die supranationale Ebene. Das **Primärrecht** besteht aus den Verträgen, also EUV und AEUV, die funktional die Verfassung der Union bilden. Das **Sekundärrecht** wird auf dieser Grundlage erlassen: Verordnungen gelten unmittelbar in jedem Mitgliedstaat, Richtlinien müssen erst in nationales Recht umgesetzt werden.
 :::
 
 ::: {.flip-card}
 #### Verfassungsrecht (Grundgesetz)
-Die "deutschlandinterne" Spitze der Pyramide. Das Grundgesetz (GG) ist die oberste Norm in Deutschland. Jedes andere Gesetz muss mit ihm vereinbar sein.
+Die Spitze der innerstaatlichen Pyramide. Das Grundgesetz statuiert seinen Vorrang selbst, in [Art. 1 Abs. 3 GG](https://www.gesetze-im-internet.de/gg/art_1.html){target="_blank"} und [Art. 20 Abs. 3 GG](https://www.gesetze-im-internet.de/gg/art_20.html){target="_blank"}. Jede andere innerstaatliche Norm muss mit ihm vereinbar sein.
 :::
 
 ::: {.flip-card}
-#### Parlamentsgesetze (Formelle Gesetze)
-Der "Klassiker". Vom Bundestag oder den Landtagen in einem geregelten Verfahren verabschiedet. Beispiele sind das BGB, das StGB oder das HGB.
+#### Parlamentsgesetze (formelle Gesetze)
+Vom Bundestag oder von einem Landtag in einem geregelten Verfahren beschlossen. Beispiele sind BGB, StGB und HGB. Nur das Parlament verfügt über die unmittelbare demokratische Legitimation, weshalb wesentliche Entscheidungen ihm vorbehalten bleiben.
 :::
 
 ::: {.flip-card}
-#### Rechtsverordnungen & Satzungen
-Recht "aus zweiter Hand". Die Exekutive (Regierung/Ministerien) oder Selbstverwaltungskörperschaften (wie die THWS oder Kommunen) erlassen diese Regeln auf Basis einer gesetzlichen Ermächtigung.
+#### Rechtsverordnungen und Satzungen
+Recht aus zweiter Hand. Die **Rechtsverordnung** erlässt die Exekutive, sie braucht dafür eine gesetzliche Ermächtigung, die nach [Art. 80 Abs. 1 GG](https://www.gesetze-im-internet.de/gg/art_80.html){target="_blank"} Inhalt, Zweck und Ausmaß bestimmen muss. Die **Satzung** erlassen Selbstverwaltungskörperschaften wie Kommunen oder die THWS für ihren eigenen Bereich.
 :::
 
 ::: {.details}
-#### Exkurs: Das ungeschriebene Recht
-Auch wenn wir Jurist/-innen das geschriebene Recht lieben, gibt es noch das **Gewohnheitsrecht**. Es entsteht durch eine langandauernde, gleichmäßige Übung und die allgemeine Überzeugung, dass dieses Verhalten rechtlich geboten ist. In einer modernen, dynamischen Gesellschaft wie der unseren spielt es jedoch eine immer geringere Rolle gegenüber dem "agileren" Gesetzgeber.
+#### Exkurs: Das ungeschriebene Recht und die Rolle der Gerichte
+**Gewohnheitsrecht** entsteht durch langandauernde, gleichmäßige Übung in Verbindung mit der allgemeinen Überzeugung, dass dieses Verhalten rechtlich geboten ist. Beide Elemente müssen zusammenkommen, bloße Gewohnheit genügt nicht. Angesichts durchgebildeter gesetzlicher Regelungen hat es heute nur noch geringe Bedeutung, etwa bei alten Wegerechten.
+
+**Richterrecht** ist der schwierigere Fall. Die deutsche Doktrin kennt **kein striktes Präjudizienrecht**: Gerichtsentscheidungen haben grundsätzlich nur zwischen den Parteien Rechtskraft, und die Gerichte sind an Gesetz und Recht gebunden (Art. 20 Abs. 3, [Art. 97 GG](https://www.gesetze-im-internet.de/gg/art_97.html){target="_blank"}), nicht an frühere Rechtsprechung. Ein deutsches Gericht darf von der Linie des Bundesgerichtshofs abweichen.
+
+Faktisch ist die Wirkung höchstrichterlicher Rechtsprechung dennoch kaum zu überschätzen. Wer gegen eine gefestigte Linie entscheidet, muss damit rechnen, in der nächsten Instanz aufgehoben zu werden. Deshalb spricht man von rechtsstrukturierender Kraft statt von Bindung.
+
+Eine gesetzliche **Ausnahme** gibt es: Entscheidungen des Bundesverfassungsgerichts binden alle Verfassungsorgane, Gerichte und Behörden, [§ 31 Abs. 1 BVerfGG](https://www.gesetze-im-internet.de/bverfgg/__31.html){target="_blank"}, teils sogar mit Gesetzeskraft.
 :::
 
 # Die Anatomie der Norm: Wenn-Dann-Logik
 
-Jede Rechtsnorm – egal ob im Strafrecht oder im Zivilrecht – folgt einer strikten logischen Struktur. Sie ist im Kern eine **Konditionalprogrammierung**. Wer diese Struktur beherrscht, kann jedes beliebige Gesetz analysieren.
+Jede Rechtsnorm folgt einer strengen logischen Struktur, im Strafrecht wie im Zivilrecht. Im Kern ist sie eine Konditionalanweisung, vergleichbar mit einem `if`-Block im Programmcode. Wer diese Struktur beherrscht, kann jedes beliebige Gesetz analysieren.
 
 ::: {.drag-exercise}
-Die Rechtsnorm besteht aus dem *Tatbestand*, der die Voraussetzungen beschreibt ("Wenn"), und der *Rechtsfolge*, die die Konsequenz festlegt ("Dann").
+Die Voraussetzungen einer Norm, also ihre Wenn-Seite, bezeichnet man als *Tatbestand*, die daran geknüpfte Konsequenz auf der Dann-Seite heißt *Rechtsfolge*, und die einzelnen Bausteine der Voraussetzungsseite nennt man *Tatbestandsmerkmale*.
 :::
 
-## Der Tatbestand (Die Voraussetzungen)
-Dies ist die "Wenn"-Seite. Er beschreibt die Lebenssituation, auf die das Gesetz reagieren will. Er besteht meist aus mehreren **Tatbestandsmerkmalen (TBM)**. In der Rechtsanwendung gilt: Grundsätzlich müssen **alle** Merkmale erfüllt sein, damit die Rechtsfolge eintritt. Man kann sich das wie eine logische UND-Verknüpfung vorstellen. Anders ist es nur, wenn die TBM durch "oder" miteinander verknüpft sind. Dann reicht es, wenn eine der Alternativen erfüllt ist.
+## Der Tatbestand
 
-*   **Persönlicher Anwendungsbereich:** Wer ist betroffen? (z.B. "Wer...", "Der Eigentümer...", "Ein Beamter...").
-*   **Sachlicher Anwendungsbereich:** Was muss genau passiert sein? (z.B. "...eine fremde Sache beschädigt").
+Der Tatbestand beschreibt die Lebenssituation, auf die die Norm reagieren will. Er besteht meist aus mehreren **Tatbestandsmerkmalen**, oft abgekürzt als TBM.
 
-## Die Rechtsfolge (Die Konsequenz)
-Dies ist die "Dann"-Seite. Sie beschreibt die Wirkung des Gesetzes. 
-*   Im **Strafrecht** ist dies meist eine Strafe (z.B. "wird mit Freiheitsstrafe bestraft").
-*   Im **Zivilrecht** ist dies oft ein Anspruch (z.B. "ist zum Ersatz des Schadens verpflichtet").
+In der Rechtsanwendung gilt: Grundsätzlich müssen **alle** Merkmale erfüllt sein, damit die Rechtsfolge eintritt. Das entspricht einer logischen UND-Verknüpfung. Anders ist es nur dort, wo das Gesetz die Merkmale ausdrücklich mit „oder" verbindet. Dann genügt eine Alternative.
 
----
+Diese Unterscheidung ist keine Spitzfindigkeit. Sie entscheidet darüber, wie viele Prüfungspunkte Sie abarbeiten müssen und ob ein einziger fehlender Baustein das gesamte Ergebnis kippt.
 
-# Anatomie am lebenden Objekt: [§ 223 StGB](https://www.gesetze-im-internet.de/stgb/__223.html){target="_blank"}
+Innerhalb des Tatbestands lohnt sich eine erste Sortierung:
 
-Schauen wir uns das Standardbeispiel für eine klare Struktur an: Die einfache Körperverletzung.
+- **Persönlicher Anwendungsbereich:** Wer kann Adressat sein? Formulierungen wie „Wer …", „Der Eigentümer …" oder „Ein Amtsträger …" geben die Antwort.
+- **Sachlicher Anwendungsbereich:** Was genau muss geschehen sein? Zum Beispiel „… eine fremde Sache beschädigt".
 
-> **[§ 223 Abs. 1 StGB](https://www.gesetze-im-internet.de/stgb/__223.html){target="_blank"}:** „Wer eine andere Person körperlich misshandelt oder an der Gesundheit schädigt, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.“
+## Zwei Arten von Tatbestandsmerkmalen
 
-| Gesetzestext | Strukturelement | Detailanalyse |
-| :--- | :--- | :--- |
-| **„Wer...“** | TBM 1 (Subjekt) | JEDER Mensch (Tiere können keine Täter sein). |
-| **„...eine andere Person...“** | TBM 2 (Objekt) | Es muss ein anderer Mensch sein (Selbstverletzung ist nicht strafbar). |
-| **„...körperlich misshandelt oder an der Gesundheit schädigt...“** | TBM 3 (Handlung) | Hier gibt es zwei Varianten. Eine reicht aus (ODER-Verknüpfung). |
-| **„...wird mit Freiheitsstrafe [...] bestraft.“** | **Rechtsfolge** | Die staatliche Sanktion. |
+Jetzt kommt die Unterscheidung, die später über die Schwierigkeit eines Falls entscheidet. Nicht alle Merkmale sind gleich zugänglich.
 
-Wichtig zu wissen ist, dass sich die Tatbestandsmerkmale im Gesetz nicht immer so klar voneinander abgrenzen lassen. Manchmal müssen sie erst interpretiert werden. Zudem müssen oft viele gesetzliche Normen zusammen betrachtet werden, um den Tatbestand vollständig zu erfassen und damit einen Fall zu lösen. Das werden wir in den nächsten Einheiten noch näher betrachten.
+| | Deskriptive Merkmale | Normative Merkmale |
+|---|---|---|
+| **Was sie tun** | Beschreiben etwas sinnlich Wahrnehmbares | Verlangen eine rechtliche Wertung |
+| **Wie man sie prüft** | Durch Feststellen von Tatsachen | Durch Auslegung und Abwägung |
+| **Beispiele** | „Mensch", „Sache", „Kraftfahrzeug", „nachts" | „fremd", „rechtswidrig", „verwerflich", „wichtiger Grund" |
+| **Wo das Problem liegt** | Selten streitig, meist eine Beweisfrage | Hier entscheiden sich Fälle |
+
+Nehmen Sie das Merkmal **„fremd"** in der Sachbeschädigung. Ob ein Gegenstand eine Sache ist, sehen Sie. Ob er *fremd* ist, sehen Sie nicht: Das beantwortet sich nach den Eigentumsregeln des BGB. Ein scheinbar schlichtes Wort öffnet also die Tür zu einem ganzen Rechtsgebiet.
+
+Daraus folgt eine Faustregel für Ihre Fallbearbeitung: **Deskriptive Merkmale stellen Sie knapp fest, normative Merkmale arbeiten Sie aus.** Wer bei „fremd" ebenso viele Zeilen verbraucht wie bei „Sache", hat die Gewichtung verfehlt. Wertungsspielräume eröffnen sich fast ausschließlich bei den normativen Merkmalen, und genau dort erwartet man von Ihnen eine Begründung.
+
+## Die Rechtsfolge
+
+Die Rechtsfolge beschreibt die Wirkung des Gesetzes. Sie ist vielfältiger, als man zunächst vermutet:
+
+- Im **Strafrecht** steht meist eine Sanktion: „wird mit Freiheitsstrafe bestraft".
+- Im **Zivilrecht** steht oft ein Anspruch: „ist zum Ersatz des Schadens verpflichtet".
+- Daneben gibt es **Gestaltungswirkungen**, die eine Rechtslage unmittelbar verändern, etwa die Nichtigkeit eines Vertrags.
+- Und es gibt **Ermächtigungen**, die einer Behörde ein Handeln erlauben, ohne es vorzuschreiben: „kann … anordnen".
+
+Achten Sie auf den Unterschied zwischen „ist verpflichtet" und „kann". Das erste bindet, das zweite eröffnet Ermessen. In Einheit 9 wird uns dieser Unterschied ausführlich beschäftigen.
+
+## Nicht jede Norm steht für sich: Anspruchsgrundlagen und Hilfsnormen
+
+Eine letzte Unterscheidung, die Ihnen das Lesen von Gesetzen erheblich erleichtert. Normen haben unterschiedliche Funktionen im Gefüge, und nur ein Teil von ihnen taugt als Ausgangspunkt einer Prüfung.
+
+Eine **Anspruchsgrundlage** ist eine Norm, die jemandem ein Recht gibt, von einem anderen ein Tun oder Unterlassen zu verlangen. Sie erkennen sie an der Formulierung: „kann … verlangen" oder „ist … verpflichtet". § 433 Abs. 1 BGB ist eine solche Norm, § 823 Abs. 1 BGB ebenfalls. Eine juristische Fallprüfung im Zivilrecht beginnt immer bei einer Anspruchsgrundlage, niemals irgendwo in der Mitte.
+
+Daneben stehen **Hilfsnormen**, die für sich genommen niemandem etwas geben, aber mitgelesen werden müssen:
+
+- **Definitionsnormen** erklären einen Begriff, den andere Vorschriften verwenden. § 90 BGB sagt, was eine Sache ist, und begründet damit keinerlei Anspruch.
+- **Gegennormen** nehmen einem Anspruch die Wirkung. Dazu gehören rechtshindernde Einwendungen wie die Nichtigkeit, rechtsvernichtende wie die Erfüllung und Einreden wie die Verjährung.
+- **Verweisungsnormen** ordnen die Anwendung anderer Vorschriften an, etwa mit der Formel „gilt entsprechend".
+
+Die praktische Konsequenz ist groß. Wenn Sie gefragt werden, ob B von A Schadensersatz verlangen kann, dürfen Sie nicht mit § 90 BGB beginnen. Sie beginnen mit der Anspruchsgrundlage und ziehen die Hilfsnormen erst dort heran, wo ein Tatbestandsmerkmal sie benötigt. Diese Arbeitsrichtung werden Sie in der nächsten Einheit als Gutachtenstil systematisch einüben.
+
+# Anatomie am lebenden Objekt: § 223 StGB
+
+Sehen wir uns ein Standardbeispiel für eine klare Struktur an, die einfache Körperverletzung.
+
+> **[§ 223 Abs. 1 StGB](https://www.gesetze-im-internet.de/stgb/__223.html){target="_blank"}:** „Wer eine andere Person körperlich mißhandelt oder an der Gesundheit schädigt, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft."
+
+Die Schreibweise „mißhandelt" ist kein Tippfehler. Die amtliche Fassung behält die Orthographie vor der Rechtschreibreform bei, weil Gesetzestexte nicht automatisch angepasst werden. Zitieren Sie Normtexte immer so, wie sie im Gesetz stehen.
+
+| Gesetzestext | Strukturelement | Analyse |
+|---|---|---|
+| „Wer …" | TBM 1 (Täter) | Jede natürliche Person. Deskriptiv. |
+| „… eine andere Person …" | TBM 2 (Objekt) | Ein anderer Mensch. Die Selbstverletzung ist nicht erfasst. Deskriptiv. |
+| „… körperlich mißhandelt …" | TBM 3, Variante 1 | Üble, unangemessene Behandlung, die das körperliche Wohlbefinden mehr als unerheblich beeinträchtigt. **Normativ.** |
+| „… oder an der Gesundheit schädigt" | TBM 3, Variante 2 | Hervorrufen oder Steigern eines pathologischen Zustands. **Normativ.** Eine Variante genügt (ODER). |
+| „… wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft." | Rechtsfolge | Strafrahmen, nicht feste Strafe. |
+
+Zwei Beobachtungen, die Sie mitnehmen sollten. Erstens trennen sich die Merkmale im Gesetzestext nicht immer so sauber, wie es diese Tabelle nahelegt. Zweitens müssen häufig mehrere Normen zusammen gelesen werden, um einen Tatbestand vollständig zu erfassen. § 223 StGB allein sagt Ihnen beispielsweise nichts darüber, ob der Täter vorsätzlich handeln muss. Das steht in [§ 15 StGB](https://www.gesetze-im-internet.de/stgb/__15.html){target="_blank"}, einer ganz anderen Stelle des Gesetzes.
+
+::: {.quick-check}
+In [§ 242 StGB](https://www.gesetze-im-internet.de/stgb/__242.html){target="_blank"} heißt es: „Wer eine fremde bewegliche Sache einem anderen in der Absicht wegnimmt, die Sache sich oder einem Dritten rechtswidrig zuzueignen …". Welches dieser Merkmale ist **normativ**?
+
+- „bewegliche"
+- „Sache"
+- **„fremde"**
+- „wegnimmt"
+:::
+
+# Normen lesen und zitieren
+
+Bevor Sie eine Norm anwenden können, müssen Sie sie finden und präzise benennen. Juristische Texte sind nach einer eigenen Logik gegliedert, die man kennen sollte.
+
+## Die Gliederungsebenen
+
+Ein Paragraph ist selten eine einzige Aussage. Er zerfällt in Ebenen, die jeweils einen eigenen Namen tragen:
+
+- **Paragraph** (§) oder im Grundgesetz, im Unionsrecht und im bayerischen Landesrecht **Artikel** (Art.). Die oberste Einheit.
+- **Absatz** (Abs.), im Gesetzestext durch eine eingeklammerte Zahl markiert: (1), (2), (3).
+- **Satz**, schlicht durchgezählt vom ersten Punkt an. Abgekürzt wird „Satz" ausgeschrieben, nicht als „S.", denn „S." steht für Seite.
+- **Nummer** (Nr.) bei Aufzählungen innerhalb eines Satzes.
+- **Buchstabe** (lit. oder Buchst.) bei Untergliederungen einer Nummer.
+- **Alternative** (Alt.) oder **Variante** (Var.) bei einem „oder" im Text, das nicht eigens nummeriert ist.
+
+Die vollständige Zitierweise geht von groß nach klein: `§ 823 Abs. 1 Satz 1 BGB`. Im Unionsrecht ebenso: `Art. 288 Abs. 2 AEUV`. Bei mehreren aufeinanderfolgenden Vorschriften verdoppelt sich das Zeichen und ein „ff." zeigt an, dass es weitergeht: `§§ 145 ff. BGB`.
+
+**Warum diese Pedanterie?** Weil die Rechtsfolge an der Ebene hängt. Wer „§ 823 BGB" schreibt, wo „§ 823 Abs. 2 BGB" gemeint ist, benennt eventuell eine völlig andere Anspruchsgrundlage mit anderen Voraussetzungen. In dieser Veranstaltung gilt deshalb: Bei der ersten Nennung einer Norm zitieren Sie vollständig mit Absatz, und mit Satz, wenn Ihre Aussage satzspezifisch ist. Danach dürfen Sie verkürzen, solange es eindeutig bleibt.
+
+## Der Aufbau eines Gesetzbuchs
+
+Deutsche Kodifikationen folgen überwiegend dem **Klammerprinzip**: Was für mehrere Konstellationen gilt, wird vor die Klammer gezogen und einmal vorweg geregelt. Daraus ergibt sich die typische Reihenfolge von einem Allgemeinen Teil zu den besonderen Teilen.
+
+Das BGB zeigt das besonders deutlich. Sein erstes Buch, der Allgemeine Teil, regelt Grundlagen wie Personen, Sachen, Willenserklärungen und Verjährung. Diese Vorschriften gelten für alle folgenden Bücher, also auch für das Kaufrecht und für das Erbrecht. Wer eine Frage zum Kaufvertrag hat, muss deshalb fast immer an zwei Stellen nachsehen: im Kaufrecht und im Allgemeinen Teil.
+
+Für Sie folgt daraus eine Arbeitsregel, die viel Frust erspart: **Eine Norm steht selten allein.** Finden Sie die einschlägige Vorschrift, prüfen Sie anschließend, ob ein Allgemeiner Teil ergänzende Voraussetzungen bereithält. § 223 StGB schweigt zum Vorsatz, weil § 15 StGB im Allgemeinen Teil für alle Delikte vorweg regelt, dass nur vorsätzliches Handeln strafbar ist, wenn das Gesetz nicht ausdrücklich Fahrlässigkeit genügen lässt.
+
+Zwei weitere Orientierungshilfen: Die **amtliche Überschrift** eines Paragraphen sagt Ihnen in wenigen Worten, worum es geht, und sie ist Teil des Gesetzes. Die **Verweisungen** im Text, etwa „gilt entsprechend" oder „gilt nicht für", sind keine Fußnoten, sondern verbindliche Anordnungen, die Sie mitlesen müssen.
 
 # Die Werkstatt: Übung macht den Meister
 
-Um den Blick für den Code zu schärfen, müssen wir ihn in verschiedenen Gesetzen identifizieren. 
+Um den Blick für die Struktur zu schärfen, müssen Sie sie in unterschiedlichen Gesetzen wiederfinden.
 
 ::: {.case-study}
-#### Fall: Die kaputte Fensterscheibe 
-„Wer rechtswidrig eine fremde Sache beschädigt oder zerstört, wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.“ (§ 303 Abs. 1StGB)
+#### Fall: Die kaputte Fensterscheibe
+> „Wer rechtswidrig eine fremde Sache beschädigt oder zerstört, wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft." ([§ 303 Abs. 1 StGB](https://www.gesetze-im-internet.de/stgb/__303.html){target="_blank"})
 
-**Aufgabe:** Identifizieren Sie die Tatbestandsmerkmale.
+**Aufgabe:** Zerlegen Sie die Norm in ihre Tatbestandsmerkmale und die Rechtsfolge. Kennzeichnen Sie jedes Merkmal als deskriptiv oder normativ.
 
 ::: {.solution}
+**Lösung:**
 
-1. **Wer:** Täter (Subjekt).
+| Merkmal | Art | Erläuterung |
+|---|---|---|
+| „Wer" | deskriptiv | Täter, jede natürliche Person |
+| „fremde" | **normativ** | Eigentumslage nach BGB; Alleineigentum des Täters schließt das Merkmal aus |
+| „Sache" | deskriptiv | Körperlicher Gegenstand, [§ 90 BGB](https://www.gesetze-im-internet.de/bgb/__90.html){target="_blank"} |
+| „beschädigt oder zerstört" | **normativ** | Substanzverletzung oder Aufhebung der bestimmungsgemäßen Brauchbarkeit; ODER-Verknüpfung, eine Variante genügt |
+| „rechtswidrig" | **normativ** | Kein echtes Tatbestandsmerkmal, sondern ein Hinweis auf die allgemeine Rechtswidrigkeit. Es fehlt, wenn ein Rechtfertigungsgrund eingreift, etwa Notwehr |
 
-2. **Fremde Sache:** Objekt (darf nicht dem Täter allein gehören).
+**Rechtsfolge:** Freiheitsstrafe bis zu zwei Jahren oder Geldstrafe. Das Gericht wählt innerhalb dieses Rahmens.
 
-3. **Beschädigen oder Zerstören:** Die Tathandlung.
-
-4. **Rechtswidrig:** Ein allgemeines Merkmal (darf nicht gerechtfertigt sein).
-
-**Rechtsfolge:** Freiheitsstrafe oder Geldstrafe.
+**Beachten Sie:** Drei der fünf Merkmale sind normativ. Das ist typisch und erklärt, warum ein scheinbar simpler Paragraph in der Praxis erheblichen Begründungsaufwand auslöst. Die Einordnung von „rechtswidrig" werden Sie in Einheit 11 vertiefen.
 :::
 :::
 
 # Ausblick: Von der Norm zum Urteil
 
-Die Trennung von Tatbestand und Rechtsfolge ist kein juristischer Selbstzweck. Sie ist die zwingende Voraussetzung für das, was wir in der nächsten Einheit lernen: Die **Subsumtion**. 
+Die Trennung von Tatbestand und Rechtsfolge ist kein Selbstzweck. Sie ist die zwingende Voraussetzung für das, was in der nächsten Einheit folgt: die **Subsumtion**. Dabei prüfen wir in einem logischen Dreischritt, ob ein konkreter Lebenssachverhalt die abstrakten Merkmale einer Norm erfüllt.
 
-Dabei prüfen wir in einem logischen Dreischritt (dem Syllogismus), ob ein konkreter Lebenssachverhalt (z.B. "Anton schlägt Berta") die abstrakten Merkmale einer Norm ("Wer eine andere Person...") erfüllt. 
+Und Sie ahnen jetzt schon, wo die Arbeit liegen wird. Nicht bei der Frage, ob eine Fensterscheibe eine Sache ist, sondern bei der Frage, was „beschädigen" genau bedeutet.
 
-> **Ihre Hausaufgabe:**
-> Nehmen Sie sich eine einfache Norm (z.B. § 303 StGB oder [§ 90 BGB](https://www.gesetze-im-internet.de/bgb/__90.html){target="_blank"}) und markieren Sie konsequent mit zwei Farben: **Grün** für den Tatbestand (alle Voraussetzungen) und **Rot** für die Rechtsfolge. Wer den Code nicht exakt markieren kann, wird ihn später auch nicht richtig anwenden können.
+Damit schließt sich der Bogen zu Einheit 1. Dort hatten wir festgestellt, dass juristische Aussagen nicht wahr oder falsch sind, sondern begründet oder unbegründet. Jetzt sehen Sie, wo diese Begründung technisch ansetzt: an den normativen Tatbestandsmerkmalen. Sie sind die Stellen, an denen das Gesetz eine Wertung verlangt, statt sie vorwegzunehmen. Ein Gesetzgeber, der jede Wertung selbst träfe, müsste jeden denkbaren Einzelfall vorhersehen. Da er das nicht kann, delegiert er einen Teil der Entscheidung an die Rechtsanwendung und bindet sie zugleich durch den Wortlaut. Wie weit diese Bindung reicht, ist das Thema von Einheit 5.
+
+# Abrufteil: Glossar und Selbstkontrolle
+
+| Begriff | Kurzerklärung |
+|---|---|
+| Rechtsquelle | Anerkannte Erscheinungsform verbindlichen Rechts |
+| Gesetz im materiellen Sinn | Jede abstrakt-generelle Rechtsnorm, unabhängig vom Urheber |
+| Gesetz im formellen Sinn | Vom Parlament in Gesetzesform erlassene Norm, unabhängig vom Inhalt |
+| Gewohnheitsrecht | Langandauernde Übung plus Rechtsüberzeugung |
+| Richterrecht | Keine eigenständige Rechtsquelle, nur Erkenntnisquelle |
+| Tatbestand | Voraussetzungsseite der Norm, die Wenn-Seite |
+| Tatbestandsmerkmal | Einzelner Baustein des Tatbestands |
+| Deskriptives Merkmal | Beschreibt sinnlich Wahrnehmbares, Feststellung von Tatsachen |
+| Normatives Merkmal | Verlangt rechtliche Wertung, Ort der Wertungsspielräume |
+| Rechtsfolge | Konsequenzseite der Norm, die Dann-Seite |
+| Strafrahmen | Gesetzlich vorgegebener Spielraum zwischen Mindest- und Höchststrafe |
+
+## Selbstkontrolle
+
+Schriftlich, ohne nachzuschlagen. Frage 3 greift auf Einheit 2 zurück.
+
+1. Eine Satzung der THWS regelt die Prüfungsordnung. Ist das ein Gesetz im materiellen Sinn, im formellen Sinn, in beidem oder in keinem?
+2. Warum sind normative Tatbestandsmerkmale die eigentliche Arbeit der Juristin, deskriptive dagegen nicht?
+3. Das Bundesverfassungsgericht entscheidet, eine Norm sei verfassungswidrig. Warum ist das anders als jede andere Gerichtsentscheidung, und welche Rechtsquelle berührt das?
+
+::: {.callout-note collapse="true" title="Vergleichsantworten"}
+**Zu 1.** Gesetz im materiellen Sinn, nicht im formellen. Materiell, weil die Prüfungsordnung eine abstrakt-generelle Rechtsnorm ist, die für eine unbestimmte Zahl von Fällen und Personen gilt. Nicht formell, weil sie kein Parlament beschlossen hat, sondern die Hochschule als Selbstverwaltungskörperschaft im Rahmen ihrer Satzungsautonomie.
+
+**Zu 2.** Weil sich bei deskriptiven Merkmalen nur die Frage stellt, ob eine Tatsache vorliegt. Das ist eine Beweisfrage, keine Wertungsfrage. Normative Merkmale verlangen dagegen eine rechtliche Bewertung, die begründet werden muss, und genau dort liegen die Spielräume, an denen sich Fälle entscheiden. Wer beide gleich ausführlich behandelt, verteilt seine Zeit falsch.
+
+**Zu 3.** Grundsätzlich bindet ein Urteil nur die Parteien, und Gerichte sind an Gesetz und Recht gebunden, nicht an Rechtsprechung. Für das Bundesverfassungsgericht gilt eine gesetzliche Ausnahme: § 31 Abs. 1 BVerfGG bindet alle Verfassungsorgane, Gerichte und Behörden, teils mit Gesetzeskraft. Damit rückt diese Form des Richterrechts in die Nähe einer echten Rechtsquelle, während das übrige Richterrecht nach herrschender Auffassung Erkenntnisquelle bleibt.
+:::
+
+**Zur Vorbereitung auf die nächste Einheit:** Nehmen Sie sich eine einfache Norm, etwa § 303 StGB oder § 90 BGB, und markieren Sie mit zwei Farben: grün alle Tatbestandsmerkmale, rot die Rechtsfolge. Unterstreichen Sie zusätzlich jedes normative Merkmal. Wer den Code nicht exakt markieren kann, wird ihn später auch nicht richtig anwenden.

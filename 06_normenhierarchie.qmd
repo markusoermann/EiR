@@ -1,8 +1,10 @@
 ---
 title: "Die Normenhierarchie: Der Stufenbau des Rechts"
-subtitle: "Einführung in das Recht – Einheit 6: Kollisionsregeln und die juristische Pyramide"
+subtitle: "Einführung in das Recht – Einheit 6: Kollisionsregeln, Stufenbau und Vorrang"
 date: last-modified
 lang: de
+toc-depth: 1
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
 
 # Autoren-Daten
 author:
@@ -12,121 +14,219 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Einführung in das Recht"
-version: "1.0"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
-format: handout-typst
+format:
+  moodle-html: default
+  reader-typst: default
 ---
 
-# Ordnung im Chaos der Paragrafen
+::: {.callout-tip title="Lernziele"}
+Nach dieser Einheit können Sie:
 
-In einer idealen Welt würde jedes Gesetz perfekt zu jedem anderen passen. In der Realität einer komplexen, mehrstufigen Rechtsordnung wie der deutschen existieren jedoch tausende Normen gleichzeitig, die von unterschiedlichsten Organen – von den EU-Institutionen in Brüssel bis zum Gemeinderat in Schweinfurt – erlassen werden. Widersprüche sind hier nicht die Ausnahme, sondern systemimmanent.
+- den Stufenbau der Rechtsordnung vom EU-Primärrecht bis zur kommunalen Satzung wiedergeben,
+- die Kollisionsregeln lex superior, lex specialis und lex posterior anwenden,
+- den Anwendungsvorrang des Unionsrechts vom Geltungsvorrang unterscheiden,
+- das Verhältnis von Bundes- und Landesrecht bestimmen,
+- bei einem Normkonflikt analysieren, welche Kollisionsregel einschlägig ist, und das Ergebnis begründen.
+:::
 
-Die **Normenhierarchie** ist der Algorithmus, der diese Konflikte auflöst. Sie stellt sicher, dass das Recht kein unvorhersehbarer Dschungel ist, sondern ein geordneter Stufenbau. Ohne diese Rangordnung wäre die Rechtssicherheit verloren: Wer müsste sich woran halten, wenn die Grundordnung der THWS dem Grundgesetz widerspräche?
+# Ordnung im Chaos der Paragraphen
+
+In einer idealen Welt passte jedes Gesetz zu jedem anderen. In einer mehrstufigen Rechtsordnung gelten tausende Normen gleichzeitig, erlassen von den Unionsorganen in Brüssel bis zum Gemeinderat in Schweinfurt. Widersprüche sind hier nicht die Ausnahme, sondern Folge der Arbeitsteilung.
+
+Die **Normenhierarchie** löst diese Konflikte auf. Sie sorgt dafür, dass das Recht ein geordneter Stufenbau bleibt und kein unvorhersehbarer Dschungel. Ohne Rangordnung wäre die Rechtssicherheit dahin: Woran müsste man sich halten, wenn die Grundordnung der THWS dem Grundgesetz widerspräche?
+
+Das Grundprinzip ist in einem Satz gesagt: **Die rangniedere Norm muss mit der ranghöheren vereinbar sein.** Ist sie es nicht, ist sie grundsätzlich nichtig, und zwar regelmäßig von Anfang der Kollision an, *ex tunc*.
 
 ::: {.drag-exercise}
-Die Normenhierarchie dient als *Kollisionsregel*, um festzustellen, welche Regelung im Konfliktfall den *Vorrang* genießt.
+Steht eine Norm über einer anderen, spricht man vom *Stufenbau*; die Regeln, nach denen sich im Widerspruchsfall eine Norm durchsetzt, heißen *Kollisionsregeln*; und eine Norm, die von Anfang an keine Wirkung entfaltet, ist *nichtig*.
 :::
 
 # Die drei klassischen Kollisionsregeln
 
-Wenn zwei Normen denselben Sachverhalt unterschiedlich regeln, nutzt die Rechtswissenschaft drei goldene Regeln, um den „Gewinner“ zu ermitteln. Diese lateinischen Grundsätze sind das Handwerkszeug jeder juristischen Prüfung.
+Regeln zwei Normen denselben Sachverhalt unterschiedlich, bestimmen drei Grundsätze, welche sich durchsetzt. Sie sind Handwerkszeug jeder juristischen Prüfung.
 
 ::: {.flip-card}
 #### Lex superior derogat legi inferiori
-**Das Rangprinzip:** Die höherrangige Norm verdrängt die niederrangige. Ein Verstoß führt in der Regel zur Nichtigkeit der niederrangigen Norm von Anfang an (*ex tunc*).
-:::
-
-::: {.flip-card}
-#### Lex posterior derogat legi priori
-**Das Zeitprinzip:** Die jüngere Regelung verdrängt die ältere, sofern beide auf derselben Hierarchiestufe stehen. Das Recht darf sich also weiterentwickeln.
+**Das Rangprinzip.** Die höherrangige Norm verdrängt die niederrangige. Der Verstoß führt in der Regel zur Nichtigkeit der niederrangigen Norm von Anfang an (*ex tunc*). Ein Bundesgesetz, das gegen das Grundgesetz verstößt, war nie wirksam.
 :::
 
 ::: {.flip-card}
 #### Lex specialis derogat legi generali
-**Das Spezialitätsprinzip:** Die speziellere Regelung (die einen engeren Sachverhalt präziser regelt) geht der allgemeinen Regelung vor. Details schlagen das Grobe.
+**Das Spezialitätsprinzip.** Die speziellere Regelung geht der allgemeinen vor, weil der Gesetzgeber für den engeren Sachverhalt eine bewusste Sonderentscheidung getroffen hat. Beide Normen bleiben gültig, nur der Anwendungsbereich der allgemeinen schrumpft.
 :::
+
+::: {.flip-card}
+#### Lex posterior derogat legi priori
+**Das Zeitprinzip.** Die jüngere Regelung verdrängt die ältere, sofern beide auf derselben Rangstufe stehen. Andernfalls könnte sich das Recht nicht weiterentwickeln, ohne dass jedes Mal alle Altnormen ausdrücklich aufgehoben würden.
+:::
+
+**Die Prüfungsreihenfolge ist nicht beliebig.** Prüfen Sie zuerst den Rang, dann die Spezialität, erst zuletzt die Zeit. Ein jüngeres Landesgesetz schlägt kein älteres Bundesgesetz, weil die Rangfrage vorgeht. Und eine wichtige Grenze: *Lex posterior* gilt nur **innerhalb derselben Stufe**. Wer sie zwischen Stufen anwendet, hat die Hierarchie bereits aufgegeben.
 
 # Die Pyramide der Rechtsordnung
 
-Stellen wir uns die Rechtsordnung als eine Pyramide vor. Jede Stufe wird durch die darüberliegende legitimiert und zugleich in ihren Schranken gehalten.
+Stellen Sie sich die Rechtsordnung als Pyramide vor. Jede Stufe wird durch die darüberliegende legitimiert und zugleich in ihren Schranken gehalten.
 
-Erkunden Sie die verschiedenen Ebenen des Stufenbaus zunächst interaktiv und im Anschluss anhand der nachfolgenden Ausführungen:
-
-<iframe src="widgets/kapitel-06/widget-normen-pyramide.html" 
+::: {.widget}
+<iframe src="widgets/kapitel-06/widget-normen-pyramide.html"
         width="100%" height="550px" frameborder="0"
-        title="Interaktive Rechtspyramide">
+        title="Interaktive Pyramide des Stufenbaus der Rechtsordnung">
 </iframe>
-
-## Die Spitze: Supranationales Recht (EU-Recht)
-
-Das Recht der Europäischen Union steht heute faktisch an der Spitze. Durch den **Anwendungsvorrang** verdrängt EU-Recht nationales Recht, wenn es zu Kollisionen kommt. Das bedeutet nicht, dass deutsches Recht dadurch nichtig wird, es darf im konkreten Fall nur nicht angewendet werden.
-
-::: {.details}
-#### Exkurs: Die Reservekompetenz des BVerfG
-Das Bundesverfassungsgericht lässt Brüssel nicht völlig freie Hand. In den sog. „Solange“- und „Ultra-vires“-Entscheidungen behält es sich vor zu prüfen, ob EU-Akte die deutsche **Verfassungsidentität** (z. B. die Grundrechte oder das Demokratieprinzip) wahren. Vgl. dazu die konzisen Zusammenfassungen von L. Fischer zur sog. [Reservekompetenz](https://www.bpb.de/kurz-knapp/lexika/das-europalexikon/309447/solange-i-und-solange-ii-rechtsprechung-des-bundesverfassungsgerichts/){target="_blank"} und [Identitätskontrolle](https://www.bpb.de/kurz-knapp/lexika/das-europalexikon/309454/ultra-vires-und-identitaetskontrolle/){target="_blank"} durch das Bundesverfassungsgericht.
 :::
 
-## Das Fundament des Staates: Das Grundgesetz (GG)
-Das Grundgesetz ist die oberste geschriebene Norm Deutschlands. Es ist mehr als nur ein Gesetz; es ist die wertgebundene Grundordnung.
+## Recht der Europäischen Union
 
-*   **[Art. 1 Abs. 3 GG](https://www.gesetze-im-internet.de/gg/art_1.html){target="_blank"}:** Die Grundrechte des Grundgesetzes binden Gesetzgebung, Verwaltung und Rechtsprechung unmittelbar.
-*   **[Art. 79 Abs. 3 GG](https://www.gesetze-im-internet.de/gg/art_79.html){target="_blank"} (Ewigkeitsgarantie):** Selbst mit einer Zweidrittelmehrheit dürfen die Menschenwürde, die Demokratie und die föderale Gliederung nicht abgeschafft werden.
+Das Unionsrecht steht praktisch an der Spitze. Nach herrschender Auffassung geht es im konkreten Fall dem deutschen Recht vor, auch der Verfassung. Entscheidend ist aber **wie**: durch **Anwendungsvorrang**, nicht durch Geltungsvorrang. Die deutsche Norm wird nicht nichtig, sie darf im konkreten Fall nur nicht angewendet werden. Fällt das Unionsrecht später weg, lebt sie wieder auf.
 
-## Völkerrecht, einfache Gesetze und sonstige hoheitliche allgemeinverbindliche Normen
-Völkerrechtliche Regeln ([Art. 25 GG](https://www.gesetze-im-internet.de/gg/art_25.html){target="_blank"}) stehen im Rang in der Regel gleichrangig mit „einfachen“ Gesetzen unter der Verfassung. Das liegt daran, dass völkerrechtliche Normen in Deutschland durch ein parlamentarisches Gesetz in nationales Recht umgesetzt werden müssen. 
-Darunter folgen die Parlamentsgesetze (formelle Gesetze), gefolgt von Rechtsverordnungen der Regierung und schließlich den Satzungen der Selbstverwaltung (wie die Prüfungsordnung der THWS).
+Das Bundesverfassungsgericht lässt Brüssel dabei nicht völlig freie Hand. In den **Solange**-Entscheidungen hat es den Grundrechtsschutz zum Maßstab gemacht, in der **Ultra-vires**-Kontrolle prüft es, ob Unionsorgane ihre Kompetenzen überschritten haben, und mit der **Identitätskontrolle** wacht es über den unantastbaren Kern der Verfassung. Es kontrolliert Unionsrecht also je nach Sachzusammenhang in unterschiedlicher Intensität und steht damit in anhaltender Spannung zum Europäischen Gerichtshof. Zum Nachlesen bietet die Bundeszentrale für politische Bildung knappe Übersichten zur [Solange-Rechtsprechung](https://www.bpb.de/kurz-knapp/lexika/das-europalexikon/309447/solange-i-und-solange-ii-rechtsprechung-des-bundesverfassungsgerichts/){target="_blank"} und zur [Ultra-vires- und Identitätskontrolle](https://www.bpb.de/kurz-knapp/lexika/das-europalexikon/309454/ultra-vires-und-identitaetskontrolle/){target="_blank"}.
+
+## Das Grundgesetz
+
+Das Grundgesetz enthält die obersten geschriebenen Normen Deutschlands und statuiert seinen Vorrang selbst.
+
+- [Art. 1 Abs. 3 GG](https://www.gesetze-im-internet.de/gg/art_1.html){target="_blank"}: Die Grundrechte binden Gesetzgebung, vollziehende Gewalt und Rechtsprechung als unmittelbar geltendes Recht.
+- [Art. 20 Abs. 3 GG](https://www.gesetze-im-internet.de/gg/art_20.html){target="_blank"}: Die Gesetzgebung ist an die verfassungsmäßige Ordnung gebunden, Verwaltung und Rechtsprechung an Gesetz und Recht.
+- [Art. 79 Abs. 3 GG](https://www.gesetze-im-internet.de/gg/art_79.html){target="_blank"}, die Ewigkeitsgarantie: Selbst mit Zweidrittelmehrheit sind die Menschenwürde, die Grundzüge der Staatsstruktur und die föderale Gliederung nicht abschaffbar.
+
+## Völkerrecht: zwei Wege, zwei Ränge
+
+Hier liegt ein Fallstrick, der regelmäßig falsch beantwortet wird. Völkerrecht gelangt auf **zwei verschiedenen Wegen** in die deutsche Rechtsordnung, und die Wege führen zu **unterschiedlichen Rängen**.
+
+**Weg 1: Allgemeine Regeln des Völkerrechts, [Art. 25 GG](https://www.gesetze-im-internet.de/gg/art_25.html){target="_blank"}.** Die Norm sagt wörtlich: „Die allgemeinen Regeln des Völkerrechtes sind Bestandteil des Bundesrechtes. **Sie gehen den Gesetzen vor** und erzeugen Rechte und Pflichten unmittelbar für die Bewohner des Bundesgebietes." Lesen Sie den zweiten Satz genau: Diese Regeln stehen also **über** den einfachen Gesetzen, aber unter der Verfassung. Sie bilden eine eigene Zwischenstufe. Gemeint sind das Völkergewohnheitsrecht und die allgemeinen Rechtsgrundsätze, nicht einzelne Verträge.
+
+**Weg 2: Völkerrechtliche Verträge, [Art. 59 Abs. 2 GG](https://www.gesetze-im-internet.de/gg/art_59.html){target="_blank"}.** Ein Vertrag wird durch ein parlamentarisches Zustimmungsgesetz in die deutsche Rechtsordnung überführt. Er teilt dann den Rang dieses Gesetzes, steht also im **Rang eines einfachen Bundesgesetzes**.
+
+**Der wichtige Sonderfall EMRK.** Die Europäische Menschenrechtskonvention kam über Art. 59 Abs. 2 GG und hat damit formal nur Gesetzesrang. Diese Rangzahl unterzeichnet ihre tatsächliche Wirkung erheblich. Das Bundesverfassungsgericht hat im Görgülü-Beschluss entschieden, dass die EMRK und die Rechtsprechung des Europäischen Gerichtshofs für Menschenrechte als **Auslegungshilfe für die Grundrechte des Grundgesetzes** heranzuziehen sind. Über diesen Umweg wirkt die Konvention auf Verfassungsebene, ohne dort im Rang zu stehen.
+
+> **Rechtsprechung:** BVerfGE 111, 307 (Görgülü), Beschluss vom 14.10.2004, 2 BvR 1481/04.
+
+## Einfache Gesetze und das, was darunter liegt
+
+Unterhalb dieser Stufen folgen die **Parlamentsgesetze**, danach die **Rechtsverordnungen** der Exekutive, die nach Art. 80 Abs. 1 GG eine Ermächtigung nach Inhalt, Zweck und Ausmaß benötigen, und schließlich die **Satzungen** der Selbstverwaltungskörperschaften, etwa die Prüfungsordnung der THWS. Ganz unten stehen Verwaltungsvorschriften und Einzelentscheidungen, die kein abstrakt-generelles Recht mehr setzen.
 
 ::: {.quick-check}
-Welchen Rang nehmen völkerrechtliche Verträge wie die Europäische Menschenrechtskonvention (EMRK) in der Regel im deutschen Recht ein?
+Welchen Rang nehmen die allgemeinen Regeln des Völkerrechts nach Art. 25 GG im deutschen Recht ein?
 
-- Verfassungsrang
-- **Rang eines einfachen Bundesgesetzes**
+- Verfassungsrang, gleich mit dem Grundgesetz
+- **Über den einfachen Gesetzen, aber unter der Verfassung**
+- Rang eines einfachen Bundesgesetzes
 - Rang einer Rechtsverordnung
 :::
 
-# Bundesrecht vs. Landesrecht 
+# Anwendungsvorrang und Geltungsvorrang
 
-Ein zentraler Satz prägt den deutschen Föderalismus im Bereich der Gesetzgebung und ist oft Gegenstand von Missverständnissen:
+Dies ist die Unterscheidung, an der die meisten Fehler passieren. Beide Begriffe beschreiben einen Vorrang, aber sie wirken grundverschieden.
 
-> „Bundesrecht bricht Landesrecht.“ ([Art. 31 GG](https://www.gesetze-im-internet.de/gg/art_31.html){target="_blank"})
+| | Geltungsvorrang | Anwendungsvorrang |
+|---|---|---|
+| **Wirkung auf die unterlegene Norm** | Sie wird **nichtig** | Sie bleibt **gültig** |
+| **Reichweite** | Endgültig und für alle Fälle | Nur im konkreten Kollisionsfall |
+| **Wenn die vorrangige Norm wegfällt** | Die alte Norm ist weg und muss neu erlassen werden | Die zurückgedrängte Norm wird wieder anwendbar |
+| **Typischer Anwendungsfall** | Verstoß gegen höherrangiges **innerstaatliches** Recht | Kollision mit **Unionsrecht** |
 
-Das bedeutet: Kollidiert eine Landesnorm mit einer Bundesnorm, geht das Bundesrecht vor – und zwar **unabhängig vom Rang**. Eine Bundesverordnung kann theoretisch eine Landesverfassung „brechen“, sofern der Bund für diesen Bereich die Kompetenz besitzt.
+Ein Beispiel macht den Unterschied greifbar. Erklärt das Bundesverfassungsgericht ein Bundesgesetz für verfassungswidrig, ist es nichtig; es verschwindet aus der Rechtsordnung. Kollidiert dasselbe Gesetz dagegen mit einer EU-Verordnung, bleibt es im Gesetzblatt stehen. Es wird nur in den Fällen nicht angewendet, in denen die Verordnung reicht. Für rein innerstaatliche Sachverhalte außerhalb ihres Anwendungsbereichs gilt es weiter.
 
+Der Grund für diese Zurückhaltung ist kein technischer. Die Union kann deutsches Recht nicht aufheben, weil sie dafür keine Kompetenz hat. Die Mitgliedstaaten bleiben Herren ihrer Rechtsordnungen. Der Anwendungsvorrang ist die schonendste Form, die Einheitlichkeit des Unionsrechts trotzdem zu sichern.
+
+# Bund und Länder
+
+Ein Satz prägt den deutschen Föderalismus und wird regelmäßig missverstanden:
+
+> „Bundesrecht bricht Landesrecht." ([Art. 31 GG](https://www.gesetze-im-internet.de/gg/art_31.html){target="_blank"})
+
+Kollidiert eine Landesnorm mit einer Bundesnorm, setzt sich das Bundesrecht durch, und zwar **rangunabhängig**. Eine Bundesrechtsverordnung kann sogar Landesverfassungsrecht brechen. Anders als beim Unionsrecht handelt es sich hier um einen **Geltungsvorrang**: Die Landesnorm wird nichtig, nicht bloß unanwendbar.
+
+**Die entscheidende Vorfrage.** Art. 31 GG greift erst, wenn der Bund für die Materie überhaupt zuständig war. Die Kompetenzordnung steht in den [Art. 70 ff. GG](https://www.gesetze-im-internet.de/gg/art_70.html){target="_blank"}: Grundsätzlich liegt die Gesetzgebung bei den Ländern, der Bund darf nur, wo das Grundgesetz es ihm zuweist. Bei der konkurrierenden Gesetzgebung nach [Art. 72 GG](https://www.gesetze-im-internet.de/gg/art_72.html){target="_blank"} dürfen die Länder, solange und soweit der Bund nicht gehandelt hat.
+
+Daraus folgt die richtige Prüfungsreihenfolge: **erst Kompetenz, dann Kollision.** Hat der Bund ohne Kompetenz gehandelt, ist sein Gesetz nichtig, und Art. 31 GG kommt gar nicht zum Zug.
 
 ::: {.case-study}
-#### Praxisbeispiel: Die Todesstrafe in Hessen
-Bis zum Jahr 2018 stand in Art. 21 der Hessischen Verfassung noch die Todesstrafe. In der Realität war sie jedoch seit 1949 unwirksam.
+#### Fall: Die Todesstrafe in Hessen
+Bis 2018 stand in Art. 21 der Hessischen Verfassung die Todesstrafe für besonders schwere Verbrechen. Erst eine Volksabstimmung strich sie. Vollstreckt wurde seit 1949 keine.
+
+**Aufgabe:** Warum war die Vorschrift fast siebzig Jahre lang wirkungslos? Welche Kollisionsregel greift, und mit welcher Rechtsfolge?
 
 ::: {.solution}
-Durch [Art. 102 GG](https://www.gesetze-im-internet.de/gg/art_102.html){target="_blank"} („Die Todesstrafe ist abgeschafft“) wurde die hessische Regelung durch Bundesrecht überlagert. Gemäß [Art. 31 GG](https://www.gesetze-im-internet.de/gg/art_31.html){target="_blank"} war die Landesnorm unanwendbar, da das Grundgesetz (Bundesrecht) dem Landesverfassungsrecht vorging.
+**Lösung:**
+
+**Die kollidierenden Normen.** [Art. 102 GG](https://www.gesetze-im-internet.de/gg/art_102.html){target="_blank"} lautet: „Die Todesstrafe ist abgeschafft." Art. 21 der Hessischen Verfassung ordnete sie an. Ein klarer Widerspruch.
+
+**Die Kollisionsregel.** Hier greift Art. 31 GG: Bundesrecht bricht Landesrecht. Das Grundgesetz ist Bundesrecht, die Hessische Verfassung Landesrecht. Dass beide Verfassungsrang in ihrer jeweiligen Ordnung haben, ändert nichts, denn Art. 31 GG wirkt rangunabhängig.
+
+**Die Rechtsfolge.** Art. 31 GG führt zur **Nichtigkeit** der Landesnorm, nicht nur zu ihrer Unanwendbarkeit. Art. 21 der Hessischen Verfassung war also seit Inkrafttreten des Grundgesetzes 1949 nichtig. Der Text stand nur noch als leere Hülse im Verfassungstext.
+
+**Warum dann die Volksabstimmung 2018?** Nicht aus rechtlicher Notwendigkeit, sondern aus Gründen der Rechtsklarheit und der politischen Symbolik. Eine Verfassung, die Totes mit sich führt, ist für Bürgerinnen und Bürger irreführend. Das ist ein guter Beleg dafür, dass die formale Geltung einer Norm und ihre kommunikative Wirkung auseinanderfallen können.
+
+**Zur Vertiefung:** Hätte Hessen 2017 versucht, die Todesstrafe tatsächlich zu vollstrecken, hätte sich die Frage nicht erst bei Art. 31 GG gestellt. Schon Art. 102 GG als unmittelbar geltendes Bundesrecht hätte entgegengestanden, zusätzlich Art. 1 Abs. 1 und Art. 2 Abs. 2 GG.
 :::
 :::
+
+# Der Stufenbau in der digitalen Regulierung
+
+Bis hierher klang der Stufenbau wie Staatsrechtsgeschichte. Er ist aber das Gerüst, in dem sich die gesamte Digitalregulierung bewegt, und ohne ihn lässt sich nicht erklären, warum manche Vorgaben sofort gelten und andere erst nach Jahren.
+
+Den Schlüssel liefert [Art. 288 AEUV](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:12016E288){target="_blank"}. Er unterscheidet die Handlungsformen der Union nach ihrer Verbindlichkeit:
+
+> „Die **Verordnung** hat allgemeine Geltung. Sie ist in allen ihren Teilen verbindlich und gilt unmittelbar in jedem Mitgliedstaat.
+> Die **Richtlinie** ist für jeden Mitgliedstaat, an den sie gerichtet wird, hinsichtlich des zu erreichenden Ziels verbindlich, überlässt jedoch den innerstaatlichen Stellen die Wahl der Form und der Mittel.
+> […] Die **Empfehlungen und Stellungnahmen** sind nicht verbindlich."
+
+Daraus folgen drei Beobachtungen, die Sie auf nahezu jeden digitalpolitischen Rechtsakt anwenden können.
+
+**Erstens: Verordnung heißt direkt.** Eine EU-Verordnung braucht kein deutsches Umsetzungsgesetz. Sie gilt unmittelbar, und zwar in allen Mitgliedstaaten im gleichen Wortlaut. Deshalb diskutiert man über die Datenschutz-Grundverordnung in Dublin und in Würzburg über denselben Text. Deutsche Vorschriften treten daneben nur dort, wo die Verordnung selbst dafür Raum lässt, etwa über sogenannte Öffnungsklauseln.
+
+**Zweitens: Richtlinie heißt Umweg.** Eine Richtlinie verpflichtet nur zum Ziel. Erst das nationale Umsetzungsgesetz schafft die Vorschriften, auf die sich Bürgerinnen und Unternehmen berufen. Sie haben dieses Muster in Einheit 5 bereits gesehen: Die Richtlinie (EU) 2019/770 über digitale Inhalte wirkt in Deutschland durch die §§ 327 ff. BGB, nicht aus sich heraus. Umsetzungsfristen, Umsetzungsdefizite und die Frage, was gilt, bevor umgesetzt wurde, sind deshalb ein eigenes Dauerthema des Europarechts.
+
+**Drittens: Nicht alles, was wie Recht klingt, ist verbindlich.** Empfehlungen, Leitlinien und Verhaltenskodizes stehen nicht im Stufenbau. Sie können erhebliche faktische Wirkung entfalten, etwa weil Aufsichtsbehörden sich an ihnen orientieren, aber sie verdrängen keine Norm und begründen keine Rechte. Wer sie bei der Falllösung wie ein Gesetz behandelt, macht einen Rangfehler.
+
+**Was das praktisch bedeutet.** Kollidiert eine deutsche Vorschrift mit einer EU-Verordnung, gilt das, was Sie oben gelernt haben: Anwendungsvorrang, keine Nichtigkeit. Die deutsche Norm bleibt im Gesetzblatt und wird nur insoweit verdrängt, wie die Verordnung reicht. Genau deshalb finden Sie in deutschen Gesetzen Vorschriften, die auf den ersten Blick überholt wirken: Sie sind nicht aufgehoben, sondern nur teilweise unanwendbar.
+
+Und noch ein Zusammenhang schließt sich hier. Weil die Union keine Kompetenz hat, deutsches Recht aufzuheben, bleibt der Anwendungsvorrang auf den konkreten Fall beschränkt. Die Kompetenzordnung bestimmt also nicht nur, **wer** regeln darf, sondern auch, **wie tief** der Vorrang reicht. Wie diese Kompetenzen zwischen Union und Mitgliedstaaten verteilt sind und was das Subsidiaritätsprinzip damit zu tun hat, ist Gegenstand der nächsten Einheit.
 
 # Wer kontrolliert die Einhaltung?
 
-Damit die Pyramide nicht einstürzt, wachen spezialisierte Hüter über die Grenzen:
+Damit die Pyramide nicht einstürzt, wachen verschiedene Instanzen über ihre Grenzen.
 
-1.  **EuGH**: Wacht über die Einheit und den Vorrang des EU-Rechts.
-2.  **BVerfG**: Prüft im Wege der Normenkontrolle, ob Gesetze mit dem Grundgesetz vereinbar sind.
-3.  **Fachgerichte**: Prüfen, ob untergesetzliche Normen (Satzungen/Verordnungen) mit den Parlamentsgesetzen im Einklang stehen.
+- Der **Europäische Gerichtshof** sichert Einheit und Vorrang des Unionsrechts, vor allem über das Vorabentscheidungsverfahren.
+- Das **Bundesverfassungsgericht** prüft im Wege der Normenkontrolle, ob Gesetze mit dem Grundgesetz vereinbar sind.
+- Die **Fachgerichte** prüfen, ob untergesetzliche Normen wie Satzungen und Verordnungen mit den Parlamentsgesetzen im Einklang stehen. Sie dürfen eine Rechtsverordnung selbst verwerfen.
 
-::: {.quick-check}
-Was passiert mit einem Gesetz, das gegen das Grundgesetz verstößt, wenn das BVerfG dies feststellt?
+Ein wichtiger Unterschied: Hält ein Fachgericht ein **Parlamentsgesetz** für verfassungswidrig, darf es nicht selbst entscheiden. Es muss das Verfahren aussetzen und dem Bundesverfassungsgericht vorlegen. Dieses **Verwerfungsmonopol** schützt die Entscheidung des Gesetzgebers davor, von jedem einzelnen Gericht beiseitegeschoben zu werden. Wie das organisatorisch abläuft, sehen wir in Einheit 8.
 
-- Es bleibt für Altfälle gültig.
-- **Es wird in der Regel für nichtig erklärt (ex tunc).**
-- Es wird nur für die Zukunft geändert.
+# Abrufteil: Glossar und Selbstkontrolle
+
+| Begriff | Kurzerklärung |
+|---|---|
+| Stufenbau | Hierarchische Ordnung der Normtypen |
+| Lex superior | Höherrangige Norm verdrängt niederrangige |
+| Lex specialis | Speziellere Norm geht der allgemeinen vor |
+| Lex posterior | Jüngere Norm verdrängt ältere, nur auf derselben Stufe |
+| Geltungsvorrang | Die unterlegene Norm wird nichtig |
+| Anwendungsvorrang | Die unterlegene Norm bleibt gültig, wird aber nicht angewendet |
+| Art. 25 GG | Allgemeine Regeln des Völkerrechts, Rang **über** den Gesetzen |
+| Art. 59 Abs. 2 GG | Vertragsvölkerrecht über Zustimmungsgesetz, Rang **eines** Gesetzes |
+| Art. 31 GG | Bundesrecht bricht Landesrecht, rangunabhängig, Nichtigkeit |
+| Ewigkeitsgarantie | Art. 79 Abs. 3 GG, änderungsfester Kern der Verfassung |
+| Verwerfungsmonopol | Nur das BVerfG darf Parlamentsgesetze für nichtig erklären |
+
+## Selbstkontrolle
+
+Schriftlich, ohne nachzuschlagen. Frage 3 greift auf Einheit 5 zurück.
+
+1. Ein bayerisches Landesgesetz von 2026 widerspricht einem Bundesgesetz von 2015. Welche Kollisionsregel greift, und warum nicht *lex posterior*?
+2. Nennen Sie den entscheidenden Unterschied in der Rechtsfolge zwischen einer Kollision mit Unionsrecht und einer Kollision nach Art. 31 GG.
+3. Warum ist die unionsrechtskonforme Auslegung aus Einheit 5 die mildere Lösung, bevor man überhaupt zum Anwendungsvorrang kommt?
+
+::: {.callout-note collapse="true" title="Vergleichsantworten"}
+**Zu 1.** Es greift Art. 31 GG, also der Vorrang des Bundesrechts; das Landesgesetz ist nichtig. *Lex posterior* scheidet aus, weil diese Regel nur **innerhalb derselben Rangstufe** gilt. Bundes- und Landesrecht stehen nicht auf derselben Stufe im Sinne dieser Regel, und die Rangfrage ist stets vorrangig zu prüfen. Zusätzlich wäre zu klären, ob der Bund für die Materie überhaupt zuständig war; fehlte ihm die Kompetenz, wäre umgekehrt das Bundesgesetz nichtig.
+
+**Zu 2.** Beim Unionsrecht gilt der **Anwendungsvorrang**: Die deutsche Norm bleibt gültig und wird nur im Kollisionsfall nicht angewendet. Bei Art. 31 GG gilt der **Geltungsvorrang**: Die Landesnorm wird nichtig. Der praktische Unterschied zeigt sich, wenn die vorrangige Norm wegfällt. Entfällt die EU-Verordnung, lebt das deutsche Recht wieder auf. Entfällt das Bundesgesetz, bleibt die Landesnorm trotzdem nichtig und müsste neu erlassen werden.
+
+**Zu 3.** Weil sie den Konflikt gar nicht erst entstehen lässt. Lässt sich die deutsche Norm so verstehen, dass sie dem Unionsrecht entspricht, ist dieses Verständnis zu wählen; dann gibt es keine Kollision und nichts muss zurücktreten. Erst wenn der Wortlaut oder der klar erkennbare Wille des Gesetzgebers das ausschließen, stellt sich die Vorrangfrage. Dieselbe Logik kennen Sie von der verfassungskonformen Auslegung: Auslegung vor Verwerfung.
 :::
 
-# Checkliste zur Selbstkontrolle
-
-Können Sie diese Fragen nach der Einheit beantworten?
-
-*   [ ] Können Sie die „Pyramide“ der Rechtsnormen von der Satzung bis zum EU-Recht skizzieren?
-*   [ ] Wissen Sie, was passiert, wenn eine Satzung gegen ein Bundesgesetz verstößt?
-*   [ ] Können Sie die drei lateinischen Kollisionsregeln (lex superior, lex posterior, lex specialis) erklären?
-
-Der Stufenbau stellt sicher, dass das Recht eine Einheit bleibt. In der nächsten Einheit beschäftigen wir uns damit, wie Gesetze in die Welt kommen. Es geht um die erste der drei Staatsgewalten: Die Gesetzgebung.
+Der Stufenbau sorgt dafür, dass das Recht trotz vieler Urheber eine Einheit bleibt. In der nächsten Einheit sehen wir uns an, wie Gesetze überhaupt in die Welt kommen. Es geht um die erste der drei Staatsgewalten: die Gesetzgebung.

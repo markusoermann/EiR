@@ -1,8 +1,10 @@
 ---
 title: "Methoden der Rechtsanwendung: Die Auslegung"
-subtitle: "Einführung in das Recht – Einheit 5: Die Kunst der Interpretation und Lückenfüllung"
+subtitle: "Einführung in das Recht – Einheit 5: Auslegungskanon, Wortlautgrenze und Lückenfüllung"
 date: last-modified
 lang: de
+toc-depth: 1
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
 
 # Autoren-Daten
 author:
@@ -12,133 +14,245 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Einführung in das Recht"
-version: "1.0"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
-format: handout-typst
+format:
+  moodle-html: default
+  reader-typst: default
 ---
+
+::: {.callout-tip title="Lernziele"}
+Nach dieser Einheit können Sie:
+
+- die vier klassischen Auslegungsmethoden benennen und ihren jeweiligen Ansatzpunkt erklären,
+- die Wortlautgrenze bestimmen und ihre Bedeutung für das Analogieverbot im Strafrecht begründen,
+- Analogie, Umkehrschluss und teleologische Reduktion voneinander abgrenzen,
+- die Auslegungsmethoden auf einen Zweifelsfall anwenden,
+- beurteilen, welches Auslegungsergebnis bei einem Methodenkonflikt vorzugswürdig ist, und die Wahl begründen.
+:::
 
 # Das Recht zwischen den Zeilen
 
-In der letzten Einheit haben wir gelernt, wie wir Fälle unter Normen subsumieren. Das setzt jedoch voraus, dass wir genau wissen, was ein Tatbestandsmerkmal (TBM) bedeutet. Doch die Sprache des Gesetzes ist kein statischer Binärcode. Sie ist dehnbar, manchmal zweideutig und verändert sich mit den gesellschaftlichen Umständen.So wie ein Wort vor 50 Jahren verstanden wurde, muss es heute nicht mehr verstanden werden.
+In der letzten Einheit haben Sie gelernt, Fälle unter Normen zu subsumieren. Das setzt voraus, dass feststeht, was ein Tatbestandsmerkmal bedeutet. Genau das steht aber oft nicht fest.
 
-Ziel der **Auslegung** ist es, die „richtige“ Definition eines Merkmals zu finden – eine Definition, die über den Einzelfall hinaus Bestand hat. Wir suchen nicht nach einer subjektiven Meinung, sondern nach dem objektivierten Gewollten. Wer das Recht anwenden will, muss es interpretieren können. Rechtswissenschaft innerhalb der "Welt des Sollens" geht somit grundsätzlich anders vor, als Naturwissenschaften oder quantitativ arbeitende empirische Sozialwissenschaften. Es geht um die Interpretation von Texten, das Herausarbeiten des Sinns und von Bedeutung. Willkommen in der Hermeneutik der Paragrafen.
+Die Sprache des Gesetzes ist kein Binärcode. Sie ist dehnbar, manchmal zweideutig, und ihre Bedeutung verschiebt sich mit den gesellschaftlichen Umständen. Ein Wort, das vor fünfzig Jahren eindeutig war, kann es heute nicht mehr sein. Hinzu kommt ein strukturelles Problem: Der Gesetzgeber schreibt für eine unbestimmte Zahl künftiger Fälle, von denen er die meisten nicht kennt. Er muss abstrakt formulieren, und jede Abstraktion erzeugt Unschärfen.
+
+Ziel der **Auslegung** ist es, den maßgeblichen Sinn einer Norm zu ermitteln, und zwar so, dass das Ergebnis über den Einzelfall hinaus trägt. Gesucht wird nicht Ihre persönliche Meinung, sondern der objektivierte Gehalt der Vorschrift. Darin unterscheidet sich die Rechtswissenschaft grundlegend von den Naturwissenschaften und von quantitativ arbeitenden Sozialwissenschaften: Es geht um die Interpretation von Texten und um die Begründung einer Bedeutung. Willkommen in der Hermeneutik.
 
 ::: {.drag-exercise}
-Die Auslegung ermittelt den *Sinngehalt* einer Rechtsnorm, wenn der *Wortlaut* nicht eindeutig ist.
+Lässt der *Wortlaut* einer Norm mehrere Deutungen zu, ermittelt die *Auslegung* ihren maßgeblichen Sinngehalt, und wo der Gesetzgeber einen Fall planwidrig ungeregelt gelassen hat, spricht man von einer *Regelungslücke*.
 :::
 
-# Der klassische Kanon der Auslegung
+# Der klassische Kanon
 
-Seit Friedrich Carl von Savigny im 19. Jahrhundert nutzen Jurist/-innen vier klassische Methoden, um Licht ins Dunkel unklarer Normen und Tatbestandsmerkmale zu bringen. Diese Methoden stehen nicht isoliert nebeneinander, sondern wirken im Idealfall wie Instrumente in einem Orchester zusammen.
+Die Methodenlehre verdankt ihre Grundstruktur Friedrich Carl von Savigny, der im 19. Jahrhundert vier **Elemente** der Auslegung unterschied: das grammatische, das logische, das historische und das systematische.
 
-## Wortlautauslegung (Grammatikalische Auslegung)
-Alles beginnt beim geschriebenen Wort. Wir fragen nach dem natürlichen Sprachgebrauch und dem grammatikalischen Aufbau. Der Wortlaut ist die „äußerste Grenze“ jeder Auslegung – was hier absolut nicht mehr drunter passt, darf auch nicht hineingelesen werden.
+Der heute gebräuchliche Kanon ist damit nicht identisch. An die Stelle von Savignys logischem Element ist die **teleologische** Auslegung getreten, also die Frage nach dem Zweck der Norm. Sie geht maßgeblich auf Rudolf von Jhering und seine Zweckjurisprudenz zurück. Savigny selbst hat den Zweck als eigenständiges Auslegungsprinzip gerade **abgelehnt**, weil er darin eine Einfallstelle für die Willkür des Interpreten sah.
+
+Dieser Streit ist nicht erledigt. Er lebt in jeder Diskussion darüber fort, wie weit ein Gericht eine Norm an neue Verhältnisse anpassen darf, ohne sich an die Stelle des Gesetzgebers zu setzen.
+
+Die vier Methoden stehen nicht in einer festen Rangordnung. Sie sind vier Zugänge zu derselben Frage.
 
 ::: {.flip-card}
-#### Wortlautauslegung
-Fragt nach der Bedeutung eines Begriffs im allgemeinen Sprachgebrauch oder im spezifischen juristischen Kontext.
+#### Grammatische Auslegung (Wortlaut)
+Fragt nach der Bedeutung des Begriffs im allgemeinen Sprachgebrauch oder, wo das Gesetz eine eigene Terminologie verwendet, im juristischen Sprachgebrauch. Sie ist der Ausgangspunkt jeder Auslegung und zugleich ihre äußerste Grenze.
 :::
-
-## Systematische Auslegung
-Keine Norm ist eine Insel. Wir betrachten die Stellung der Vorschrift im Gesetz. Steht sie im „Allgemeinen Teil“? Welche Normen stehen davor oder danach? Die Systematik setzt auf die Widerspruchsfreiheit der Rechtsordnung.
 
 ::: {.flip-card}
 #### Systematische Auslegung
-Ermittelt den Sinn aus dem Zusammenhang mit anderen Normen und der Stellung im Gesetz.
+Ermittelt den Sinn aus dem Zusammenhang mit anderen Normen und aus der Stellung der Vorschrift im Gesetz. Steht sie im Allgemeinen Teil? Was regeln die Nachbarnormen? Grundlage ist die Annahme, dass die Rechtsordnung widerspruchsfrei sein soll.
 :::
-
-## Historische Auslegung
-Was wollte der Gesetzgeber eigentlich? Wir blicken dazu in „Protokolle“ und Gesetzentwürfe. Hier unterscheiden wir zwischen dem subjektiven Willen der historischen Akteure und dem objektiven Sinn, den die Norm im heutigen Gefüge entfaltet.
 
 ::: {.flip-card}
 #### Historische Auslegung
-Sucht nach dem Willen des historischen Gesetzgebers und der Entstehungsgeschichte der Norm.
+Fragt nach der Entstehungsgeschichte und dem Willen des historischen Gesetzgebers. Quellen sind Gesetzentwürfe, Begründungen und Ausschussprotokolle. Zu unterscheiden ist der subjektive Wille der Beteiligten vom objektiven Sinn, den die Norm heute trägt.
 :::
-
-## Teleologische Auslegung (Sinn und Zweck)
-Das „Telos“ ist das Ziel. Wir fragen: Welchen Zweck verfolgt die Norm heute? Welches gesellschaftliche Problem soll sie lösen? Für viele ist dies die wichtigste Methode, da sie das Recht lebendig hält und an die sich wandelnden gesellschaftlichen Verhältnisse anpasst.
 
 ::: {.flip-card}
-#### Teleologische Auslegung
-Bestimmt den Sinn der Norm nach ihrem Zweck (Ratio Legis) und den verfolgten Interessen.
+#### Teleologische Auslegung (Sinn und Zweck)
+Fragt nach dem Zweck der Norm, der *ratio legis*: Welches Problem soll sie lösen, welche Interessen schützt sie? Diese Methode hält das Recht anschlussfähig an gewandelte Verhältnisse und ist deshalb zugleich die umstrittenste.
 :::
 
-::: {.details}
-#### Exkurs: Verfassungskonforme Auslegung
-Sollten mehrere Deutungen einer Norm möglich sein, ist stets diejenige zu wählen, die mit dem **Grundgesetz** im Einklang steht. Das Verfassungsrecht wirkt wie ein Filter und Leuchtturm auf alle Rechtsgebiete.
-:::
+# Die Wortlautgrenze
+
+Ein Punkt verdient besondere Aufmerksamkeit, weil er regelmäßig missverstanden wird. Sie werden häufig lesen, der Wortlaut sei die „äußerste Grenze" jeder Auslegung. Das stimmt, aber es gilt nur für die Auslegung im engeren Sinn.
+
+**Innerhalb** des möglichen Wortsinns bewegen Sie sich im Raum der Auslegung. **Jenseits** davon beginnt die **Rechtsfortbildung**, für die andere und strengere Voraussetzungen gelten. Die Analogie, die wir gleich behandeln, ist genau das: keine Auslegung, sondern Rechtsfortbildung.
+
+Diese Unterscheidung wird dort scharf, wo der Staat straft. [Art. 103 Abs. 2 GG](https://www.gesetze-im-internet.de/gg/art_103.html){target="_blank"} bestimmt: „Eine Tat kann nur bestraft werden, wenn die Strafbarkeit gesetzlich bestimmt war, bevor die Tat begangen wurde." Wortgleich wiederholt das [§ 1 StGB](https://www.gesetze-im-internet.de/stgb/__1.html){target="_blank"}.
+
+Daraus folgt das **Analogieverbot zu Lasten des Täters**. Eine Strafnorm darf nicht auf Fälle erstreckt werden, die ihr Wortlaut nicht mehr deckt, auch wenn sie nach Sinn und Zweck gleich behandelt gehörten. Hier ist der Wortlaut nicht nur Auslegungsgrenze, sondern verfassungsrechtliche Schranke. Der Gesetzgeber muss nachbessern, nicht das Gericht.
+
+Sie sehen das Prinzip aus Einheit 1 in Betrieb: Recht begrenzt den Staat. Die Bürgerin soll vorher wissen können, was strafbar ist. Im Zivilrecht gilt das Analogieverbot nicht, weil dort niemand bestraft wird und die Rechtsordnung lückenlos entscheiden muss. Ein Zivilgericht darf eine Klage nicht mit der Begründung abweisen, das Gesetz schweige zum Fall.
+
+# Die vier Methoden an einem Fall
+
+Theorie wird erst brauchbar, wenn man sie einmal vollständig durchgespielt hat. Nehmen wir eine Frage, die für Ihren Studiengang nahe liegt und die Gerichte jahrzehntelang beschäftigt hat.
+
+**Die Frage:** Ist Software eine „Sache"?
+
+Das klingt nach Haarspalterei, hat aber erhebliche Folgen. [§ 90 BGB](https://www.gesetze-im-internet.de/bgb/__90.html){target="_blank"} bestimmt: „Sachen im Sinne des Gesetzes sind nur körperliche Gegenstände." An den Sachbegriff knüpfen zahlreiche Vorschriften an, unter anderem das Kaufrecht und damit die Gewährleistung. Wer ein fehlerhaftes Programm erwirbt, hat ein handfestes Interesse an der Antwort.
+
+**Grammatische Auslegung.** Das Wort „nur" ist eine Einschränkung, und „körperlich" verlangt Stofflichkeit. Ein Programm ist eine Folge von Informationen. Der Datenträger ist körperlich, das Programm selbst nicht. Der Wortlaut spricht also deutlich **gegen** die Einordnung als Sache. Beachten Sie, dass hier eine **Legaldefinition** vorliegt: Das Gesetz definiert den Begriff selbst, und das verengt den Spielraum erheblich.
+
+**Systematische Auslegung.** § 90 BGB steht im Allgemeinen Teil und gilt damit für das gesamte BGB. Eine Ausdehnung des Sachbegriffs wirkte sich auf Eigentum, Besitz, Übereignung und Sachenrecht insgesamt aus. Wer Software zur Sache erklärt, müsste erklären, wie man an ihr Besitz begründet. Die Systematik rät zur Zurückhaltung.
+
+**Historische Auslegung.** Das BGB stammt von 1900. Der historische Gesetzgeber hat Software nicht bedacht, nicht bewusst ausgeschlossen. Sein Wille gibt zu dieser Frage schlicht nichts her. Das ist ein typischer Befund bei alten Kodifikationen und zugleich ein Beispiel dafür, dass eine Methode legitimerweise in Leere laufen kann.
+
+**Teleologische Auslegung.** Der Zweck der kaufrechtlichen Gewährleistung ist der Schutz dessen, der gegen Entgelt etwas Mangelhaftes erhält. Dieses Schutzbedürfnis besteht bei Software genauso wie bei einem Toaster. Der Zweck spricht also **für** eine Gleichbehandlung.
+
+**Der Konflikt.** Wortlaut und Systematik ziehen in die eine, der Zweck in die andere Richtung. Genau das ist der Normalfall in schwierigen Fällen, und hier zeigt sich, warum die Methodenwahl begründet werden muss. Die Rechtsprechung hat lange differenziert und auf Datenträger verkörperte Standardsoftware kaufrechtlich behandelt, während die Einordnung reiner Downloads umstritten blieb.
+
+**Wie die Sache ausging.** Die interessanteste Pointe ist eine methodische: Den Streit hat am Ende nicht die Auslegung entschieden, sondern der Gesetzgeber. Seit dem 1. Januar 2022 regelt der neue Titel 2a des BGB die **Verträge über digitale Produkte** in den [§§ 327 bis 327u BGB](https://www.gesetze-im-internet.de/bgb/__327.html){target="_blank"}, eingefügt zur Umsetzung der Richtlinie (EU) 2019/770. Für den Kauf digitaler Inhalte verweist [§ 453 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__453.html){target="_blank"} auf dieses Regime. Es erfasst sogar Verträge, in denen Verbraucher keinen Preis zahlen, sondern personenbezogene Daten bereitstellen.
+
+Daraus folgt eine Lehre, die über das Beispiel hinausreicht: **Auslegung ist Ersatzvornahme, keine Dauerlösung.** Wo eine Frage grundsätzlich und dauerhaft klärungsbedürftig ist, gehört die Entscheidung ins Parlament, dass sie durch ein formelles Gesetz treffen sollte. Die Gerichte überbrücken die Zeit bis dahin. Wer das umdreht und vom Gericht die Grundsatzentscheidung erwartet, verschiebt Demokratie in die Justiz.
+
+# Wenn die Methoden sich widersprechen
+
+Die Lehrbuchdarstellung erweckt den Eindruck, die vier Methoden führten gemeinsam zu einem Ergebnis. In schwierigen Fällen tun sie das gerade nicht, und dann beginnt die eigentliche juristische Arbeit.
+
+Es gibt **keine verbindliche Rangfolge** der Methoden. Was es gibt, sind anerkannte Vorzugsregeln:
+
+- **Der Wortlaut zieht die äußere Grenze.** Ein Ergebnis, das er nicht mehr trägt, ist keine Auslegung mehr. Das ist die einzige wirklich harte Regel.
+- **Je jünger die Norm, desto schwerer wiegt die Entstehungsgeschichte.** Bei einem Gesetz von vorletztem Jahr ist der Wille des Gesetzgebers noch gegenwärtig; bei einer Norm von 1900 hat sich der Regelungsgegenstand oft vollständig gewandelt.
+- **Je stärker der gesellschaftliche Wandel, desto schwerer wiegt der Zweck.** Das ist der Punkt, an dem Savignys Einwand aktuell bleibt: Wer den Zweck zu großzügig bestimmt, ersetzt die Entscheidung des Parlaments durch die eigene.
+- **Die Systematik schlägt isolierte Wortklauberei.** Ein Ergebnis, das die Nachbarnormen sinnlos machen würde, ist regelmäßig falsch.
+
+Für Ihre Argumentationen zu einem Fall heißt das: Führen Sie bei einem echten Zweifelsfall alle einschlägigen Methoden vor, benennen Sie offen, wenn sie auseinanderlaufen, und **entscheiden Sie sich begründet**.
+
+## Auslegung im Mehrebenensystem
+
+Zwei weitere Formen gehören heute zum Pflichtprogramm.
+
+Die **verfassungskonforme Auslegung** verlangt: Lassen mehrere Deutungen einer Norm sich vertreten, ist diejenige zu wählen, die mit dem Grundgesetz vereinbar ist. Sie wurde vom Bundesverfassungsgericht entwickelt und setzt den Vorrang der Verfassung praktisch um. Ihre Grenze liegt dort, wo sie dem Wortlaut und dem klar erkennbaren Willen des Gesetzgebers Gewalt antun müsste. Dann bleibt nur, die Norm für verfassungswidrig zu erklären.
+
+Die **unionsrechtskonforme Auslegung** verlangt dasselbe im Verhältnis zum Recht der Europäischen Union. Besondere Bedeutung hat sie bei Vorschriften, die eine Richtlinie umsetzen: Sie sind im Licht des Richtlinienziels auszulegen. Warum das so ist und wie sich Unionsrecht und nationales Recht zueinander verhalten, klären wir in der nächsten Einheit.
 
 # Wenn das Gesetz schweigt: Lückenfüllung
 
-Manchmal stößt selbst die beste Interpretation an Grenzen, weil der Gesetzgeber schlicht etwas vergessen hat oder eine neue Entwicklung noch nicht geregelt ist. Dann sprechen wir von einer **planwidrigen Regelungslücke**.
+Manchmal stößt auch die sorgfältigste Interpretation an eine Grenze, weil der Gesetzgeber einen Fall schlicht nicht bedacht hat. Voraussetzung jeder Lückenfüllung ist eine **planwidrige Regelungslücke**. Beide Wörter zählen: Es muss eine Lücke geben, und sie muss dem Plan des Gesetzes widersprechen. Hat der Gesetzgeber bewusst nichts geregelt, liegt keine Lücke vor, sondern eine Entscheidung.
 
-## Die Analogie
-Wir wenden eine bestehende Regel auf einen ähnlichen, aber nicht geregelten Fall an.
-*   **Voraussetzung:** Planwidrige Lücke und vergleichbare Interessenlage.
-*   **Wichtig:** Im Strafrecht gilt ein striktes **Analogieverbot** zu Lasten des Täters (*nulla poena sine lege*).
+**Die Analogie.** Eine bestehende Regel wird auf einen ähnlichen, nicht geregelten Fall angewendet. Voraussetzungen sind die planwidrige Lücke und eine vergleichbare Interessenlage. Im Strafrecht gilt das Vverbot von Analogien zu Lasten des Täters aus Art. 103 Abs. 2 GG.
 
-## Der Umkehrschluss (Argumentum e contrario)
-Hier folgern wir aus dem Schweigen des Gesetzes, dass eine Regelung für diesen Fall gerade *nicht* gelten soll. Wenn das Gesetz nur A und B nennt, ist C bewusst ausgeschlossen.
+**Der Umkehrschluss** (*argumentum e contrario*). Aus dem Schweigen wird gefolgert, dass die Regelung gerade nicht gelten soll. Nennt das Gesetz nur A und B, ist C bewusst ausgeschlossen.
 
-## Teleologische Reduktion
-Das Gegenteil der Analogie: Ein Fall fällt zwar unter den Wortlaut einer Norm, aber nach Sinn und Zweck sollte er eigentlich nicht erfasst sein. Wir „reduzieren“ den Anwendungsbereich der Norm.
+Analogie und Umkehrschluss sind die beiden entgegengesetzten Antworten auf dieselbe Beobachtung, nämlich dass ein Fall nicht geregelt ist. Welche richtig ist, entscheidet allein die Frage, ob die Lücke planwidrig ist. Das lässt sich nicht aus dem Schweigen selbst ablesen, sondern nur aus Zweck und Systematik des Gesetzes.
+
+**Die teleologische Reduktion.** Der umgekehrte Fall: Ein Sachverhalt fällt unter den Wortlaut, soll aber nach Sinn und Zweck nicht erfasst sein. Der Anwendungsbereich der Norm wird entsprechend zurückgenommen.
 
 ::: {.quick-check}
-Welches Instrument nutzt man, wenn ein Fall zwar im Wortlaut erfasst ist, aber der Normzweck die Anwendung in diesem speziellen Fall unbillig erscheinen lässt?
+Ein Fall ist vom Wortlaut der Norm erfasst, die Anwendung widerspricht aber erkennbar ihrem Zweck. Welches Instrument greift?
 
 - Analogie
 - Umkehrschluss
 - **Teleologische Reduktion**
+- Verfassungskonforme Auslegung
 :::
 
-Nutzen Sie diesen Navigator, um Schritt für Schritt zu entscheiden, welches Instrument der Lückenfüllung im Einzelfall greift:
+Mit dem folgenden Navigator können Sie Schritt für Schritt entscheiden, welches Instrument im Einzelfall greift:
 
-<iframe src="widgets/kapitel-05/widget-luecken-navigator.html" 
+::: {.widget}
+<iframe src="widgets/kapitel-05/widget-luecken-navigator.html"
         width="100%" height="300px" frameborder="0"
-        title="Entscheidungs-Navigator Lückenfüllung">
+        title="Entscheidungs-Navigator zur Lückenfüllung">
 </iframe>
-
+:::
 
 # Rechtsdogmatik und Prüfungsschemata
 
-Warum streiten wir uns überhaupt? Weil die **Rechtsdogmatik** versucht, das Recht in ein logisches, widerspruchsfreies System zu bringen. Dabei bildet sich oft eine **herrschende Meinung (h.M.)** heraus – eine Ansicht, der die meisten Rechtswissenschaftler/-innen und vor allem die obersten Gerichte (BGH, BVerfG) folgen.
+Warum wird überhaupt gestritten, wenn es doch Methoden gibt? Weil die Methoden Begründungswege eröffnen, nicht Ergebnisse vorgeben. Die **Rechtsdogmatik** ist der Versuch, die Fülle der Normen und Entscheidungen in ein möglichst widerspruchsfreies System zu bringen. Dabei bildet sich zu vielen Fragen eine **herrschende Meinung** heraus, der die Mehrheit der Literatur und vor allem die obersten Gerichte folgen.
 
-Um komplexe Normen wie die Körperverletzung ([§ 223 StGB](https://www.gesetze-im-internet.de/stgb/__223.html){target="_blank"}) oder den Sachmangel ([§ 434 BGB](https://www.gesetze-im-internet.de/bgb/__434.html){target="_blank"}) sicher anzuwenden, nutzen Jurist/-innen **Prüfungsschemata**. Das sind mehr oder weniger feststehende Anweisungen dazu, wie bestimmte Normenkpmplexe oder Ansprüche zu prüfen sind. Sie sind die algorithmische Struktur der Juristerei.
+Behalten Sie dabei im Blick, was Sie aus Einheit 3 wissen: Die herrschende Meinung ist keine Rechtsquelle. Sie ist ein gut begründeter überwiegender Konsens, und sie kann sich ändern. Wer sie zitiert, hat nicht argumentiert, sondern auf eine Argumentation verwiesen.
 
-# Recherche: Wo liegen die Antworten?
+## Wie man einen Meinungsstreit darstellt
 
-Sollten Sie in einer Übung oder später im Beruf nicht weiterkommen, helfen Ihnen diese Quellen:
+Wenn die Methoden auseinanderlaufen, bilden sich Meinungen, und irgendwann stehen Sie bei einer Falllösung vor einem Streitstand. Dafür gibt es eine bewährte Reihenfolge:
 
-1.  **Kommentare:** Erläutern Paragraf für Paragraf (z. B. der „Palandt“ / jetzt „Grüneberg“ im BGB). Sie sind besonders hilfreich, um die herrschende Meinung zu einem Problem zu finden. Sie finden Sie in der Bibliothek oder online in Datenbanken wie BeckOnline.
+1. **Problem benennen.** Ein Satz, der sagt, woran sich der Streit entzündet. Nicht „Hier ist strittig, ob § 90 BGB anwendbar ist", sondern „Fraglich ist, ob der Sachbegriff auch unkörperliche Gegenstände erfasst."
+2. **Ansichten darstellen**, jeweils mit ihrem tragenden Argument. Eine Ansicht ohne Begründung ist eine Behauptung und wertlos.
+3. **Streitentscheid, wenn er nötig ist.** Führen beide Ansichten zum selben Ergebnis, schreiben Sie genau das und hören auf. Dieser Satz spart Zeit und zeigt Souveränität.
+4. **Eigene Entscheidung mit Begründung**, falls die Ansichten auseinanderfallen. Hier greifen Sie auf die Methoden zurück: Welches Argument trägt nach Wortlaut, Systematik, Entstehungsgeschichte und Zweck am weitesten?
 
-2.  **Rechtsprechung:** Datenbanken mit veröffentlichten Entscheidungen wie Juris zeigen, wie Gerichte entschieden haben.
+Der häufigste Fehler von Juristen bei der Begutachtung eines Falls ist, den Streit vorzuführen, ohne ihn zu entscheiden. Der zweithäufigste ist, ihn zu entscheiden, ohne ihn zu benötigen. Zu prüfen ist deshalb immer zuerst, ob es auf den Streit im konkreten Fall überhaupt ankommt.
 
-3.  **Lehrbücher:** Hier finden Sie die systematischen Grundlagen.
+Was Sie dagegen **nicht** brauchen, ist eine originelle eigene Position. Vertretbarkeit ist der Maßstab, nicht Richtigkeit. Und wenn Sie ein Gutachten Ihrer Rechtsabteilung oder einer beauftragten Kanzlei lesen, sollte sich dieses jeweils auf die herrschende Meinung stützen. Das klingt relativistisch, ist es aber nicht: Eine Begründung, die den Wortlaut überschreitet oder die Systematik zerstört, ist eben nicht vertretbar. Und ein Ergebnis eines Gutachtens, dass sich nur auf Mindermeinungen stützt, hat kaum Aussicht auf realen Erfolg, wenn es zur Entscheidung kommt.
 
-4. **LLMs?/Wikipedia?** Vertrauen Sie nicht darauf, dass rechtliche Informationen auf solchen Plattformen korrekt sind. Sinnvoll arbeiten können Sie mit spezialisierten Rechtsdatenbanken und LLMs.
+Aus der Dogmatik entstehen **Prüfungsschemata**: feststehende Reihenfolgen, in denen ein Anspruch, eien Rechtmäßigkeitsfrage oder ein Straftatbestand abgearbeitet wird. Sie sind die wiederverwendbaren Routinen der Juristerei. Sie ersparen es Jurstinnen, bei jedem Fall neu zu überlegen, in welcher Reihenfolge zu prüfen ist, und sie verhindern, dass Prüfungspunkte übersehen werden. Was sie nicht leisten: die Wertung an der entscheidenden Stelle.
 
+# Recherche: wo die Antworten liegen
 
+Wenn man nicht weiterkommt, helfen vier Quellengattungen, in dieser Reihenfolge:
 
-# Übung: Die Kunst der Auslegung
+1. **Der Normtext selbst.** Erstaunlich oft wird er übersprungen. Lesen auch Sie die entscheidenden Vorschriften vollständig, einschließlich der Absätze, auf die sie verweist.
+2. **Kommentare.** Sie erläutern Paragraph für Paragraph und sind der schnellste Weg zur herrschenden Meinung. Für das BGB ist ein Beispiel etwa der Grüneberg, der bis 2021 Palandt hieß. Zugang über die Bibliothek oder beck-online.
+3. **Rechtsprechung.** Datenbanken wie juris oder die Entscheidungsportale der Gerichte zeigen, wie konkret entschieden wurde.
+4. **Lehrbücher.** Für die systematischen Zusammenhänge, wenn Ihnen der Überblick fehlt.
 
-Wenden wir das Gelernte an einem Klassiker an.
+Ein Wort zu allgemeinen Sprachmodellen und zu Wikipedia: Verlassen Sie sich nicht darauf, dass rechtliche Aussagen dort zutreffen. Das Problem sind nicht nur Fehler, sondern **plausible** Fehler, also erfundene Fundstellen, veraltete Fassungen und Normen, die es nicht gibt.
+
+# Übung: die Kunst der Auslegung
 
 ::: {.case-study}
 #### Fall: Der Toilettenpapier-Irrtum
-Kunde K bestellt online bei einem Großhändler „25 Gros Rollen Toilettenpapier“. Er denkt dabei an 25 große Packungen. Tatsächlich ist „Gros“ eine alte Mengeneinheit für 12 x 12 (144) Stück. Der Händler liefert 3.600 Rollen. K möchte den Vertrag wegen Irrtums anfechten ([§ 119 BGB](https://www.gesetze-im-internet.de/bgb/__119.html){target="_blank"}).
+Die Leiterin eines Internats bestellt schriftlich „25 Gros Rollen Toilettenpapier". Sie stellt sich darunter 25 große Profi-Rollen vor. Tatsächlich ist „Gros" eine alte Mengeneinheit und bezeichnet zwölf Dutzend, also 144 Stück. Der Lieferant bringt 3.600 Rollen. Sie verweigert die Abnahme und will anfechten.
 
-**Aufgabe:** Wie ist der Begriff „Inhaltsirrtum“ in [§ 119 BGB](https://www.gesetze-im-internet.de/bgb/__119.html){target="_blank"} hier auszulegen? Hätte K wissen müssen, was ein „Gros“ ist? Nutzen Sie die teleologische Auslegung (Schutz des Verkehrs vs. Schutz des Irrenden).
+*Fall nach LG Hanau, NJW 1979, 721.*
+
+**Aufgabe:** Legen Sie den Begriff des Inhaltsirrtums in [§ 119 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__119.html){target="_blank"} aus und wenden Sie ihn an. Arbeiten Sie dabei mindestens mit Wortlaut und Zweck.
 
 ::: {.solution}
-1. **Wortlaut:** Ein Inhaltsirrtum liegt vor, wenn der Erklärende äußert, was er will, aber über die Bedeutung seiner Erklärung irrt. K wollte 25 Packungen, sagte aber „25 Gros“.
-2. **Teleologie:** Der Zweck des [§ 119 BGB](https://www.gesetze-im-internet.de/bgb/__119.html){target="_blank"} ist es, einerseits denjenigen zu schützen, der sich unbewusst verspricht, andererseits aber die Rechtssicherheit zu wahren.
-3. **Ergebnis:** Da „Gros“ kein allgemein gebräuchlicher Begriff im Alltag mehr ist, ist dem K ein Inhaltsirrtum zuzubilligen. Er darf anfechten, muss aber ggf. den Vertrauensschaden ersetzen ([§ 122 BGB](https://www.gesetze-im-internet.de/bgb/__122.html){target="_blank"}).
+**Lösung:**
+
+**Wortlaut.** § 119 Abs. 1 Alt. 1 BGB erfasst den Fall, dass jemand „über den Inhalt der Erklärung im Irrtum war". Der Erklärende sagt also genau das, was er sagen wollte, irrt aber über die Bedeutung des Gesagten. Die Bestellerin wollte „25 Gros" schreiben und hat das auch getan; sie irrte über die Bedeutung dieses Ausdrucks.
+
+**Abgrenzung durch Systematik.** Zu unterscheiden ist der Erklärungsirrtum nach Alternative 2, bei dem sich jemand verschreibt oder verspricht. Die Bestellerin hat sich nicht vertippt. Es geht um die Bedeutung des gewählten Wortes, also um Alternative 1.
+
+**Zweck.** § 119 BGB vermittelt zwischen zwei Interessen. Er schützt die Selbstbestimmung des Erklärenden, der nicht an etwas gebunden sein soll, das er so nicht wollte. Zugleich schützt er den Verkehr, der sich auf Erklärungen verlassen können muss. Dieser Ausgleich gelingt durch die Kombination aus Anfechtungsrecht und Schadensersatzpflicht: Wer anficht, kommt vom Vertrag los, haftet aber nach [§ 122 BGB](https://www.gesetze-im-internet.de/bgb/__122.html){target="_blank"} auf den Vertrauensschaden.
+
+**Subsumtion.** „Gros" ist im heutigen allgemeinen Sprachgebrauch nicht mehr geläufig und wird außerhalb des Großhandels kaum verwendet. Die Bedeutung erschließt sich einer durchschnittlichen Person nicht. Die Bestellerin unterlag deshalb einem Irrtum über den Inhalt ihrer Erklärung. So hat auch das Landgericht Hanau entschieden.
+
+**Ergebnis.** Sie kann anfechten, schuldet dem Lieferanten aber den Vertrauensschaden nach § 122 BGB, etwa Transport- und Rücknahmekosten.
+
+**Beachten Sie den Methodenkonflikt:** Hätte die Bestellerin im Großhandel gearbeitet, wo „Gros" ein geläufiger Fachbegriff ist, wäre derselbe Wortlaut anders auszulegen gewesen. Die grammatische Auslegung liefert hier kein Ergebnis ohne die Frage, auf wessen Sprachgebrauch es ankommt. Diese Frage beantwortet erst der Zweck der Norm.
 :::
 :::
 
 # Ausblick
 
-Nachdem wir nun wissen, wie man einzelne Normen „knackt“, schauen wir uns in der nächsten Einheit das große Ganze an: Die **Normenhierarchie**. Welches Gesetz gewinnt, wenn sich zwei widersprechen?
+Sie wissen jetzt, wie man die Beduetung einer einzelnen Norm erschließt. In der nächsten Einheit geht es um das große Ganze: Welche Norm setzt sich durch, wenn zwei einander widersprechen? Die **Normenhierarchie** beantwortet diese Frage, und sie erklärt zugleich, warum die unionsrechtskonforme Auslegung überhaupt verlangt werden kann.
+
+# Abrufteil: Glossar und Selbstkontrolle
+
+| Begriff | Kurzerklärung |
+|---|---|
+| Grammatische Auslegung | Bedeutung nach allgemeinem oder juristischem Sprachgebrauch |
+| Systematische Auslegung | Sinn aus Stellung im Gesetz und Zusammenhang mit anderen Normen |
+| Historische Auslegung | Entstehungsgeschichte und Wille des historischen Gesetzgebers |
+| Teleologische Auslegung | Zweck der Norm, die *ratio legis* |
+| Wortlautgrenze | Äußerste Grenze der Auslegung; darüber hinaus Rechtsfortbildung |
+| Analogieverbot | Im Strafrecht zu Lasten des Täters, Art. 103 Abs. 2 GG, § 1 StGB |
+| Planwidrige Regelungslücke | Ungeregelter Fall, dessen Fehlen dem Plan des Gesetzes widerspricht |
+| Analogie | Übertragung einer Regel auf einen ähnlichen, ungeregelten Fall |
+| Umkehrschluss | Aus dem Schweigen folgt der Ausschluss |
+| Teleologische Reduktion | Zurücknahme des Anwendungsbereichs trotz erfüllten Wortlauts |
+| Verfassungskonforme Auslegung | Vorrang der mit dem GG vereinbaren Deutung |
+| Herrschende Meinung | Begründeter Konsens, keine Rechtsquelle |
+
+## Selbstkontrolle
+
+Schriftlich, ohne nachzuschlagen. Frage 3 greift auf Einheit 3 zurück.
+
+1. Warum gilt das Analogieverbot im Strafrecht, im Zivilrecht aber nicht?
+2. Ein Gericht kommt mit der historischen Auslegung zu Ergebnis A, mit der teleologischen zu Ergebnis B. Wie geht es vor?
+3. Was ist der Unterschied zwischen einer planwidrigen Regelungslücke und einem normativen Tatbestandsmerkmal? Beide erfordern eine Wertung.
+
+::: {.callout-note collapse="true" title="Vergleichsantworten"}
+**Zu 1.** Weil im Strafrecht der Staat strafend in Freiheit und Eigentum eingreift. Art. 103 Abs. 2 GG verlangt, dass die Strafbarkeit vor der Tat gesetzlich bestimmt war, damit jede Person vorher wissen kann, was verboten ist. Eine Analogie würde die Strafbarkeit nachträglich ausdehnen. Im Zivilrecht steht keine Strafe im Raum, und das Gericht muss entscheiden, auch wenn das Gesetz schweigt.
+
+**Zu 2.** Es gibt keine feste Rangfolge, also muss es die Wahl begründen. Maßgeblich sind das Alter der Norm, die Erkennbarkeit des gesetzgeberischen Willens, das Ausmaß des gesellschaftlichen Wandels und die Grenze des Wortlauts. Das Gericht legt beide Ergebnisse offen, wägt ab und entscheidet. Verschweigen wäre der Fehler, nicht das Abwägen.
+
+**Zu 3.** Ein normatives Tatbestandsmerkmal steht **im Gesetz** und verlangt eine Wertung innerhalb des Wortlauts. Eine planwidrige Regelungslücke bedeutet, dass das Gesetz zu einer Frage gerade **nichts** sagt, obwohl es etwas sagen müsste. Im ersten Fall legen Sie aus, im zweiten bilden Sie Recht fort. Die Grenze zwischen beiden ist der mögliche Wortsinn.
+:::

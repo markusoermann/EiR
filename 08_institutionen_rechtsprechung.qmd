@@ -1,8 +1,10 @@
 ---
 title: "Institutionen des Rechts II – Rechtsprechung"
-subtitle: "Wer spricht das Recht? Von Würzburg bis Luxemburg"
+subtitle: "Einführung in das Recht – Einheit 8: Unabhängigkeit, Instanzenzug und Verfassungsgerichtsbarkeit"
 date: last-modified
 lang: de
+toc-depth: 1
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
 
 # Autoren-Daten
 author:
@@ -12,193 +14,244 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Einführung in das Recht"
-version: "1.0"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
-format: handout-typst
+format:
+  moodle-html: default
+  reader-typst: default
 ---
+
+::: {.callout-tip title="Lernziele"}
+Nach dieser Einheit können Sie:
+
+- die Garantien richterlicher Unabhängigkeit erklären,
+- die fünf Fachgerichtsbarkeiten nach ihrer Zuständigkeit unterscheiden,
+- den Instanzenzug einer Streitigkeit bis zum obersten Bundesgericht bestimmen,
+- Verfassungsbeschwerde und Vorabentscheidungsverfahren nach Voraussetzungen und Wirkung unterscheiden,
+- für einen gegebenen Konflikt analysieren, welches Gericht zuständig ist, und die Zuordnung begründen.
+:::
+
+::: {.callout-important title="Rechtsstand beachten"}
+Die Zuständigkeiten des Bundesverfassungsgerichts standen jahrzehntelang in Art. 93 GG. Sie stehen heute in **Art. 94 GG**; Art. 93 GG regelt nun die Organisation des Gerichts. Ältere Lehrbücher, Skripte und Internetquellen nennen überwiegend noch die alte Nummerierung. Prüfen Sie Fundstellen deshalb grundsätzlich am Normtext nach, auch wenn die Quelle seriös wirkt.
+:::
 
 # Einleitung und Verortung
 
-Nachdem wir uns intensiv mit der Entstehung von Gesetzen durch die Legislative befasst haben, wechseln wir nun die Perspektive: Was geschieht, wenn Gesetze im echten Leben auf Widerstand stoßen, missverstanden werden, Streitigkeiten entstehen oder sie schlicht ignoriert werden? Hier tritt die **Judikative** (Rechtsprechung) auf den Plan.
+In der letzten Einheit ging es darum, wie Gesetze entstehen. Jetzt wechseln wir die Perspektive: Was geschieht, wenn ein Gesetz im echten Leben auf Widerstand stößt, missverstanden wird oder schlicht ignoriert wird? Hier tritt die **Judikative** auf den Plan.
 
-In einem Rechtsstaat ist die Existenz unabhängiger Gerichte kein "Nice-to-have", sondern die conditio sine qua non. Ohne eine Instanz, die verbindlich klärt, was im Einzelfall Recht ist, bliebe ein Gesetz nur Papier. Wir betrachten heute, wie das System der Judikative in Deutschland und der EU strukturiert ist, um den Rechtsfrieden zu sichern.
+Unabhängige Gerichte sind im Rechtsstaat keine Annehmlichkeit, sondern Bedingung. Ohne eine Instanz, die verbindlich klärt, was im Einzelfall gilt, bliebe jedes Gesetz Papier. Sie erinnern sich an die Friedensfunktion aus Einheit 1: Wer sich in seinen Rechten verletzt sieht, zieht vor Gericht und nicht in den Krieg. Damit das trägt, muss das Gericht beiden Seiten als unparteiisch gelten.
 
 ::: {.drag-exercise}
-Die Judikative sorgt für den *Rechtsfrieden* und dient der *Kontrolle* von Legislative und Exekutive.
+Indem sie Streit verbindlich entscheidet, sichert die Judikative den *Rechtsfrieden*; indem sie das Handeln von Gesetzgebung und Verwaltung am Maßstab des Rechts misst, übt sie *Kontrolle* aus; und weil sie dabei weisungsfrei bleibt, spricht man von richterlicher *Unabhängigkeit*.
 :::
 
 # Grundprinzipien der Rechtsprechung
 
-Die Qualität einer Rechtsordnung bemisst sich nicht nur an den Paragraphen, sondern vor allem an der Integrität derjenigen, die sie anwenden. Unsere Verfassung hat daher Schutzmechanismen eingezogen, die verhindern sollen, dass Gerichte zum verlängerten Arm der Politik werden.
+Die Qualität einer Rechtsordnung bemisst sich nicht nur an ihren Paragraphen, sondern an der Integrität derer, die sie anwenden. Das Grundgesetz hat dafür Schutzmechanismen eingezogen.
 
-## Die Säulen der richterlichen Integrität
+## Richterliche Unabhängigkeit
 
-Das Grundgesetz verankert mehrere Prinzipien, die jedes Gerichtsverfahren prägen müssen.
+[Art. 97 Abs. 1 GG](https://www.gesetze-im-internet.de/gg/art_97.html){target="_blank"} lautet: „Die Richter sind unabhängig und nur dem Gesetz unterworfen." Dieser kurze Satz hat zwei Dimensionen, die Sie sauber trennen müssen:
 
-### Richterliche Unabhängigkeit ([Art. 97 GG](https://www.gesetze-im-internet.de/gg/art_97.html){target="_blank"})
+**Sachliche Unabhängigkeit.** Niemand darf einem Richter vorschreiben, wie er zu entscheiden hat, weder die Regierung noch ein Ministerium noch die eigene Gerichtspräsidentin. Weisungen in der Sache sind unzulässig. Ein Richter darf gegen die Regierung entscheiden, ohne dafür Konsequenzen fürchten zu müssen.
 
-Dies ist das Herzstück der Judikative. Richter sind nur dem Gesetz unterworfen. Wir unterscheiden dabei zwei Dimensionen:
+**Persönliche Unabhängigkeit.** Damit die sachliche Unabhängigkeit nicht leerläuft, schützt [Art. 97 Abs. 2 GG](https://www.gesetze-im-internet.de/gg/art_97.html){target="_blank"} den Status: Hauptamtlich und planmäßig endgültig angestellte Richter können gegen ihren Willen nur kraft richterlicher Entscheidung und nur aus gesetzlich bestimmten Gründen entlassen, versetzt oder in den Ruhestand versetzt werden.
 
-1. **Sachliche Unabhängigkeit:** Keine Regierung, kein Minister und auch keine Gerichtspräsidentin darf einem Richter vorschreiben, wie er zu entscheiden hat. Weisungen sind absolut unzulässig.
+Beides gehört zusammen. Wer um seine Stelle fürchten muss, braucht kein ausdrückliches Verbot mehr, um sich zu fügen. Deshalb ist die persönliche Unabhängigkeit keine Privilegierung des Berufsstandes, sondern eine Schutzvorkehrung für die Rechtsuchenden.
 
-2. **Persönliche Unabhängigkeit:** Um zu verhindern, dass Richter/-innen durch die Angst um ihren Job korrumpiert werden, sind sie grundsätzlich unkündbar und können nicht gegen ihren Willen versetzt werden.
+## Der gesetzliche Richter
 
-::: {.details}
-#### Exkurs: [Art. 97 Abs. 1 GG](https://www.gesetze-im-internet.de/gg/art_97.html){target="_blank"} im Detail
-„Die Richter sind unabhängig und nur dem Gesetz unterworfen.“ – Dieser kurze Satz schützt die gesamte Rechtsstaatlichkeit. Er bedeutet auch, dass ein Richter eine Entscheidung treffen darf, die der aktuellen Regierung missfällt, ohne berufliche Konsequenzen fürchten zu müssen.
-:::
+[Art. 101 Abs. 1 Satz 2 GG](https://www.gesetze-im-internet.de/gg/art_101.html){target="_blank"}: „Niemand darf seinem gesetzlichen Richter entzogen werden."
 
-### Der gesetzliche Richter ([Art. 101 GG](https://www.gesetze-im-internet.de/gg/art_101.html){target="_blank"})
+Der praktische Hintergrund ist handfest: Es darf nicht erst bei Prozessbeginn entschieden werden, wer den Fall übernimmt. Jedes Gericht hat deshalb einen im Voraus festgelegten **Geschäftsverteilungsplan**, der nach abstrakten Merkmalen bestimmt, welcher Spruchkörper zuständig ist, etwa nach Aktenzeichen oder Anfangsbuchstaben. Niemand kann sich seinen Richter aussuchen, und niemand kann ihm einen Richter zuteilen, um ein bestimmtes Ergebnis zu erreichen.
 
-Niemand darf seinem gesetzlichen Richter entzogen werden. Was klangvoll klingt, hat einen sehr praktischen Hintergrund: Es darf nicht erst bei Prozessbeginn ausgewürfelt werden, wer den Fall übernimmt. Durch einen im Voraus feststehenden **Geschäftsverteilungsplan** wird innerhalb eines Gerichts sichergestellt, dass man sich seinen Richter nicht "aussuchen" kann – und der Staat ihn nicht "zuteilen" kann, um ein bestimmtes Ergebnis herbeizuführen.
+Während Art. 97 GG also schützt, **wie** entschieden wird, schützt Art. 101 GG, **wer** entscheidet. Beide zusammen wehren Einflussnahme ab, setzen aber an verschiedenen Punkten an.
 
-### Rechtliches Gehör ([Art. 103 Abs. 1 GG](https://www.gesetze-im-internet.de/gg/art_103.html){target="_blank"})
+## Rechtliches Gehör
 
-Ein Verfahren, in dem eine Partei nicht zu Wort kommt, ist kein faires Verfahren. Jeder Beteiligte hat das Recht, sich vor einer Entscheidung zu den entscheidungserheblichen Tatsachen zu äußern.
+[Art. 103 Abs. 1 GG](https://www.gesetze-im-internet.de/gg/art_103.html){target="_blank"} gibt jedem Beteiligten das Recht, sich vor der Entscheidung zu den entscheidungserheblichen Tatsachen zu äußern. Ein Verfahren, in dem eine Seite nicht zu Wort kommt, ist kein faires Verfahren. Praktisch bedeutet das auch, dass das Gericht den Vortrag zur Kenntnis nehmen und erwägen muss; es darf ihn nicht einfach übergehen.
 
 ::: {.quick-check}
-Welches Prinzip verhindert die Beinflussung der Rechtsprechung durch die Exekutive?
+Ein Ministerium weist eine Richterin an, einen bestimmten Fall in seinem Sinne zu entscheiden. Welche Garantie ist unmittelbar verletzt?
 
-- Rechtliches Gehör
-- **Gesetzlicher Richter ([Art. 101 GG](https://www.gesetze-im-internet.de/gg/art_101.html){target="_blank"})**
-- Öffentlichkeit der Verhandlung
+- **Die sachliche richterliche Unabhängigkeit, Art. 97 Abs. 1 GG**
+- Der gesetzliche Richter, Art. 101 Abs. 1 Satz 2 GG
+- Das rechtliche Gehör, Art. 103 Abs. 1 GG
+- Die Öffentlichkeit der Verhandlung
 :::
 
-### Transparenz und Prozessmaximen
+## Öffentlichkeit und Prozessmaximen
 
-Verhandlungen sind grundsätzlich **öffentlich**. Dies dient der Kontrolle der Justiz durch die Bürger. Niemand soll im Geheimen abgeurteilt werden. Ausnahmen sind eng (etwa zum Schutz der Privatsphäre, beispielsweise im Familienrecht oder bei jugendlichen Angeklagten im Strafverfahren).
+Verhandlungen sind grundsätzlich **öffentlich**. Das dient der Kontrolle der Justiz durch die Allgemeinheit: Niemand soll im Geheimen abgeurteilt werden. Ausnahmen sind eng gefasst, etwa zum Schutz der Privatsphäre in Familiensachen oder bei jugendlichen Angeklagten.
 
-Interessant ist zudem die Frage, wer das Verfahren eigentlich "steuert":
+Wer ein Verfahren steuert, hängt vom Rechtsgebiet ab. Hier knüpfen wir an Einheit 2 an und ergänzen die dort eingeführte Unterscheidung um eine zweite Ebene:
 
-- **Zivilrecht:** Hier gilt die *Dispositionsmaxime*. „Wo kein Kläger, da kein Richter“. Die Parteien entscheiden selbst, ob sie klagen und worüber gestritten wird.
+| | Zivilprozess | Straf- und Verwaltungsprozess |
+|---|---|---|
+| **Wer bestimmt den Streitgegenstand?** | Die Parteien (**Dispositionsmaxime**): Wo kein Kläger, da kein Richter | Das öffentliche Interesse; der Staat verfolgt von Amts wegen |
+| **Wer trägt den Tatsachenstoff bei?** | Die Parteien (**Beibringungsgrundsatz**) | Das Gericht ermittelt selbst (**Amtsermittlungsgrundsatz**) |
 
-- **Straf- und Verwaltungsrecht:** Hier herrscht in der Regel der *Amtsermittlungsgrundsatz*. Das Gericht muss den Sachverhalt von sich aus erforschen, da ein öffentliches Interesse an der richtigen Entscheidung besteht.
-
----
+Verwechseln Sie die beiden Zeilen nicht. Die Dispositionsmaxime betrifft die Frage, **ob und worüber** gestritten wird, der Beibringungsgrundsatz die Frage, **wer den Stoff liefert**. Im Zivilprozess gelten beide, aber es sind zwei verschiedene Aussagen.
 
 # Der Aufbau der Gerichtsbarkeit in Deutschland
 
-Anders als in den USA, wo ein Supreme Court über allem thront, pflegt Deutschland eine Kultur der Spezialisierung. Wir haben fünf Fachgerichtsbarkeiten, die jeweils über einen eigenen Instanzenzug verfügen.
+Anders als in den Vereinigten Staaten, wo ein Supreme Court über allem thront, setzt Deutschland auf Spezialisierung. [Art. 95 Abs. 1 GG](https://www.gesetze-im-internet.de/gg/art_95.html){target="_blank"} errichtet fünf oberste Gerichtshöfe des Bundes, und jede Fachgerichtsbarkeit hat ihren eigenen Instanzenzug.
 
-## Die fünf Fachgerichtsbarkeiten
-
-Stellen Sie sich das System als fünf Säulen vor, die jeweils für spezifische Lebensbereiche zuständig sind:
-
-::: {.drag-exercise}
-Die *Ordentliche Gerichtsbarkeit* ist für Zivil- und Strafrecht zuständig, während die *Arbeitsgerichtsbarkeit* Streitigkeiten zwischen Arbeitgebern und Arbeitnehmern regelt.
+::: {.widget}
+<iframe src="widgets/kapitel-08/widget-fachgerichtsbarkeiten.html"
+        width="100%" height="500px" frameborder="0"
+        title="Interaktive Übersicht der fünf Fachgerichtsbarkeiten">
+</iframe>
 :::
 
-Die spezialisierte Struktur der deutschen Justiz lässt sich am besten als ein System aus fünf Säulen visualisieren:
-
-<iframe src="widgets/kapitel-08/widget-fachgerichtsbarkeiten.html" 
-        width="100%" height="500px" frameborder="0"
-        title="Interaktive Übersicht der 5 Fachgerichtsbarkeiten">
-</iframe>
-
 | Gerichtsbarkeit | Zuständigkeit | Oberstes Bundesgericht |
-|-----------------|---------------|-------------------------|
-| **Ordentliche** | Zivilrecht & Strafrecht | Bundesgerichtshof (BGH) |
-| **Verwaltungs-**| Bürger vs. Staat | Bundesverwaltungsgericht (BVerwG) |
-| **Arbeits-**    | Arbeitsrecht | Bundesarbeitsgericht (BAG) |
-| **Sozial-**     | Sozialversicherung, BAföG | Bundessozialgericht (BSG) |
-| **Finanz-**     | Steuern | Bundesfinanzhof (BFH) |
+|---|---|---|
+| **Ordentliche** | Zivilrecht und Strafrecht | Bundesgerichtshof (BGH) |
+| **Verwaltungs-** | Öffentlich-rechtliche Streitigkeiten, Bürger gegen Staat | Bundesverwaltungsgericht (BVerwG) |
+| **Arbeits-** | Arbeitsrecht | Bundesarbeitsgericht (BAG) |
+| **Sozial-** | Sozialversicherung, BAföG | Bundessozialgericht (BSG) |
+| **Finanz-** | Steuern und Abgaben | Bundesfinanzhof (BFH) |
+
+Beachten Sie die Rückbindung an Einheit 2: Die Zuordnung zu einer Gerichtsbarkeit folgt der Zuordnung zu einem Rechtsbereich, aber nicht immer deckungsgleich. Das Arbeitsrecht ist Privatrecht und hat dennoch einen eigenen Gerichtszweig. Und das Ordnungswidrigkeitenrecht ist öffentliches Recht, führt aber zur ordentlichen Gerichtsbarkeit.
+
+Das **Bundesverfassungsgericht** steht neben diesen fünf Säulen, nicht über ihnen. Es ist keine weitere Instanz, sondern ein eigenständiges Verfassungsorgan mit eigenem Prüfungsmaßstab.
 
 ## Der Weg durch die Instanzen
 
-Ein Rechtsstreit endet selten dort, wo er begonnen hat. Der Instanzenzug stellt sicher, dass Fehler korrigiert werden können. In der Regel durchläuft ein Fall bis zu zwei Instanzen, bevor er eventuell vor dem obersten Gericht des jeweiligen Fachbereichs landet. Beachten Sie dabei den entscheidenden Unterschied zwischen der Tatsachenprüfung und der reinen Rechtsprüfung:
+Ein Rechtsstreit endet selten dort, wo er beginnt. Der Instanzenzug soll Fehler korrigierbar machen. Entscheidend ist der Unterschied zwischen Tatsachen- und Rechtsprüfung.
 
-<iframe src="widgets/kapitel-08/widget-instanzenzug.html" 
+::: {.widget}
+<iframe src="widgets/kapitel-08/widget-instanzenzug.html"
         width="100%" height="450px" frameborder="0"
-        title="Simulator des Instanzenzugs: Berufung vs. Revision">
+        title="Simulator des Instanzenzugs: Berufung und Revision im Vergleich">
 </iframe>
-
-Wir unterscheiden dabei zwei Arten von Rechtsmitteln:
+:::
 
 ::: {.flip-card}
 #### Berufung
-In der Berufung wird der Fall erneut geprüft – sowohl **rechtlich** als auch **tatsächlich** (erneute Vernehmung von Zeugen und Erhebung von anderen Beweisen).
+Die zweite **Tatsacheninstanz**. Der Fall wird in rechtlicher und tatsächlicher Hinsicht neu geprüft; Zeugen können erneut vernommen und weitere Beweise erhoben werden. Neuer Tatsachenvortrag ist nur eingeschränkt möglich.
 :::
 
 ::: {.flip-card}
 #### Revision
-In der Revision wird das Urteil nur noch auf **Rechtsfehler** geprüft. Der Sachverhalt wird nicht neu aufgerollt. Wird auf die Berufung verzichtet und direkt Revision eingelegt, spricht man von einer **Sprungrevision**. 
+Die reine **Rechtsinstanz**. Geprüft wird nur, ob das Urteil auf einem Rechtsfehler beruht. Die vom Vordergericht festgestellten Tatsachen sind bindend. Übergeht man die Berufung und geht mit Zustimmung der Gegenseite direkt in die Revision, spricht man von **Sprungrevision**.
 :::
 
----
+Daraus folgt eine praktische Konsequenz, die Mandantschaften häufig überrascht: Wer in der Berufungsinstanz eine Zeugenaussage nicht angreift, kann das in der Revision nicht nachholen. **Tatsachen werden unten entschieden, Recht wird oben entschieden.** Wer das verwechselt, verliert den Fall nicht in der Sache, sondern am Verfahren.
 
 # Die Verfassungsgerichtsbarkeit
 
-Das **Bundesverfassungsgericht (BVerfG)** in Karlsruhe ist keine "Superrevisionsinstanz". Wer dort klagt, kann nicht einfach behaupten, das Amtsgericht habe die Zeugin falsch verstanden. Man muss rügen, dass eine Entscheidung gegen spezifisches *Verfassungsrecht* (z.B. Grundrechte) verstößt.
+Das **Bundesverfassungsgericht** in Karlsruhe ist nach [Art. 93 GG](https://www.gesetze-im-internet.de/gg/art_93.html){target="_blank"} ein allen übrigen Verfassungsorganen gegenüber selbständiger und unabhängiger Gerichtshof des Bundes. Es gliedert sich in zwei Senate mit je acht Richterinnen und Richtern, die je zur Hälfte von Bundestag und Bundesrat gewählt werden. Die Amtszeit beträgt zwölf Jahre, eine Wiederwahl ist ausgeschlossen. Dieser Ausschluss ist kein Detail: Wer nicht wiedergewählt werden kann, muss niemandem gefallen.
 
-Das Bundesverfassungsgericht agiert als "Hüter der Verfassung". Alle anderen Staatsgewalten sind an seine Urteile gebunden.
+Das Gericht ist ausdrücklich **keine Superrevisionsinstanz**. Wer dort klagt, kann nicht geltend machen, das Amtsgericht habe eine Zeugin falsch verstanden. Gerügt werden muss die Verletzung spezifischen **Verfassungsrechts**.
 
-### Wichtige Verfahrensarten am BVerfG
+Seine Entscheidungen binden nach [§ 31 Abs. 1 BVerfGG](https://www.gesetze-im-internet.de/bverfgg/__31.html){target="_blank"} „die Verfassungsorgane des Bundes und der Länder sowie alle Gerichte und Behörden", in bestimmten Fällen haben sie sogar Gesetzeskraft. Das ist, wie Sie aus Einheit 3 wissen, die gesetzliche Ausnahme vom Grundsatz, dass Gerichte nicht an Rechtsprechung gebunden sind.
 
-1.  **Verfassungsbeschwerde:** Der "Notanker" für den Bürger. Jeder kann sie erheben, wenn er sich durch den Staat unmittelbar in seinen Grundrechten verletzt sieht.
-2.  **Normenkontrolle:** Prüfung, ob ein Gesetz mit dem Grundgesetz vereinbar ist. Hierbei wird unterschieden zwischen der abstrakten und der konkreten Normenkontrolle. Die konkrete Normenkontrolle steht Instanzgerichten offen, wenn sie ein Gesetz für verfassungswidrig halten, auf dessen Gültigkeit es bei der Entscheidung ankommt. Die Abstrakte Normenkontrolle dient der verfassungsrechtlichen Prüfung von Bundes- oder Landesrecht unabhängig von einem konkreten Rechtsstreit und kann nur von bestimmten staatlichen Organen (Bundesregierung, Landesregierung oder einem Viertel der Mitglieder des Bundestages) beantragt werden.
-3.  **Organstreit:** Wenn sich die Verfassungsorgane des GG miteinander streiten (z.B. Bundestag gegen Bundesregierung).
+## Die wichtigsten Verfahrensarten
+
+**Verfassungsbeschwerde** ([Art. 94 Abs. 1 Nr. 4a GG](https://www.gesetze-im-internet.de/gg/art_94.html){target="_blank"}). Sie kann „von jedermann mit der Behauptung erhoben werden", durch die öffentliche Gewalt in einem Grundrecht oder in bestimmten grundrechtsgleichen Rechten verletzt zu sein. Dazu zählen unter anderem der gesetzliche Richter und das rechtliche Gehör aus Art. 101 und 103 GG. Wichtig: Vorher ist grundsätzlich der **Rechtsweg zu erschöpfen**; Art. 93 Abs. 5 GG erlaubt ausdrücklich, dies gesetzlich zur Voraussetzung zu machen. Die Verfassungsbeschwerde ist also der letzte Schritt, nicht der erste.
+
+**Abstrakte Normenkontrolle** ([Art. 94 Abs. 1 Nr. 2 GG](https://www.gesetze-im-internet.de/gg/art_94.html){target="_blank"}). Prüfung einer Norm ohne konkreten Rechtsstreit, auf Antrag der Bundesregierung, einer Landesregierung oder **eines Viertels der Mitglieder des Bundestages**. Dieses Quorum macht sie zu einem Instrument auch der parlamentarischen Minderheit.
+
+**Konkrete Normenkontrolle** ([Art. 100 Abs. 1 GG](https://www.gesetze-im-internet.de/gg/art_100.html){target="_blank"}). Hält ein Gericht ein Gesetz, auf dessen Gültigkeit es ankommt, für verfassungswidrig, muss es das Verfahren aussetzen und vorlegen. Hier liegt das **Verwerfungsmonopol** aus Einheit 6: Kein Fachgericht darf ein Parlamentsgesetz selbst für nichtig erklären.
+
+**Organstreit** ([Art. 94 Abs. 1 Nr. 1 GG](https://www.gesetze-im-internet.de/gg/art_94.html){target="_blank"}). Streit zwischen Verfassungsorganen über ihre wechselseitigen Rechte und Pflichten, etwa zwischen Bundestag und Bundesregierung oder zwischen einer Fraktion und dem Parlament.
 
 ::: {.quick-check}
-Darf das Bundesverfassungsgericht ein Urteil des BGH aufheben, nur weil es den Sachverhalt anders bewertet?
+Darf das Bundesverfassungsgericht ein Urteil des Bundesgerichtshofs aufheben, weil es den Sachverhalt anders würdigt?
 
-- Ja, es ist die oberste Instanz für alles.
-- **Nein, nur bei Verletzung von spezifischem Verfassungsrecht.**
+- Ja, es ist die oberste Instanz für alle Rechtsfragen
+- **Nein, es prüft nur die Verletzung spezifischen Verfassungsrechts**
+- Ja, aber nur in Strafsachen
+- Nein, es darf Urteile des BGH überhaupt nicht aufheben
 :::
-
----
 
 # Die Gerichtsbarkeit der Europäischen Union
 
-Da wir uns in der Europäischen Union in einem gemeinsamen Rechtsraum bewegen, muss das EU-Recht überall gleich angewendet werden. Dafür sorgt der **EuGH** in Luxemburg.
+In einem gemeinsamen Rechtsraum muss Unionsrecht überall gleich ausgelegt werden. Entschiede jedes nationale Gericht nach eigenem Verständnis, zerfiele die Einheit des Rechts in 27 Varianten. Dafür sorgt der **Gerichtshof der Europäischen Union** in Luxemburg.
 
 ::: {.flip-card}
 #### Vorabentscheidungsverfahren
-Nationale Gerichte legen dem EuGH Fragen zur Auslegung von EU-Recht vor. Die Antwort des EuGH ist bindend für das nationale Verfahren.
+Ein nationales Gericht legt dem Gerichtshof eine Frage zur Auslegung oder Gültigkeit von Unionsrecht vor und setzt sein Verfahren aus. Die Antwort bindet das vorlegende Gericht. Der Gerichtshof entscheidet dabei **nicht den Fall**, sondern nur die Rechtsfrage; den Fall entscheidet weiter das nationale Gericht.
 :::
 
-Der Prozess der Zusammenarbeit zwischen nationalen Gerichten und dem EuGH folgt einem festen Ablauf:
-
-<iframe src="widgets/kapitel-08/widget-eugh-vorlage.html" 
+::: {.widget}
+<iframe src="widgets/kapitel-08/widget-eugh-vorlage.html"
         width="100%" height="400px" frameborder="0"
-        title="Ablauf des Vorabentscheidungsverfahrens am EuGH">
+        title="Ablauf des Vorabentscheidungsverfahrens nach Art. 267 AEUV">
 </iframe>
+:::
 
-Dieses Instrument (Art. 267 AEUV) ist ein wichtiger Motor der europäischen Integration. Wenn ein deutsches Gericht zweifelt, ob eine EU-Richtlinie richtig angewendet wird, stoppt es das Verfahren und fragt in Luxemburg nach.
+Die Rechtsgrundlage ist [Art. 267 AEUV](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:12016E267){target="_blank"}, und hier liegt eine Unterscheidung, die regelmäßig übersehen wird:
 
----
+- **Untere Gerichte dürfen** vorlegen, wenn sie eine Entscheidung über die Frage für erforderlich halten.
+- **Letztinstanzliche Gerichte müssen** vorlegen. Absatz 3 lautet: Wird eine derartige Frage bei einem Gericht gestellt, „dessen Entscheidungen selbst nicht mehr mit Rechtsmitteln des innerstaatlichen Rechts angefochten werden können, so ist dieses Gericht **zur Anrufung des Gerichtshofs verpflichtet**."
 
-# Übung zur Anwendung: Welches Gericht ist zuständig?
+Diese Pflicht hat Zähne. Wer sie willkürlich verletzt, entzieht die Beteiligten ihrem gesetzlichen Richter im Sinne des Art. 101 Abs. 1 Satz 2 GG, denn der Gerichtshof ist in dieser Konstellation genau das. Damit wird aus einem europarechtlichen Verstoß zugleich ein verfassungsrechtlicher, der mit der Verfassungsbeschwerde gerügt werden kann. Sie sehen, wie die Ebenen ineinandergreifen.
 
-Prüfen Sie Ihr Verständnis anhand der folgenden Fälle:
+Das Vorabentscheidungsverfahren ist deshalb ein wesentlicher Motor der Integration: Nicht Brüssel setzt das Unionsrecht gegen die Mitgliedstaaten durch, sondern die nationalen Gerichte tun es selbst, nachdem sie in Luxemburg nachgefragt haben.
+
+# Übung: Welches Gericht ist zuständig?
 
 ::: {.case-study}
-#### Fall: Der Rempler (Zivilrecht)
-Ein Fußgänger wird auf dem Gehweg von einem Radfahrer angerempelt. Es geht um einen Schadenersatz von 2.500 €. Wo beginnt der Prozess?
+#### Fall: Drei Wege, drei Gerichte
+Ordnen Sie jeden Sachverhalt der zuständigen Gerichtsbarkeit und der ersten Instanz zu. Begründen Sie jeweils kurz.
+
+1. Ein Fußgänger wird auf dem Gehweg von einem Radfahrer angerempelt und verlangt 2.500 Euro Schadensersatz.
+2. Ein Bauherr beantragt eine Baugenehmigung. Die Gemeinde lehnt ab, weil das Gebäude zu hoch sei. Der Bauherr will dagegen vorgehen.
+3. Eine Arbeitnehmerin erhält eine Kündigung und hält sie für unwirksam.
 
 ::: {.solution}
-Die ordentliche Gerichtsbarkeit ist zuständig. Da der Streitwert unter 5.000 € liegt, beginnt das Verfahren beim **Amtsgericht (AG)**. Die nächste Instanz wäre das **Landgericht (LG)**.
+**Lösung:**
+
+**1. Ordentliche Gerichtsbarkeit, Zivilgericht.** Zwei gleichgeordnete Private streiten über Schadensersatz, das ist Privatrecht. Erste Instanz ist nach [§ 23 Nr. 1 GVG](https://www.gesetze-im-internet.de/gvg/__23.html){target="_blank"} das **Amtsgericht**, weil der Streitwert **zehntausend Euro** nicht übersteigt. Rechtsmittel wäre die Berufung zum Landgericht.
+
+*Hinweis zum Rechtsstand:* Die frühere Grenze von 5.000 Euro ist überholt. Ältere Skripte und Online-Quellen nennen sie noch häufig. Hier wirkt sich die Höhe im Ergebnis nicht aus, in Grenzfällen aber sehr wohl.
+
+**2. Verwaltungsgerichtsbarkeit.** Die Gemeinde handelt als Trägerin öffentlicher Gewalt durch Ablehnung eines Antrags, also durch Verwaltungsakt. Erste Instanz ist das **Verwaltungsgericht**. Welche Klageart statthaft ist, klären wir in der nächsten Einheit; da der Bauherr eine Genehmigung begehrt und nicht nur deren Aufhebung, deutet alles auf die Verpflichtungsklage.
+
+**3. Arbeitsgerichtsbarkeit.** Der Arbeitsvertrag ist ein privatrechtlicher Vertrag, das Arbeitsrecht gehört also zum Privatrecht. Zuständig ist dennoch ein eigener Gerichtszweig, erste Instanz ist das **Arbeitsgericht**. Das ist das Musterbeispiel dafür, dass Rechtsbereich und Gerichtszweig nicht deckungsgleich sein müssen.
+
+**Übergreifend:** Fragen Sie immer in dieser Reihenfolge. Erstens: Welcher Rechtsbereich? Zweitens: Gibt es einen Sondergerichtszweig? Drittens: Welche Instanz, abhängig von Streitwert oder Straferwartung?
 :::
 :::
 
-::: {.case-study}
-#### Fall: Der Bauantrag
-Ein Bauherr beantragt eine Baugenehmigung. Die Gemeinde lehnt den Antrag ab, da das geplante Gebäude zu hoch sei. Dagegen möchte der Bauherr klagen.
+# Abrufteil: Glossar und Selbstkontrolle
 
-::: {.solution}
-Hier geht es um eine Auseinandersetzung zwischen Bürger und Staat. Zuständig ist die **Verwaltungsgerichtsbarkeit**. 
+| Begriff | Kurzerklärung |
+|---|---|
+| Sachliche Unabhängigkeit | Keine Weisungen in der Sache, Art. 97 Abs. 1 GG |
+| Persönliche Unabhängigkeit | Schutz des Status vor Entlassung und Versetzung, Art. 97 Abs. 2 GG |
+| Gesetzlicher Richter | Vorab feststehende Zuständigkeit, Art. 101 Abs. 1 Satz 2 GG |
+| Geschäftsverteilungsplan | Abstrakte Vorabzuweisung der Fälle im Gericht |
+| Rechtliches Gehör | Recht auf Äußerung vor der Entscheidung, Art. 103 Abs. 1 GG |
+| Dispositionsmaxime | Die Parteien bestimmen, ob und worüber gestritten wird |
+| Beibringungsgrundsatz | Die Parteien liefern den Tatsachenstoff |
+| Amtsermittlungsgrundsatz | Das Gericht klärt den Sachverhalt von Amts wegen auf |
+| Berufung | Zweite Tatsacheninstanz, Tatsachen und Recht |
+| Revision | Reine Rechtsinstanz, Tatsachen sind bindend |
+| Verfassungsbeschwerde | Art. 94 Abs. 1 Nr. 4a GG, nach Erschöpfung des Rechtswegs |
+| Abstrakte Normenkontrolle | Art. 94 Abs. 1 Nr. 2 GG, Quorum ein Viertel des Bundestages |
+| Konkrete Normenkontrolle | Art. 100 Abs. 1 GG, Richtervorlage, Verwerfungsmonopol |
+| Vorabentscheidung | Art. 267 AEUV, Vorlagepflicht nur für letzte Instanz |
+
+## Selbstkontrolle
+
+Schriftlich, ohne nachzuschlagen. Frage 2 greift auf Einheit 6 zurück.
+
+1. Ein Gericht weicht von der gefestigten Rechtsprechung des Bundesgerichtshofs ab. Ist das zulässig? Und wäre die Antwort dieselbe, wenn es von einer Entscheidung des Bundesverfassungsgerichts abwiche?
+2. Warum darf ein Amtsgericht eine Rechtsverordnung selbst verwerfen, ein Parlamentsgesetz aber nicht?
+3. Der Bundesgerichtshof hält eine Frage des Unionsrechts für zweifelhaft, entscheidet aber ohne Vorlage nach Luxemburg. Welche zwei Rechtsverstöße kommen in Betracht?
+
+::: {.callout-note collapse="true" title="Vergleichsantworten"}
+**Zu 1.** Die Abweichung vom BGH ist zulässig. Gerichte sind nach Art. 97 Abs. 1 GG nur dem Gesetz unterworfen, nicht der Rechtsprechung anderer Gerichte; Richterrecht ist nach herrschender Auffassung nur Erkenntnisquelle (Einheit 3). Praktisch riskiert das Gericht die Aufhebung in der nächsten Instanz, rechtlich darf es so entscheiden. Beim Bundesverfassungsgericht ist es anders: § 31 Abs. 1 BVerfGG bindet alle Gerichte ausdrücklich, teils mit Gesetzeskraft. Eine Abweichung wäre hier rechtswidrig.
+
+**Zu 2.** Weil das Verwerfungsmonopol des Bundesverfassungsgerichts nur **Parlamentsgesetze** schützt. Art. 100 Abs. 1 GG verpflichtet zur Vorlage, wenn ein Gericht ein Gesetz für verfassungswidrig hält, auf dessen Gültigkeit es ankommt. Dahinter steht der Respekt vor der unmittelbar demokratisch legitimierten Entscheidung des Parlaments. Eine Rechtsverordnung stammt dagegen von der Exekutive; sie kann jedes Fachgericht an der gesetzlichen Ermächtigungsgrundlage messen und im Fall des Verstoßes unangewendet lassen.
+
+**Zu 3.** Erstens ein Verstoß gegen die Vorlagepflicht aus Art. 267 Abs. 3 AEUV, denn der Bundesgerichtshof entscheidet letztinstanzlich. Zweitens, sofern die Nichtvorlage willkürlich ist, eine Entziehung des gesetzlichen Richters nach Art. 101 Abs. 1 Satz 2 GG, weil der Gerichtshof der Europäischen Union insoweit gesetzlicher Richter ist. Das eröffnet den Weg zur Verfassungsbeschwerde und macht aus einem europarechtlichen Problem ein verfassungsrechtlich durchsetzbares.
 :::
-:::
 
----
-
-# Checkliste: Was Sie nach der Einheit wissen sollten
-
-- [ ] Können Sie die fünf obersten Gerichtshöfe des Bundes den Fachgerichtsbarkeiten zuordnen?
-- [ ] Kennen Sie den Unterschied zwischen sachlicher und persönlicher Unabhängigkeit der Richter?
-- [ ] Wissen Sie, was eine Revision von einer Berufung unterscheidet?
-- [ ] Können Sie erklären, warum der EuGH für die Einheitlichkeit des Rechts in der EU zentral ist?
-
-Wissen Sie eigentlich, warum Richter in Deutschland rote oder schwarze Roben tragen? Es geht um die Neutralität – die Person tritt hinter das Amt zurück. Sie sehen: Unabhängigkeit und Neutralität sind die Grundpfeiler der Judikative.
+Richterliche Unabhängigkeit und Neutralität sind die Grundpfeiler der Judikative, und sie zeigen sich bis in die Äußerlichkeiten: Die Robe lässt die Person hinter das Amt zurücktreten. In der nächsten Einheit kommen wir zur dritten Gewalt. Es geht um die Verwaltung, also um jene Stellen des Staates, mit der Sie im Alltag am häufigsten zu tun haben.

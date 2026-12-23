@@ -8,7 +8,11 @@ Dieses Projekt nutzt einen modernen **Single-Source-Publishing-Ansatz** auf Basi
 
 ## 🎓 Struktur der Lerneinheiten
 
-Das Repository ist in chronologische Einheiten gegliedert, die den Semesterverlauf abbilden.
+Das Repository ist in chronologische Einheiten gegliedert, die den Semesterverlauf abbilden: elf Lerneinheiten in dreizehn Skripten, da das Zivilrecht drei Teile umfasst.
+
+Jedes Skript beginnt mit einem Lernziel-Callout und endet mit einem **Abrufteil** aus Glossar und drei Selbstkontrollfragen, von denen mindestens eine auf eine frühere Einheit zurückgreift.
+
+Die Kursstruktur, die Lernziele, die Terminologie-Konventionen und der Prüfmaßstab für Umfang und Lesezeit stehen in `_curriculum.md`.
 
 ## 🛠 Interaktive Elemente (Widgets)
 
@@ -21,7 +25,7 @@ Die Widgets befinden sich im Verzeichnis `/widgets`.
 - **Framework:** [Quarto](https://quarto.org/)
 - **Templates:** https://github.com/c-kraus - Mit großem Dank an Prof. Dr. Christian Kraus!
 - **Skills für Gemini/Claude:** https://github.com/c-kraus/claude-code-skills - Mit großem Dank an Prof. Dr. Christian Kraus!
-- **Output-Formate:** `moodle-html` (via THWS-Erweiterung), `pdf`
+- **Output-Formate:** `moodle-html` und `reader-typst` (beide in jeder `.qmd` deklariert, ein `quarto render` erzeugt HTML und PDF)
 - **Widgets:** Vanilla HTML5, CSS3 und JavaScript (Inter UI Font-Stack)
 
 ## 📌 Zitation & DOI
@@ -29,16 +33,17 @@ Die Widgets befinden sich im Verzeichnis `/widgets`.
 Jedes Release dieses Repositories wird auf Zenodo archiviert und erhält eine zitierfähige DOI. Der Badge oben verweist auf die *Concept-DOI*, die immer auf die neueste Version auflöst.
 
 - **Concept-DOI (alle Versionen):** [10.5281/zenodo.22932556](https://doi.org/10.5281/zenodo.22932556)
-- **Diese Version (SoSe 26, v1.0.0):** [10.5281/zenodo.22932557](https://doi.org/10.5281/zenodo.22932557)
+- **Version SoSe 26 (v1.0.0):** [10.5281/zenodo.22932557](https://doi.org/10.5281/zenodo.22932557)
+- **Version SoSe 27 (v2.0.0):** DOI wird mit der Archivierung des Release vergeben.
 
-> Oermann, M. (2026). *Einführung in das Recht: Kursmaterialien* (Version 1.0.0) [Lehrmaterial]. Zenodo. https://doi.org/10.5281/zenodo.22932556
+> Oermann, M. (2027). *Einführung in das Recht: Kursmaterialien* (Version 2.0.0) [Lehrmaterial]. Zenodo. https://doi.org/10.5281/zenodo.22932556
 
 ```bibtex
 @misc{oermann_eir_2026,
   author       = {Oermann, Markus},
   title        = {Einführung in das Recht: Kursmaterialien},
-  year         = {2026},
-  version      = {1.0.0},
+  year         = {2027},
+  version      = {2.0.0},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.22932556},
   url          = {https://doi.org/10.5281/zenodo.22932556}

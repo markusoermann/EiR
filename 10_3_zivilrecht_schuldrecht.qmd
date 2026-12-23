@@ -1,8 +1,10 @@
 ---
-title: "Zivilrecht - Schuldrecht"
-subtitle: "Einheit 10.3: Schuldverhältnisse und Leistungsstörungen"
+title: "Zivilrecht – Schuldrecht: Schuldverhältnisse und Leistungsstörungen"
+subtitle: "Einführung in das Recht – Einheit 10.3: Wenn der Vertrag lebt und wenn er scheitert"
 date: last-modified
 lang: de
+toc-depth: 1
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
 
 # Autoren-Daten
 author:
@@ -12,156 +14,242 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Einführung in das Recht"
-version: "1.0"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
-format: handout-typst
+format:
+  moodle-html: default
+  reader-typst: default
 ---
+
+::: {.callout-tip title="Lernziele"}
+Nach dieser Einheit können Sie:
+
+- die Entstehungsgründe von Schuldverhältnissen unterscheiden,
+- Haupt-, Neben- und Schutzpflichten voneinander abgrenzen,
+- die Grundtatbestände der Leistungsstörung einordnen,
+- an einem Fall analysieren, welche Rechte dem Gläubiger zustehen, und die einschlägigen Anspruchsgrundlagen benennen.
+:::
 
 # Einordnung und Struktur
 
-Nachdem wir uns mit der Willenserklärung und dem Vertragsschluss beschäftigt haben, schauen wir uns nun an, was passiert, wenn der Vertrag erst einmal "lebt". Wir betreten das **Schuldrecht**, geregelt im 2. Buch des BGB. Wenn der Vertrag der Bauplan ist, dann ist das Schuldrecht die Hausordnung der laufenden Geschäftsbeziehung.
+Bisher ging es darum, wie ein Vertrag entsteht. Jetzt geht es darum, was passiert, wenn er lebt, und was gilt, wenn er scheitert. Wir betreten das **Schuldrecht** im zweiten Buch des BGB. Wenn der Vertrag der Bauplan ist, dann ist das Schuldrecht die Betriebsanleitung der laufenden Geschäftsbeziehung.
 
-Das Schuldrecht ist im BGB zweigeteilt – eine klassische juristische Architektur, die wir als "Klammertechnik" bezeichnen:
+Das Schuldrecht ist zweigeteilt, und zwar nach der **Klammertechnik**, die Sie aus Einheit 3 kennen:
 
-1.  **Allgemeines Schuldrecht ([§§ 241–432 BGB](https://www.gesetze-im-internet.de/bgb/index.html#BJNR001950896BJNE023202377){target="_blank"}):** Hier stehen die Regeln, die für *alle* Schuldverhältnisse gelten. Egal ob Sie ein Brötchen kaufen oder die Investoren für ihr KI-Startup gewinnen: Wie man eine Schuld erfüllt oder was bei Verspätung passiert, steht hier.
-2.  **Besonderes Schuldrecht ([§§ 433–853 BGB](https://www.gesetze-im-internet.de/bgb/index.html#BJNR001950896BJNE042602377){target="_blank"}):** Hier finden wir die Spezialregeln für konkrete Vertragstypen (z.B. Kauf, Miete, Werkvertrag) sowie gesetzliche Ansprüche, die ganz ohne Vertrag entstehen (z. B. Schadensersatz nach einem Unfall).
+1. Das **Allgemeine Schuldrecht** enthält die Regeln für *alle* Schuldverhältnisse. Ob Sie ein Brötchen kaufen oder eine Finanzierungsrunde für Ihr Startup abschließen: Wie eine Schuld erfüllt wird und was bei Verspätung gilt, steht hier.
+2. Das **Besondere Schuldrecht** enthält die Spezialregeln einzelner Vertragstypen wie Kauf, Miete und Werkvertrag sowie gesetzliche Ansprüche, die ganz ohne Vertrag entstehen.
 
-# Das Schuldverhältnis: Wer schuldet wem was?
+Die praktische Folge kennen Sie bereits: Bei fast jeder Frage müssen Sie an **zwei** Stellen nachsehen.
 
-Ein Schuldverhältnis ist eine rechtliche Sonderverbindung. Kraft dieser Verbindung ist der Gläubiger berechtigt, vom Schuldner eine Leistung zu fordern ([§ 241 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__241.html){target="_blank"}).
+# Das Schuldverhältnis
 
-## Entstehungsgründe: Woher kommen die Pflichten?
+Ein Schuldverhältnis ist eine rechtliche Sonderverbindung zwischen bestimmten Personen. Nach [§ 241 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__241.html){target="_blank"} ist der Gläubiger kraft dieser Verbindung berechtigt, vom Schuldner eine Leistung zu fordern.
 
-Warum muss ich überhaupt etwas tun? Das Gesetz kennt drei Wege:
+Die **Sonderverbindung** unterscheidet das Schuldrecht vom Sachenrecht: Ein Anspruch aus einem Schuldverhältnis richtet sich gegen eine bestimmte Person, das Eigentum dagegen gegen jedermann.
 
-1.  **Rechtsgeschäftlich (Vertrag):** Der Klassiker. Man einigt sich ([§ 433 BGB](https://www.gesetze-im-internet.de/bgb/__433.html){target="_blank"}).
-2.  **Gesetzlich:** Das Gesetz ordnet eine Pflicht an, auch wenn man sich nie geeinigt hat. Wer jemanden fahrlässig anrempelt, schuldet Schadensersatz ([§ 823 BGB](https://www.gesetze-im-internet.de/bgb/__823.html){target="_blank"}), ohne vorher einen "Anrempel-Vertrag" geschlossen zu haben.
-3.  **Rechtsgeschäftsähnlich:** Das ist die Vorstufe zum Vertrag. Schon wer einen Laden betritt, um nur mal zu schauen, tritt in ein Schutzverhältnis ein ([§ 311 Abs. 2 BGB](https://www.gesetze-im-internet.de/bgb/__311.html){target="_blank"}).
+## Woher die Pflichten kommen
+
+**Rechtsgeschäftlich**, also durch Vertrag. Der Normalfall, etwa der Kaufvertrag nach [§ 433 BGB](https://www.gesetze-im-internet.de/bgb/__433.html){target="_blank"}.
+
+**Gesetzlich.** Das Gesetz ordnet eine Pflicht an, auch wenn sich niemand geeinigt hat. Wer eine andere Person fahrlässig verletzt, schuldet Schadensersatz nach [§ 823 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__823.html){target="_blank"}, ohne jemals einen Vertrag geschlossen zu haben.
+
+**Rechtsgeschäftsähnlich**, also die Vorstufe zum Vertrag. Wer einen Laden betritt, um sich nur umzusehen, tritt bereits in ein Schuldverhältnis mit Schutzpflichten ein, [§ 311 Abs. 2 BGB](https://www.gesetze-im-internet.de/bgb/__311.html){target="_blank"}. Man spricht auch von *culpa in contrahendo*, dem Verschulden bei Vertragsanbahnung.
 
 ::: {.details}
-#### Der Sturz auf dem Salatblatt
-Ein Kunde rutscht im Supermarkt auf einem zerquetschten Salatblatt aus und bricht sich den Arm. Ein Kaufvertrag ist noch nicht zustande gekommen. Dennoch haftet der Ladeninhaber wegen der Verletzung von Schutzpflichten aus dem vorvertraglichen Schuldverhältnis gem. [§§ 280 Abs. 1, 311 Abs. 2, 241 Abs. 2 BGB](https://www.gesetze-im-internet.de/bgb/__280.html){target="_blank"}.
+#### Exkurs: Der Sturz auf dem Salatblatt
+Eine Kundin rutscht im Supermarkt auf einem zerquetschten Salatblatt aus und bricht sich den Arm. Ein Kaufvertrag ist noch nicht geschlossen, sie hatte noch nichts in den Wagen gelegt.
+
+Nach der reinen Vertragslogik stünde sie schuldrechtlich mit leeren Händen da. Das Gesetz sieht es anders: Mit der Aufnahme von Vertragsverhandlungen oder der Anbahnung eines Vertrags entsteht nach § 311 Abs. 2 BGB ein Schuldverhältnis mit Pflichten nach [§ 241 Abs. 2 BGB](https://www.gesetze-im-internet.de/bgb/__241.html){target="_blank"}. Der Ladeninhaber muss die Verkaufsräume verkehrssicher halten. Verletzt er diese Pflicht, haftet er nach [§ 280 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__280.html){target="_blank"} in Verbindung mit §§ 311 Abs. 2, 241 Abs. 2 BGB.
+
+**Warum das wichtig ist:** Die Haftung aus dem Schuldverhältnis ist für die Geschädigte oft günstiger als die deliktische aus § 823 BGB. Nach § 280 Abs. 1 Satz 2 BGB wird das Vertretenmüssen nämlich **vermutet**: Der Ladeninhaber muss beweisen, dass er die Pflichtverletzung nicht zu vertreten hat, und nicht umgekehrt. Über die Beweislast entscheidet sich die Sache in der Praxis häufiger als über die materielle Rechtslage.
 :::
 
-## Die Pflichten im Detail ([§ 241 BGB](https://www.gesetze-im-internet.de/bgb/__241.html){target="_blank"})
+## Die Pflichtenstruktur
 
-Nicht jede Pflicht wiegt gleich schwer. Wir sezieren das Schuldverhältnis in zwei Schichten:
+Nicht jede Pflicht wiegt gleich schwer. [§ 241 BGB](https://www.gesetze-im-internet.de/bgb/__241.html){target="_blank"} unterscheidet zwei Schichten.
 
-### 1. Leistungspflichten ([§ 241 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__241.html){target="_blank"})
-*   **Hauptleistungspflichten:** Sie geben dem Vertrag sein Gesicht (*essentialia negotii*). Beim Kauf: Die Ware gegen das Geld.
-*   **Nebenleistungspflichten:** Sie flankieren die Hauptleistung (z. B. die Bedienungsanleitung beim komplexen Gerät oder die ordentliche Verpackung).
+**Leistungspflichten** nach Absatz 1. Dazu gehören die **Hauptleistungspflichten**, die dem Vertrag sein Gesicht geben, beim Kauf also Ware gegen Geld. Daneben stehen **Nebenleistungspflichten**, die die Hauptleistung flankieren, etwa die Bedienungsanleitung zum komplexen Gerät oder eine transportsichere Verpackung.
 
-### 2. Rücksichtnahmepflichten ([§ 241 Abs. 2 BGB](https://www.gesetze-im-internet.de/bgb/__241.html){target="_blank"})
-Dies ist die "Etikette" des Zivilrechts. Man muss auf die Rechte und Interessen des anderen Rücksicht nehmen. Der Malermeister muss zwar die Wand streichen (Hauptpflicht), darf aber dabei nicht das Parkett ruinieren (Rücksichtnahmepflicht).
+**Rücksichtnahmepflichten** nach Absatz 2. Jede Seite muss auf die Rechte, Rechtsgüter und Interessen der anderen Rücksicht nehmen. Der Malerbetrieb muss die Wand streichen, das ist die Hauptpflicht, darf dabei aber nicht das Parkett ruinieren.
 
-Testen Sie Ihr Verständnis: Können Sie die verschiedenen Pflichten korrekt zuordnen?
+Der Unterschied hat Folgen. Die Verletzung einer **Leistungspflicht** führt in die Leistungsstörungsregeln mit Fristsetzung und Rücktritt. Die Verletzung einer **Rücksichtnahmepflicht** betrifft oft Rechtsgüter, die mit dem Vertrag gar nichts zu tun haben, und führt zu Schadensersatz neben der Leistung.
 
-<iframe src="widgets/kapitel-10/widget-pflichten-checker.html" 
+::: {.widget}
+<iframe src="widgets/kapitel-10/widget-pflichten-checker.html"
         width="100%" height="450px" frameborder="0"
-        title="Interaktiver Pflichten-Check nach § 241 BGB">
+        title="Interaktive Zuordnung der Pflichtentypen nach § 241 BGB">
 </iframe>
+:::
 
+Viele dieser Pflichten speisen sich aus der Generalklausel von Treu und Glauben, [§ 242 BGB](https://www.gesetze-im-internet.de/bgb/__242.html){target="_blank"}. Sie ist das Scharnier, über das allgemeine Wertungen ins Schuldrecht gelangen, und zugleich ein gutes Beispiel für das, was Sie in Einheit 3 als normatives Tatbestandsmerkmal kennengelernt haben.
 
-> **Wichtig:** Diese Pflichten fließen oft aus dem Generalklausel-Gefäß von **Treu und Glauben** ([§ 242 BGB](https://www.gesetze-im-internet.de/bgb/__242.html){target="_blank"}). Es ist das moralische Rückgrat des Schuldrechts.
+# Die Erfüllung
 
-# Das Ende der Reise: Die Erfüllung
+Das Ziel jedes Schuldverhältnisses ist sein Ende durch **Erfüllung**. Nach [§ 362 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__362.html){target="_blank"} erlischt das Schuldverhältnis, wenn die geschuldete Leistung an den Gläubiger bewirkt wird.
 
-Das Ziel jedes Schuldverhältnisses ist sein "Tod" durch Erfüllung ([§ 362 BGB](https://www.gesetze-im-internet.de/bgb/__362.html){target="_blank"}). Wenn die Leistung bewirkt wird, erlischt das Schuldverhältnis – der Fall ist erledigt.
+Haben die Parteien nichts vereinbart, greifen die gesetzlichen Auffangregeln:
 
-Dabei stellt das Gesetz klare Regeln auf, sofern die Parteien nichts anderes vereinbart haben:
-*   **Wann?** Im Zweifel sofort ([§ 271 BGB](https://www.gesetze-im-internet.de/bgb/__271.html){target="_blank"}).
-*   **Wo?** Wenn nichts vereinbart ist beim Schuldner ([§ 269 BGB](https://www.gesetze-im-internet.de/bgb/__269.html){target="_blank"}).
-*   **Wie?** Mittlere Art und Güte ([§ 243 BGB](https://www.gesetze-im-internet.de/bgb/__243.html){target="_blank"}).
+- **Wann?** Im Zweifel sofort, [§ 271 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__271.html){target="_blank"}.
+- **Wo?** Am Wohnsitz des **Schuldners**, [§ 269 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__269.html){target="_blank"}. Der gesetzliche Regelfall ist also die Holschuld, nicht die Bringschuld. Das überrascht viele und weicht von der Alltagserwartung beim Versandhandel ab, wo meist etwas anderes vereinbart ist.
+- **In welcher Qualität?** Hier müssen Sie unterscheiden. Nur bei der **Gattungsschuld** gilt [§ 243 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__243.html){target="_blank"}: „Wer eine nur der Gattung nach bestimmte Sache schuldet, hat eine Sache von mittlerer Art und Güte zu leisten." Bei der **Stückschuld** gibt es diese Regel nicht, denn dort ist genau dieses eine Stück geschuldet, so wie es ist.
+
+Die Unterscheidung von Stück- und Gattungsschuld ist mehr als eine Begriffsübung. Sie entscheidet darüber, ob eine Leistungsstörung überhaupt zur Unmöglichkeit führt: Verbrennt das verkaufte Einzelstück, ist die Leistung unmöglich. Verbrennt eine von tausend Kisten derselben Sorte, kann der Schuldner weiterhin liefern.
 
 ::: {.drag-exercise}
-Die *Erfüllung* nach [§ 362 BGB](https://www.gesetze-im-internet.de/bgb/__362.html){target="_blank"} führt zum *Erlöschen* des Schuldverhältnisses.
+Ist genau ein bestimmter Gegenstand geschuldet, spricht man von einer *Stückschuld*; ist die Leistung nur nach Merkmalen beschrieben, liegt eine *Gattungsschuld* vor; und bewirkt der Schuldner die geschuldete Leistung, erlischt das Schuldverhältnis durch *Erfüllung*.
 :::
 
-# Wenn es schiefgeht: Das Leistungsstörungsrecht
+# Das Leistungsstörungsrecht
 
-Was aber, wenn Fehler gemacht werden? Wenn nicht, nicht rechtzeitig oder mangelhaft geleistet wird? Das BGB fasst dies unter den Oberbegriff der **Pflichtverletzung**.
+Was gilt, wenn nicht, nicht rechtzeitig oder mangelhaft geleistet wird? Das BGB fasst all das unter dem Oberbegriff der **Pflichtverletzung** zusammen. Das war die zentrale Neuerung der Schuldrechtsreform von 2002: ein einheitlicher Grundtatbestand statt vieler Sondertatbestände.
 
-Dazu stellen wir uns vier fundamentale Fragen:
+## Die Arten der Störung
 
-1.  **Leistungsgefahr:** Muss der Schuldner noch liefern oder ist es unmöglich geworden? ([§ 275 BGB](https://www.gesetze-im-internet.de/bgb/__275.html){target="_blank"})
-2.  **Preisgefahr:** Muss der Gläubiger noch bezahlen, wenn er nichts bekommt? ([§ 326 BGB](https://www.gesetze-im-internet.de/bgb/__326.html){target="_blank"})
-3.  **Schadensersatz:** Gibt es Geld für Verluste? ([§§ 280 ff. BGB](https://www.gesetze-im-internet.de/bgb/__280.html){target="_blank"})
-4.  **Rücktritt:** Kann ich den ganzen Vertrag einfach rückgängig machen? ([§§ 323 ff. BGB](https://www.gesetze-im-internet.de/bgb/__323.html){target="_blank"})
+- **Unmöglichkeit:** Es geht nicht mehr, etwa weil das verkaufte Einzelstück zerstört ist.
+- **Verzögerung:** Es ginge, kommt aber zu spät.
+- **Schlechtleistung:** Es kommt, ist aber mangelhaft, etwa ein Sachmangel nach [§ 434 BGB](https://www.gesetze-im-internet.de/bgb/__434.html){target="_blank"}.
+- **Verletzung von Rücksichtnahmepflichten:** Es kommt sogar richtig, aber auf dem Weg dorthin wird etwas anderes beschädigt.
 
-Der folgende Navigator hilft Ihnen, die Antworten auf diese vier Fragen für verschiedene Störungsszenarien am Beispiel eines Kaufs schnell zu finden:
+## Die vier Grundfragen
 
-<iframe src="widgets/kapitel-10/widget-leistungsstoerung-navigator.html" 
+Bei jeder Störung arbeiten Sie dieselben vier Fragen ab. Prägen Sie sich diese Reihenfolge ein, sie trägt durch nahezu jeden Fall:
+
+1. **Leistungsgefahr:** Muss der Schuldner noch leisten? ([§ 275 BGB](https://www.gesetze-im-internet.de/bgb/__275.html){target="_blank"})
+2. **Preisgefahr:** Muss der Gläubiger noch bezahlen? ([§ 326 BGB](https://www.gesetze-im-internet.de/bgb/__326.html){target="_blank"}, beim Kauf zusätzlich [§ 446 BGB](https://www.gesetze-im-internet.de/bgb/__446.html){target="_blank"})
+3. **Schadensersatz:** Gibt es Ersatz für Vermögensnachteile? ([§§ 280 ff. BGB](https://www.gesetze-im-internet.de/bgb/__280.html){target="_blank"})
+4. **Rücktritt:** Kann der Vertrag rückabgewickelt werden? ([§§ 323 ff. BGB](https://www.gesetze-im-internet.de/bgb/__323.html){target="_blank"})
+
+::: {.widget}
+<iframe src="widgets/kapitel-10/widget-leistungsstoerung-navigator.html"
         width="100%" height="450px" frameborder="0"
-        title="Leistungsstörungs-Navigator: Die 4 Grundfragen">
+        title="Navigator zu den vier Grundfragen des Leistungsstörungsrechts">
 </iframe>
+:::
 
+## Das Drei-Phasen-Modell
 
-## Arten der Störung
-*   **Unmöglichkeit:** Es geht einfach nicht mehr (z. B. das verkaufte Unikat ist verbrannt).
-*   **Verzögerung (Verzug):** Es ginge zwar, kommt aber zu spät.
-*   **Schlechtleistung:** Es kommt, ist aber "kaputt" oder "falsch" (z. B. Sachmangel gem. [§ 434 BGB](https://www.gesetze-im-internet.de/bgb/__434.html){target="_blank"}).
+Das BGB will Verträge retten, nicht beenden. Deshalb denkt es in drei Phasen.
 
-# Das Drei-Phasen-Modell: Die Chronologie der Rettung
+**Phase 1: Primärpflichten.** Alles läuft nach Plan, der Anspruch auf die Leistung besteht.
 
-Das BGB ist kein Freund von voreiligen Scheidungen. Es versucht, den Vertrag zu retten, wann immer es geht. Wir denken in drei Phasen:
+**Phase 2: Die zweite Chance.** Geht etwas schief, muss der Gläubiger dem Schuldner in der Regel eine **angemessene Frist** zur Leistung oder Nacherfüllung setzen (§ 281 Abs. 1, § 323 Abs. 1 BGB). Der Schuldner hat ein Recht zur zweiten Andienung.
 
-<iframe src="widgets/kapitel-10/widget-3-phasen-modell.html" 
+**Phase 3: Sekundärrechte.** Erst nach fruchtlosem Fristablauf oder wenn eine Frist entbehrlich ist, kann der Gläubiger zurücktreten oder Schadensersatz **statt** der Leistung verlangen.
+
+**Wann die Frist entbehrlich ist**, regeln § 281 Abs. 2 und § 323 Abs. 2 BGB. Die wichtigsten Fälle: Der Schuldner verweigert die Leistung ernsthaft und endgültig; die Leistung soll zu einem fest bestimmten Termin erfolgen und wird dann wertlos; oder besondere Umstände rechtfertigen den sofortigen Rücktritt. Hinzu kommt die **Unmöglichkeit**: Wo gar nicht mehr geleistet werden kann, wäre eine Frist sinnlos.
+
+::: {.widget}
+<iframe src="widgets/kapitel-10/widget-3-phasen-modell.html"
         width="100%" height="400px" frameborder="0"
-        title="Interaktive Visualisierung des Drei-Phasen-Modells">
+        title="Interaktive Darstellung des Drei-Phasen-Modells">
 </iframe>
-
-
-*   **Phase 1: Primärpflichten:** Hier läuft alles nach Plan. Der Anspruch auf Leistung steht fest.
-*   **Phase 2: Die zweite Chance (Nacherfüllung):** Wenn etwas schiefgeht, muss der Gläubiger dem Schuldner meistens eine **Frist setzen**, um die Leistung doch noch zu erbringen ([§ 281 BGB](https://www.gesetze-im-internet.de/bgb/__281.html){target="_blank"}, [§ 323 BGB](https://www.gesetze-im-internet.de/bgb/__323.html){target="_blank"}). Der Schuldner hat ein "Recht zur zweiten Andienung".
-*   **Phase 3: Sekundärrechte:** Erst wenn die Frist abgelaufen ist oder sinnlos wäre (z. B. bei Unmöglichkeit), darf man zurücktreten oder Schadensersatz *statt* der Leistung verlangen.
+:::
 
 ::: {.quick-check}
-Wann ist eine Fristsetzung zur Nacherfüllung in der Regel entbehrlich?
+Wann ist eine Fristsetzung zur Nacherfüllung **nicht** erforderlich?
 
-- Wenn der Schuldner nur ein bisschen zu spät ist.
-- **Wenn die Leistung unmöglich geworden ist ([§ 275 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__275.html){target="_blank"}).**
-- Wenn der Gläubiger einfach keine Lust mehr hat.
+- Wenn der Schuldner nur geringfügig zu spät ist
+- **Wenn die Leistung unmöglich ist oder der Schuldner sie ernsthaft und endgültig verweigert**
+- Wenn der Gläubiger das Interesse an der Leistung verloren hat
+- Immer, die Fristsetzung ist stets freiwillig
 :::
 
-# Fallstudie: Der zerstörte Porsche
-
-Exemplarisch für die Systematik betrachten wir einen Klassiker:
+# Fallstudie
 
 ::: {.case-study}
-#### Der Porsche-Totalschaden
-P verkauft K seinen gebrauchten Porsche (Einzelstück/Stückschuld), behält ihn aber noch in seinem Besitz. Kurz vor der geplanten Übergabe baut P durch Unachtsamkeit (Fahrlässigkeit) einen Unfall. Der Wagen ist Schrott.
+#### Fall: Der zerstörte Porsche
+P verkauft K seinen gebrauchten Porsche, ein bestimmtes Einzelfahrzeug. Die Übergabe soll in einer Woche stattfinden, bis dahin bleibt der Wagen bei P. Zwei Tage vor dem Termin baut P aus Unachtsamkeit einen Unfall; der Wagen ist ein Totalschaden. K hatte den Porsche bereits mit 3.000 Euro Gewinn weiterverkauft.
+
+**Aufgabe:** Arbeiten Sie die vier Grundfragen ab und benennen Sie jeweils die Anspruchsgrundlage.
 
 ::: {.solution}
-1. **Muss P noch liefern?** Nein. Unmöglichkeit gem. [§ 275 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__275.html){target="_blank"}. Der Anspruch erlischt.
-2. **Muss K noch bezahlen?** Nein. Gemäß [§ 326 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__326.html){target="_blank"} entfällt bei Unmöglichkeit der Gegenleistung auch der Anspruch auf den Kaufpreis.
-3. **Schadensersatz?** Ja. Da P fahrlässig gehandelt hat, hat er die Unmöglichkeit zu vertreten. K kann Schadensersatz statt der Leistung verlangen ([§§ 280 Abs. 1, 3, 283 BGB](https://www.gesetze-im-internet.de/bgb/__280.html){target="_blank"}). Dies könnte etwa der Gewinn sein, den K mit dem Porsche bei einem Weiterverkauf hätte erzielen können.
-4. **Rücktritt?** Möglich, aber meist gar nicht nötig, da die Zahlungspflicht eh entfällt. Rein rechtlich steht K der Rücktritt gem. [§ 326 Abs. 5 BGB](https://www.gesetze-im-internet.de/bgb/__326.html){target="_blank"} offen.
+**Vorüberlegung: Stück- oder Gattungsschuld?** Geschuldet ist ein bestimmtes Einzelfahrzeug, also eine **Stückschuld**. Deshalb führt die Zerstörung unmittelbar zur Unmöglichkeit. Bei einer Gattungsschuld müsste P ein anderes Fahrzeug derselben Gattung beschaffen.
+
+**1. Muss P noch liefern?** Nein. Nach [§ 275 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__275.html){target="_blank"} ist der Anspruch auf die Leistung ausgeschlossen, soweit sie für den Schuldner oder für jedermann unmöglich ist. Der Primäranspruch aus § 433 Abs. 1 BGB erlischt kraft Gesetzes, ohne dass jemand etwas erklären müsste.
+
+**2. Muss K noch bezahlen?** Nein. Nach [§ 326 Abs. 1 Satz 1 BGB](https://www.gesetze-im-internet.de/bgb/__326.html){target="_blank"} entfällt der Anspruch auf die Gegenleistung, wenn der Schuldner nach § 275 BGB nicht zu leisten braucht.
+
+*Gegenprobe über § 446 BGB:* Beim Kauf geht die Preisgefahr erst **mit der Übergabe** auf den Käufer über. Hier war noch nicht übergeben, der Wagen stand bei P. Hätte K ihn bereits abgeholt und wäre er danach zufällig verbrannt, müsste K trotzdem zahlen. Der Zeitpunkt der Übergabe entscheidet also über viel Geld.
+
+**3. Schadensersatz?** Ja. P hat die Unmöglichkeit zu vertreten, denn er handelte fahrlässig ([§ 276 Abs. 1 und 2 BGB](https://www.gesetze-im-internet.de/bgb/__276.html){target="_blank"}). K kann **Schadensersatz statt der Leistung** verlangen aus [§§ 280 Abs. 1, Abs. 3, 283 BGB](https://www.gesetze-im-internet.de/bgb/__283.html){target="_blank"}. Ersatzfähig ist auch der entgangene Weiterverkaufsgewinn von 3.000 Euro, denn K ist so zu stellen, wie er bei ordnungsgemäßer Erfüllung stünde (positives Interesse).
+
+Beachten Sie den Unterschied zu Einheit 10.1: Bei der Anfechtung nach § 122 BGB wird nur das **negative** Interesse ersetzt, hier das **positive**. Wer einen wirksamen Vertrag nicht erfüllt, haftet weiter als wer einen Vertrag beseitigt.
+
+**4. Rücktritt?** Möglich nach [§ 326 Abs. 5 BGB](https://www.gesetze-im-internet.de/bgb/__326.html){target="_blank"}, einer Fristsetzung bedarf es dafür nicht. Praktisch ist der Rücktritt hier meist überflüssig, weil die Zahlungspflicht ohnehin nach § 326 Abs. 1 BGB entfallen ist. Bedeutung hätte er, wenn K bereits gezahlt hätte und die Rückzahlung verlangen will.
+
+**Abwandlung zum Mitdenken:** Hätte nicht P den Unfall verursacht, sondern ein Blitzschlag das Fahrzeug zerstört, blieben die Antworten auf Frage 1, 2 und 4 gleich. Frage 3 wäre dagegen zu verneinen, weil P den Zufall nicht zu vertreten hat. Das Vertretenmüssen entscheidet allein über den Schadensersatz, nicht über die Leistungs- und Preisgefahr.
 :::
 :::
 
-# Vertiefung: Vertretenmüssen
+# Vertiefung: das Vertretenmüssen
 
-Für Schadensersatz brauchen wir fast immer ein **Vertretenmüssen** ([§ 276 BGB](https://www.gesetze-im-internet.de/bgb/__276.html){target="_blank"}). Man haftet für Vorsatz und Fahrlässigkeit.
+Für Schadensersatz brauchen Sie fast immer ein **Vertretenmüssen**. [§ 276 Abs. 1 Satz 1 BGB](https://www.gesetze-im-internet.de/bgb/__276.html){target="_blank"} bestimmt: Der Schuldner hat Vorsatz und Fahrlässigkeit zu vertreten, wenn nichts anderes bestimmt ist.
 
-*   **Vorsatz:** Wissen und Wollen des Erfolgs.
-*   **Fahrlässigkeit:** Das Außer-Acht-Lassen der im Verkehr erforderlichen Sorgfalt.
+- **Vorsatz** ist Wissen und Wollen der Pflichtverletzung.
+- **Fahrlässig** handelt nach § 276 Abs. 2 BGB, „wer die im Verkehr erforderliche Sorgfalt außer Acht lässt".
+
+Beachten Sie, dass der Maßstab **objektiv** ist. Es kommt nicht darauf an, was dieser Schuldner persönlich konnte, sondern was im Verkehr von jemandem in seiner Lage erwartet wird. Das unterscheidet den zivilrechtlichen Fahrlässigkeitsbegriff vom strafrechtlichen, dem wir in der nächsten Einheit begegnen.
+
+**Haftung für andere.** Wer Hilfspersonen einsetzt, haftet für sie. Nach [§ 278 Satz 1 BGB](https://www.gesetze-im-internet.de/bgb/__278.html){target="_blank"} hat der Schuldner „ein Verschulden seines gesetzlichen Vertreters und der Personen, deren er sich zur Erfüllung seiner Verbindlichkeit bedient, in gleichem Umfang zu vertreten wie eigenes Verschulden". Der Erfüllungsgehilfe ist also kein Haftungsschild, sondern eine Haftungserweiterung. Wer arbeitsteilig wirtschaftet, trägt auch das Risiko der Arbeitsteilung.
 
 ::: {.details}
-#### "Statt" vs. "Neben" der Leistung
-Unterscheiden Sie scharf:
-*   **Neben der Leistung:** Der Schaden bleibt, auch wenn man jetzt noch liefert (z. B. der Mietwagen, während man auf das neue Auto wartet).
-*   **Statt der Leistung:** Der Schadensersatz tritt an die Stelle der Leistung (z. B. die Mehrkosten, weil man das Auto jetzt teurer bei einem anderen Händler kaufen muss).
+#### Exkurs: „statt" oder „neben" der Leistung
+Diese zwei Wörter entscheiden über die Höhe des Anspruchs.
+
+**Schadensersatz neben der Leistung.** Der Schaden bleibt bestehen, selbst wenn noch ordnungsgemäß geleistet wird. Beispiel: die Mietwagenkosten für die Zeit, in der das gekaufte Auto noch nicht da war. Der Leistungsanspruch bleibt daneben erhalten.
+
+**Schadensersatz statt der Leistung.** Der Ersatz tritt an die **Stelle** der Leistung. Beispiel: die Mehrkosten eines Deckungskaufs bei einem anderen Händler. Wer das verlangt, kann die Leistung nicht mehr fordern, § 281 Abs. 4 BGB.
+
+**Die Kontrollfrage:** Würde der Schaden entfallen, wenn der Schuldner jetzt noch ordnungsgemäß leistete? Wenn ja, ist es Schadensersatz statt der Leistung. Wenn nein, neben der Leistung.
 :::
 
 ::: {.quick-check}
-Welcher Maßstab gilt für Fahrlässigkeit im Zivilrecht gemäß § 276 Abs. 2 BGB?
+Welcher Maßstab gilt für Fahrlässigkeit nach § 276 Abs. 2 BGB?
 
-- Das individuelle Unvermögen des Schuldners.
-- **Das Außer-Acht-Lassen der im Verkehr erforderlichen Sorgfalt.**
-- Nur die grobe Unachtsamkeit.
+- Das individuelle Können des einzelnen Schuldners
+- **Die im Verkehr erforderliche Sorgfalt, also ein objektiver Maßstab**
+- Nur grobe Unachtsamkeit
+- Der Maßstab, den die Parteien im Vertrag festlegen
 :::
 
-Wissen Sie, was das Beste ist? In der nächsten Einheit wird es noch dramatischer: Wir verlassen die Welt des Geldes und der Verträge und schauen uns das Strafrecht an. Dort geht es nicht mehr um Schadensersatz, sondern um Schuld und Sanktionen. Bis dahin: Bleiben Sie rechtskonform!
+# Abrufteil: Glossar und Selbstkontrolle
+
+| Begriff | Kurzerklärung |
+|---|---|
+| Schuldverhältnis | Rechtliche Sonderverbindung, § 241 Abs. 1 BGB |
+| Culpa in contrahendo | Vorvertragliches Schuldverhältnis, § 311 Abs. 2 BGB |
+| Hauptleistungspflicht | Gibt dem Vertrag sein Gesicht |
+| Nebenleistungspflicht | Flankiert die Hauptleistung |
+| Rücksichtnahmepflicht | § 241 Abs. 2 BGB, Schutz der Rechtsgüter der anderen Seite |
+| Erfüllung | § 362 Abs. 1 BGB, bringt das Schuldverhältnis zum Erlöschen |
+| Stückschuld | Ein bestimmter Gegenstand ist geschuldet |
+| Gattungsschuld | Gegenstand ist nur nach Merkmalen bestimmt, § 243 Abs. 1 BGB |
+| Leistungsgefahr | Muss noch geleistet werden? § 275 BGB |
+| Preisgefahr | Muss noch gezahlt werden? § 326 BGB, § 446 BGB |
+| Drei-Phasen-Modell | Primärpflicht, zweite Chance, Sekundärrecht |
+| Recht zur zweiten Andienung | Anspruch des Schuldners auf Nacherfüllung vor Rücktritt |
+| Vertretenmüssen | Vorsatz und Fahrlässigkeit, § 276 BGB |
+| Erfüllungsgehilfe | § 278 BGB, fremdes Verschulden wie eigenes |
+| Schadensersatz statt der Leistung | Tritt an die Stelle der Leistung |
+| Schadensersatz neben der Leistung | Anspruch auf die Leistung besteht zusätzlich fort |
+
+## Selbstkontrolle
+
+Schriftlich, ohne nachzuschlagen. Frage 2 greift auf Einheit 10.1 zurück.
+
+1. Warum führt die Zerstörung des Kaufgegenstands bei der Stückschuld zur Unmöglichkeit, bei der Gattungsschuld aber in der Regel nicht?
+2. Vergleichen Sie den Schadensersatz nach § 122 BGB mit dem Schadensersatz statt der Leistung. Welches Interesse wird jeweils ersetzt, und warum unterscheidet sich das?
+3. Ein Paketdienst beschädigt die bestellte Ware auf dem Transport. Haftet der Händler, obwohl er selbst sorgfältig gearbeitet hat?
+
+::: {.callout-note collapse="true" title="Vergleichsantworten"}
+**Zu 1.** Weil bei der Stückschuld genau dieser eine Gegenstand geschuldet ist. Ist er zerstört, kann niemand die Leistung mehr erbringen, und § 275 Abs. 1 BGB schließt den Anspruch aus. Bei der Gattungsschuld ist die Leistung nur nach Merkmalen beschrieben; der Schuldner kann ein anderes Exemplar derselben Gattung beschaffen und bleibt deshalb zur Leistung verpflichtet. Erst wenn die ganze Gattung untergeht oder sich das Schuldverhältnis nach § 243 Abs. 2 BGB auf ein konkretes Stück beschränkt hat, kann auch hier Unmöglichkeit eintreten.
+
+**Zu 2.** § 122 BGB ersetzt das **negative Interesse**, den Vertrauensschaden: Der Geschädigte wird so gestellt, als hätte er nie von dem Geschäft gehört. Der Schadensersatz statt der Leistung ersetzt das **positive Interesse**: Der Gläubiger wird so gestellt, als wäre ordnungsgemäß erfüllt worden, einschließlich entgangenen Gewinns. Der Unterschied folgt aus dem Grund der Haftung. Bei der Anfechtung wird ein Vertrag beseitigt, auf dessen Bestand jemand vertraut hat. Beim Leistungsstörungsrecht besteht ein **wirksamer** Vertrag, dessen Erfüllung der Gläubiger beanspruchen durfte.
+
+**Zu 3.** Es kommt darauf an, ob der Paketdienst **Erfüllungsgehilfe** ist, also eine Person, deren sich der Händler zur Erfüllung seiner Verbindlichkeit bedient. Ist das der Fall, haftet der Händler nach § 278 BGB für dessen Verschulden wie für eigenes; seine eigene Sorgfalt entlastet ihn nicht. Hier liegt zugleich eine Grenze: Beim Versendungskauf kann die Gefahr bereits mit Übergabe an den Transporteur übergehen, und beim Verbrauchsgüterkauf gelten eigene Schutzvorschriften. Die saubere Antwort beginnt deshalb immer mit der Frage, wer hier eigentlich wessen Pflicht erfüllt.
+:::
+
+In der nächsten Einheit verlassen wir die Welt der Verträge und des Geldes. Es geht ins Strafrecht, wo nicht Ausgleich, sondern Schuld und Strafe im Mittelpunkt stehen, und wo der Staat das schärfste Mittel einsetzt, über das er verfügt.

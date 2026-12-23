@@ -1,8 +1,10 @@
 ---
-title: "Zivilrecht - Basics"
-subtitle: "Einheit 10.1: Willenserklärung, Vertragsschluss und Anfechtung"
+title: "Zivilrecht – Basics: Willenserklärung, Vertragsschluss und Anfechtung"
+subtitle: "Einführung in das Recht – Einheit 10.1: Privatautonomie in der Praxis"
 date: last-modified
 lang: de
+toc-depth: 1
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
 
 # Autoren-Daten
 author:
@@ -12,169 +14,238 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Einführung in das Recht"
-version: "1.0"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
-format: handout-typst
+format:
+  moodle-html: default
+  reader-typst: default
 ---
 
-# Das Fundament: Die Willenserklärung (WE)
+::: {.callout-tip title="Lernziele"}
+Nach dieser Einheit können Sie:
 
-Das BGB ist ein Kind des Liberalismus. Es vertraut darauf, dass der Einzelne am besten weiß, was gut für ihn ist - respektive die Einzelne rational für sich selbst entscheiden kann. Diese Freiheit, seine Rechtsverhältnisse eigenverantwortlich zu gestalten, nennen wir **Privatautonomie**. Das zentrale rechtliche Instrument, um von dieser Autonomie Gebrauch zu machen, ist die Willenserklärung. Ohne sie geht im Zivilrecht (fast) nichts.
+- die Willenserklärung in ihre objektiven und subjektiven Elemente zerlegen,
+- den Vertragsschluss durch Angebot und Annahme an einem Sachverhalt nachvollziehen,
+- die Anfechtungsgründe unterscheiden und die Rechtsfolgen der Anfechtung bestimmen,
+- beurteilen, ob eine Äußerung nach dem objektiven Empfängerhorizont als Willenserklärung auszulegen ist.
+:::
+
+# Das Fundament: die Willenserklärung
+
+Nach drei Einheiten über staatliche Institutionen wechseln wir die Seite. Im Zivilrecht steht kein Hoheitsträger mehr vor Ihnen, sondern eine gleichgeordnete Person, und Sie selbst setzen Recht: durch Willenserklärungen.
+
+Das BGB ist ein Kind des Liberalismus. Es vertraut darauf, dass die Einzelne selbst am besten weiß, was gut für sie ist. Diese Freiheit, die eigenen Rechtsverhältnisse selbst zu gestalten, heißt **Privatautonomie**, und Sie kennen sie bereits als Leitprinzip des Privatrechts aus Einheit 2. Das Instrument, mit dem man davon Gebrauch macht, ist die Willenserklärung.
 
 ## Definition und Elemente
 
-**Eine Willenserklärung ist die Äußerung eines Willens, der unmittelbar auf die Herbeiführung eines Rechtserfolges gerichtet ist.** Wer "Ja" sagt, will meistens auch die Konsequenzen – oder sollte sie zumindest kennen. Damit eine WE wirksam ist, sezieren wir sie in zwei Hälften: das, was die anderen Beteiligten am Rechtsverkehr sehen (objektiv), und das, was im Kopf passiert (subjektiv).
+**Eine Willenserklärung ist die Äußerung eines Willens, der unmittelbar auf die Herbeiführung eines Rechtserfolges gerichtet ist.**
+
+Um ihre Wirksamkeit zu prüfen, zerlegen wir sie in zwei Hälften: das, was andere wahrnehmen können (objektiv), und das, was im Kopf vorgeht (subjektiv).
 
 ### Der objektive Erklärungstatbestand
 
-Hier fragen wir: Würde ein vernünftiger Dritter in der Situation des Empfängers glauben, dass hier gerade jemand eine rechtlich verbindliche Erklärung abgibt?
+Die Leitfrage lautet: Würde eine verständige Person in der Lage des Empfängers annehmen, dass hier eine rechtlich verbindliche Erklärung abgegeben wird? Dieser Maßstab heißt **objektiver Empfängerhorizont**. Er folgt aus [§ 133 BGB](https://www.gesetze-im-internet.de/bgb/__133.html){target="_blank"}, wonach bei der Auslegung „der wirkliche Wille zu erforschen und nicht an dem buchstäblichen Sinne des Ausdrucks zu haften" ist, und aus [§ 157 BGB](https://www.gesetze-im-internet.de/bgb/__157.html){target="_blank"}, wonach Verträge so auszulegen sind, „wie Treu und Glauben mit Rücksicht auf die Verkehrssitte es erfordern".
 
-*   **Ausdrücklich:** Das klassische "Ich kaufe das Brot" (oder die Mail mit "Hiermit kündige ich").
+Die beiden Normen stehen in einer Spannung, die das ganze Rechtsgebiet prägt: § 133 BGB schaut auf den wirklichen Willen, § 157 BGB auf das berechtigte Vertrauen des Empfängers. Aufgelöst wird sie zugunsten des Empfängerhorizonts, denn wer sich auf den Rechtsverkehr einlässt, muss sich an dem messen lassen, was bei anderen ankommt.
 
-*   **Konkludent (schlüssig):** Taten sagen mehr als Worte. Wer sein Obst auf das Kassenband legt oder wortlos in einen Bus einsteigt, erklärt durch sein Handeln einen Rechtsbindungswillen.
+Erklärungen können auf drei Weisen abgegeben werden:
 
-*   **Schweigen:** Im Recht ist Schweigen grundsätzlich ein "Nullum" – also ein Nichts. Wer nicht antwortet, sagt nicht "Ja".
-    *   *Ausnahme:* Nur wenn das Gesetz es explizit vorsieht (z.B. das kaufmännische Bestätigungsschreiben, [§ 362 Abs. 1 HGB](https://www.gesetze-im-internet.de/hgb/__362.html){target="_blank"}) oder die Parteien es vereinbart haben.
+**Ausdrücklich.** Das klassische „Ich kaufe das Brot" oder die E-Mail mit „Hiermit kündige ich".
+
+**Konkludent**, also durch schlüssiges Verhalten. Wer sein Obst aufs Kassenband legt oder wortlos in den Bus steigt, erklärt durch sein Handeln einen Rechtsbindungswillen.
+
+**Durch Schweigen.** Im Recht ist Schweigen grundsätzlich ein Nichts. Wer nicht antwortet, sagt nicht Ja. Ausnahmen bestehen nur, wo das Gesetz oder eine Vereinbarung etwas anderes bestimmt. Ein gesetzliches Beispiel ist [§ 362 Abs. 1 HGB](https://www.gesetze-im-internet.de/hgb/__362.html){target="_blank"}: Geht einem Kaufmann, dessen Gewerbe die Besorgung von Geschäften für andere mit sich bringt, ein entsprechender Antrag von jemandem zu, mit dem er in Geschäftsverbindung steht, so muss er unverzüglich antworten, und sein Schweigen gilt als Annahme.
+
+Davon zu unterscheiden ist das **kaufmännische Bestätigungsschreiben**. Dessen Wirkung beruht gerade **nicht** auf § 362 HGB, sondern auf Handelsbrauch und Gewohnheitsrecht. Sie erinnern sich an Einheit 3: Gewohnheitsrecht ist eine anerkannte Rechtsquelle, auch wenn es selten geworden ist. Hier ist es noch lebendig.
 
 ### Der subjektive Tatbestand
 
-Was passiert im Kopf des Erklärenden? Wir unterscheiden drei Schichten:
+Die subjektive Seite der Willenserklärung hat drei Schichten, von der groben zur feinen:
 
-1.  **Handlungswille:** Der elementare Wille, sich überhaupt physisch zu bewegen. Wer im Schlaf um sich schlägt oder im Reflex zuckt, gibt keine WE ab.
+1. **Handlungswille.** Der Wille, sich überhaupt zu bewegen. Wer im Schlaf um sich schlägt oder reflexhaft zuckt, gibt keine Willenserklärung ab. Fehlt dieses Element, fehlt die Erklärung vollständig.
+2. **Erklärungsbewusstsein.** Das Bewusstsein, überhaupt etwas rechtlich Erhebliches zu tun.
+3. **Geschäftswille.** Der Wille, genau dieses konkrete Geschäft abzuschließen.
 
-2.  **Erklärungsbewusstsein:** Das Wissen, dass man gerade *irgendetwas* rechtlich Relevantes tut.
-
-3.  **Geschäftswille:** Das Ziel, genau *dieses* konkrete Geschäft (z.B. Kauf von 100 Apple-Aktien zum Preis X) abzuschließen.
-
-Das folgende Cockpit illustriert das Zusammenspiel dieser Elemente. Experimentieren Sie mit den Reglern, um zu sehen, wie sich das Fehlen einzelner Komponenten auf die Wirksamkeit der WE auswirkt.
-
-<iframe src="widgets/kapitel-10/widget-we-analyzer.html" 
+::: {.widget}
+<iframe src="widgets/kapitel-10/widget-we-analyzer.html"
         width="100%" height="500px" frameborder="0"
-        title="Interaktive Analyse der Willenserklärung">
+        title="Interaktive Analyse der Elemente einer Willenserklärung">
 </iframe>
-
+:::
 
 ::: {.details}
-#### Der klassische Fall der unbemerkten Gebotsabgabe ("Die Trierer Weinversteigerung")
-Was passiert, wenn man einem Freund bei einer Versteigerung zuwinkt, ohne zu realisieren, dass man damit ein Gebot abgibt, und plötzlich Höchstbietender für einen Auktionsgegenstand ist? Hier fehlt das **Erklärungsbewusstsein**.
-Die herrschende Meinung sagt: Eine WE liegt trotzdem vor, wenn der Erklärende bei Anwendung der im Verkehr erforderlichen Sorgfalt hätte erkennen können, dass sein Verhalten als WE gedeutet wird (potenzielles Erklärungsbewusstsein). Der "Winker" ist also gebunden, darf aber wegen Irrtums anfechten – und muss dann ggf. Schadensersatz leisten. Dazu gleich mehr.
+#### Exkurs: Die Trierer Weinversteigerung
+Der klassische Lehrbuchfall: Jemand winkt bei einer Weinversteigerung einem Bekannten zu, ohne zu bemerken, dass dieses Zeichen im Saal als Gebot gilt. Plötzlich ist er Höchstbietender.
+
+Hier fehlt das **Erklärungsbewusstsein**. Was folgt daraus?
+
+Die ältere Auffassung verneinte eine Willenserklärung: Ohne Bewusstsein, rechtlich zu handeln, keine Erklärung. Das schützt den Winkenden vollständig, geht aber zulasten aller anderen im Saal.
+
+Die herrschende Meinung bejaht eine Willenserklärung, wenn der Erklärende bei Anwendung der im Verkehr erforderlichen Sorgfalt hätte erkennen können, dass sein Verhalten als Erklärung gedeutet wird. Man spricht von **potenziellem Erklärungsbewusstsein**. Der Winkende ist dann gebunden, darf aber wegen Irrtums anfechten und schuldet dafür Schadensersatz.
+
+Beachten Sie die Logik dahinter: Die herrschende Meinung verlagert das Problem von der Wirksamkeit auf die Anfechtung. Das Ergebnis ist differenzierter, weil der Vertrauensschaden ausgeglichen wird, statt den Vertrag einfach entfallen zu lassen. Sie sehen hier exemplarisch, wie Dogmatik arbeitet: nicht durch Ja oder Nein, sondern durch die Wahl des passenden Hebels.
 :::
 
 ## Wirksamwerden: Abgabe und Zugang
 
-Eine Willenserklärung ist wie eine Pistolenkugel: Sie muss abgefeuert werden (Abgabe) und das Ziel treffen (Zugang), um wirksam zu werden.
+Eine Willenserklärung muss die Sphäre des Erklärenden verlassen und den Empfänger erreichen.
 
-*   **Abgabe:** Die willentliche Entäußerung in den Rechtsverkehr, sodass unter normalen Umständen mit dem Zugang gerechnet werden kann.
+**Abgabe** ist die willentliche Entäußerung in den Rechtsverkehr, so dass mit dem Zugang zu rechnen ist.
 
-*   **Zugang ([§ 130 BGB](https://www.gesetze-im-internet.de/bgb/__130.html){target="_blank"}):** Eine WE unter Abwesenden wird wirksam, wenn sie so in den Machtbereich des Empfängers gelangt ist, dass dieser unter normalen Umständen davon Kenntnis nehmen kann. Ein Brief im Briefkasten am Sonntagnachmittag gilt also erst am Montagmorgen als zugegangen.
+**Zugang** definiert [§ 130 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__130.html){target="_blank"} für Erklärungen unter Abwesenden: Die Erklärung wird wirksam, wenn sie so in den Machtbereich des Empfängers gelangt ist, dass dieser unter gewöhnlichen Umständen Kenntnis nehmen kann. Ein Brief, der sonntagnachmittags in den häuslichen Briefkasten geworfen wird, geht deshalb erst am Montagmorgen zu, weil mit einer Leerung am Sonntagnachmittag nicht zu rechnen ist.
+
+Ob diese Regeln auf E-Mail und Messenger ohne Weiteres passen, ist eine der praktisch wichtigsten Fragen des digitalen Vertragsrechts. Entscheidend bleibt der Gedanke: Nicht die tatsächliche Kenntnis zählt, sondern die Möglichkeit der Kenntnisnahme unter gewöhnlichen Umständen.
 
 ::: {.drag-exercise}
-Die *Abgabe* ist das Absenden, der *Zugang* ist das Erreichen des Machtbereichs des Empfängers.
+Die willentliche Entäußerung einer Erklärung in den Rechtsverkehr heißt *Abgabe*; sie wird wirksam mit dem *Zugang*, also sobald sie so in den Machtbereich des Empfängers gelangt ist, dass dieser Kenntnis nehmen kann; maßgeblich für die Auslegung ist dabei nicht der innere Wille, sondern der objektive *Empfängerhorizont*.
 :::
 
 # Der Vertragsschluss
 
-Ein Vertrag ist ein mehrseitiges Rechtsgeschäft. Er entsteht durch mindestens zwei inhaltlich übereinstimmende Willenserklärungen: **Angebot** und **Annahme**. Ganz wichtig in der Praxis ist dabei die Erkenntnis, dass für diese beiden Willenserklärungen grundsätzlich die gleichen Wirksamkeitsvoraussetzungen gelten. Das heißt, dass sowohl für das Angebot als auch für die Annahme die Wirksamkeitsvoraussetzungen der Willenserklärung gegeben sein müssen. Und zudem solten Sie sich merken, dass es in der Regel keiner besonderen Form bedarf: Auch der Handschlag oder der Austausch von E-Mails kann also einen Vertrag begründen.
+Ein Vertrag entsteht durch zwei inhaltlich übereinstimmende Willenserklärungen: **Angebot** und **Annahme**. Für beide gelten dieselben Wirksamkeitsvoraussetzungen, und beide bedürfen grundsätzlich keiner Form. Auch ein Handschlag oder ein E-Mail-Wechsel begründet einen Vertrag. Welche Ausnahmen es gibt, klären wir in der nächsten Einheit.
 
-## Das Angebot ([§ 145 BGB](https://www.gesetze-im-internet.de/bgb/__145.html){target="_blank"})
+## Das Angebot
 
-Ein Angebot (oder "Antrag") ist eine WE, die alle wesentlichen Vertragsbestandteile (*essentialia negotii*) enthält: Wer verkauft was an wen zu welchem Preis? Es muss so formuliert sein, dass der andere nur noch "Ja" sagen muss. Davon abzugrenzen ist die bloße Aufforderung zur Abgabe eines Angebots, die sogenannte **Invitatio ad offerendum**.
+Ein Angebot nach [§ 145 BGB](https://www.gesetze-im-internet.de/bgb/__145.html){target="_blank"} muss alle wesentlichen Vertragsbestandteile enthalten, die *essentialia negotii*: Wer verkauft was an wen zu welchem Preis? Es muss so bestimmt sein, dass der andere nur noch Ja sagen muss.
 
 ::: {.flip-card}
 #### Invitatio ad offerendum
-Die bloße Aufforderung zur Abgabe eines Angebots. Wer Werbeanzeigen schaltet oder Waren im Schaufenster ausstellt, macht noch kein verbindliches Angebot. Er will sich seine Vertragspartner aussuchen können (z.B. wegen Bonität oder Lagerbestand).
+Die bloße **Aufforderung zur Abgabe eines Angebots**. Werbeanzeigen, Schaufensterauslagen und Online-Shops sind in der Regel noch kein verbindliches Angebot, sondern laden dazu ein, eines abzugeben. Der Grund ist praktisch: Der Anbieter will sich seine Vertragspartner aussuchen können und sich nicht gegenüber unbegrenzt vielen Interessenten binden, obwohl sein Lager begrenzt ist.
 :::
 
 ## Die Annahme
 
-Die Annahme ist das vorbehaltlose "Ja". Wer das Angebot abändert ("Ja, aber 10 Euro billiger"), lehnt das ursprüngliche Angebot ab. Rechtlich gilt dies als neues Angebot ([§ 150 Abs. 2 BGB](https://www.gesetze-im-internet.de/bgb/__150.html){target="_blank"}).
+Die Annahme ist das vorbehaltlose Ja. Wer das Angebot abändert, etwa mit „Ja, aber zehn Euro billiger", lehnt es ab. Nach [§ 150 Abs. 2 BGB](https://www.gesetze-im-internet.de/bgb/__150.html){target="_blank"} gilt das als neues Angebot, über das nun die Gegenseite entscheidet. Die Rollen drehen sich also um.
 
 ::: {.case-study}
-#### Der Preisfehler
-Ein Online-Händler bietet Sneaker für 1 Euro statt 100 Euro an (Tippfehler). Ein Kunde bestellt sofort 10 Stück. Muss der Online-Händler die Sneaker zu dem Gesamtpreis von 10 Euro liefern, weil ein Kaufvertrag wirksam zustande gekommen ist?
+#### Fall: Der Preisfehler
+Ein Online-Händler bietet Sneaker versehentlich für 1 Euro statt 100 Euro an; in der Preispflege ist eine Null verlorengegangen. Kundin K bemerkt den offensichtlichen Fehler, bestellt sofort zehn Paar und erhält umgehend eine automatische E-Mail: „Vielen Dank für Ihre Bestellung. Wir haben Ihren Auftrag erhalten." Als der Händler den Fehler bemerkt, storniert er.
+
+**Aufgaben:** Ist ein Kaufvertrag zustande gekommen? Falls ja, kann der Händler ihn beseitigen, und was schuldet er dann?
 
 ::: {.solution}
-1. Die Website ist nur eine *invitatio ad offerendum*.
+**Lösung:**
 
-2. Die Bestellung des Kunden ist das *Angebot*.
+**1. Kein Angebot des Händlers.** Die Produktdarstellung im Shop ist nach herrschender Auffassung eine *invitatio ad offerendum*, kein Angebot nach § 145 BGB. Der Händler will sich nicht gegenüber beliebig vielen Bestellern binden.
 
-3. Die automatische Bestätigungs-Mail ist meist nur eine Bestätigung des Eingangs, keine *Annahme*.
-Die Annahme erfolgt erst durch den Versand oder eine explizite Bestätigung durch den Händler.
+**2. Angebot der Kundin.** Mit dem Absenden der Bestellung gibt K das Angebot ab.
+
+**3. Annahme?** Die automatische E-Mail bestätigt nur den **Eingang** der Bestellung. Eine Annahme liegt darin regelmäßig nicht; sie erfolgt erst durch ausdrückliche Bestätigung oder durch Versand der Ware. Formulierungen wie „Vielen Dank für Ihren Auftrag" sind allerdings auszulegen, und zwar nach dem objektiven Empfängerhorizont. Enthielte die Mail etwa „Ihre Bestellung wird ausgeführt", käme man leicht zur Annahme. **Hier** spricht die reine Eingangsbestätigung dagegen.
+
+**Zwischenergebnis:** Es ist kein Vertrag zustande gekommen. Der Händler muss nicht liefern.
+
+**4. Hilfsüberlegung: Wäre ein Vertrag geschlossen worden?** Dann läge ein **Erklärungsirrtum** nach [§ 119 Abs. 1 Alt. 2 BGB](https://www.gesetze-im-internet.de/bgb/__119.html){target="_blank"} vor: Der Händler wollte eine Erklärung dieses Inhalts überhaupt nicht abgeben, er hat sich vertippt. Er könnte unverzüglich anfechten (§ 121 BGB), und der Vertrag wäre nach § 142 Abs. 1 BGB von Anfang an nichtig.
+
+**5. Und der Schadensersatz?** Hier liegt die Pointe. Zwar schuldet der Anfechtende grundsätzlich den Vertrauensschaden nach § 122 Abs. 1 BGB. Nach [§ 122 Abs. 2 BGB](https://www.gesetze-im-internet.de/bgb/__122.html){target="_blank"} entfällt die Pflicht aber, „wenn der Beschädigte den Grund der Nichtigkeit oder der Anfechtbarkeit kannte oder infolge von Fahrlässigkeit nicht kannte". K hat den Fehler erkannt und gerade deshalb zugegriffen. Sie bekommt also nichts.
+
+**Die Lehre:** Wer einen offensichtlichen Preisfehler ausnutzt, gewinnt weder den Vertrag noch Schadensersatz. Das Recht schützt Vertrauen, nicht Spekulation auf fremde Fehler.
 :::
 :::
 
 # Willensmängel und Anfechtung
 
-Irren ist menschlich, kann aber teuer werden. Das Anfechtungsrecht ([§§ 119 ff. BGB](https://www.gesetze-im-internet.de/bgb/__119.html){target="_blank"}) erlaubt es, Erklärungen unter bestimmten Bedingungen "aus der Welt zu schaffen".
+Irren ist menschlich und kann teuer werden. Das Anfechtungsrecht der [§§ 119 ff. BGB](https://www.gesetze-im-internet.de/bgb/__119.html){target="_blank"} erlaubt es, eine Erklärung aus der Welt zu schaffen.
 
-## Das Grundprinzip: Ex-tunc-Nichtigkeit
+## Die Rechtsfolge: Nichtigkeit ex tunc
 
-Wird eine WE erfolgreich angefochten, gilt sie als von Anfang an nichtig (**ex tunc**, [§ 142 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__142.html){target="_blank"}). Das Geschäft wird so behandelt, als hätte es nie existiert. Bereits erbrachte Leistungen werden nach dem Bereicherungsrecht ([§§ 812 ff. BGB](https://www.gesetze-im-internet.de/bgb/__812.html){target="_blank"}) rückabgewickelt.
+Wird wirksam angefochten, gilt die Erklärung nach [§ 142 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__142.html){target="_blank"} als von Anfang an nichtig, lateinisch **ex tunc**. Das Geschäft wird behandelt, als habe es nie bestanden. Bereits erbrachte Leistungen werden über das Bereicherungsrecht der [§§ 812 ff. BGB](https://www.gesetze-im-internet.de/bgb/__812.html){target="_blank"} zurückabgewickelt.
 
-## Anfechtungsgründe: Wann darf ich raus?
+Sie kennen die Unterscheidung ex tunc und ex nunc bereits aus Einheit 6, wo es um die Nichtigkeit rangniederer Normen ging. Es ist dieselbe Figur in einem anderen Rechtsgebiet.
 
-Nicht jeder Irrtum zählt. Wer sich über den künftigen Preis einer Aktie irrt ("Motivirrtum"), hat Pech gehabt. Das BGB schützt nur spezifische kognitive Fehler:
+## Die Anfechtungsgründe
 
-1.  **Inhaltsirrtum ([§ 119 I 1. Fall BGB](https://www.gesetze-im-internet.de/bgb/__119.html){target="_blank"}):** Man weiß, was man sagt, aber nicht, was es bedeutet. (Bsp.: "Halver Hahn" in Köln – man erwartet gegrilltes Geflügel, bekommt aber ein Käsebrötchen).
+Nicht jeder Irrtum zählt. Wer sich über die künftige Kursentwicklung einer Aktie irrt, unterliegt einem bloßen **Motivirrtum** und hat kein Anfechtungsrecht. Das Gesetz schützt nur bestimmte Fehlertypen.
 
-2.  **Erklärungsirrtum ([§ 119 I 2. Fall BGB](https://www.gesetze-im-internet.de/bgb/__119.html){target="_blank"}):** Man verschreibt, vertippt oder verspricht sich. (Bsp.: 3600 Rollen Toilettenpapier statt 25 "Gros").
+| Grund | Norm | Was schiefgeht | Beispiel |
+|---|---|---|---|
+| **Inhaltsirrtum** | § 119 Abs. 1 Alt. 1 BGB | Man sagt, was man sagen will, irrt aber über die **Bedeutung** | „25 Gros" in der Annahme, das seien 25 Rollen (LG Hanau, NJW 1979, 721); „halver Hahn" in Köln in der Erwartung eines halben Hähnchens |
+| **Erklärungsirrtum** | § 119 Abs. 1 Alt. 2 BGB | Man wollte diese Erklärung **gar nicht abgeben**: vertippt, verschrieben, versprochen | Der Preisfehler des Händlers, 1 Euro statt 100 Euro |
+| **Eigenschaftsirrtum** | § 119 Abs. 2 BGB | Irrtum über eine **verkehrswesentliche Eigenschaft** von Person oder Sache | Echtheit eines Gemäldes, Unfallfreiheit eines Fahrzeugs |
+| **Täuschung und Drohung** | § 123 BGB | Der Wille wurde **von außen** manipuliert | Verschwiegener Unfallschaden, erpresste Unterschrift |
 
-3.  **Eigenschaftsirrtum ([§ 119 II BGB](https://www.gesetze-im-internet.de/bgb/__119.html){target="_blank"}):** Irrtum über eine verkehrswesentliche Eigenschaft (z.B. Echtheit eines Gemäldes, Unfallfreiheit eines Autos).
+**Merken Sie sich die Trennlinie zwischen den ersten beiden.** Sie verläuft nicht am Ergebnis, sondern an der Frage, ob die Erklärung so gewollt war. Die Bestellerin aus Einheit 5 wollte „25 Gros" schreiben und hat es geschrieben; sie irrte nur über die Bedeutung. Das ist Inhaltsirrtum, und genau so hat das Landgericht Hanau entschieden. Der Händler im Preisfehler-Fall wollte „1 Euro" gerade nicht schreiben. Das ist Erklärungsirrtum.
 
-4.  **Arglistige Täuschung & Drohung ([§ 123 BGB](https://www.gesetze-im-internet.de/bgb/__123.html){target="_blank"}):** Wer belogen oder bedroht wurde, genießt den stärksten Schutz.
+## Das Prüfungsschema
 
-## Prüfungsschema der Anfechtung
+1. **Anfechtungsgrund.** Liegt ein Irrtum nach § 119 BGB oder eine Täuschung oder Drohung nach § 123 BGB vor?
+2. **Anfechtungserklärung** nach [§ 143 BGB](https://www.gesetze-im-internet.de/bgb/__143.html){target="_blank"}, gerichtet an den richtigen Gegner. Das Wort „Anfechtung" muss nicht fallen, der Wille muss aber erkennbar sein.
+3. **Anfechtungsfrist.** Bei Irrtum **unverzüglich** nach Kenntnis, also ohne schuldhaftes Zögern ([§ 121 BGB](https://www.gesetze-im-internet.de/bgb/__121.html){target="_blank"}). Bei Täuschung oder Drohung **ein Jahr** ([§ 124 BGB](https://www.gesetze-im-internet.de/bgb/__124.html){target="_blank"}).
+4. **Kein Ausschluss**, etwa durch vorrangiges Mängelgewährleistungsrecht.
 
-1.  **Zulässigkeit:** Die Anfechtung darf nicht durch speziellere Regeln (wie Mängelgewährleistung) ausgeschlossen sein.
+## Die Kehrseite: Schadensersatz nach § 122 BGB
 
-2.  **Anfechtungsgrund:** Liegt ein Irrtum ([§ 119 BGB](https://www.gesetze-im-internet.de/bgb/__119.html){target="_blank"}) oder eine Täuschung/Drohung ([§ 123 BGB](https://www.gesetze-im-internet.de/bgb/__123.html){target="_blank"}) vor?
+Wer anficht, enttäuscht das Vertrauen des anderen. [§ 122 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__122.html){target="_blank"} verlangt dafür Ersatz des **Vertrauensschadens**, auch negatives Interesse genannt: Der andere ist so zu stellen, wie er stünde, wenn er nie von dem Geschäft gehört hätte. Hat er im Vertrauen darauf ein anderes günstiges Geschäft ausgeschlagen, ist dieser Nachteil zu ersetzen.
 
-3.  **Anfechtungserklärung ([§ 143 BGB](https://www.gesetze-im-internet.de/bgb/__143.html){target="_blank"}):** Der Wille, das Geschäft nicht gelten zu lassen, muss gegenüber dem Partner deutlich werden.
+Zwei Begrenzungen sind prüfungsrelevant und werden oft übersehen:
 
-4.  **Anfechtungsfrist:**
-    *   Bei Irrtum: **Unverzüglich** ([§ 121 BGB](https://www.gesetze-im-internet.de/bgb/__121.html){target="_blank"}) nach Entdeckung.
-    *   Bei Täuschung: Innerhalb von **einem Jahr** ([§ 124 BGB](https://www.gesetze-im-internet.de/bgb/__124.html){target="_blank"}).
+**Die Deckelung.** Der Ersatz geht „jedoch nicht über den Betrag des Interesses hinaus, welches der andere oder der Dritte an der Gültigkeit der Erklärung hat". Der Vertrauensschaden ist also durch das **Erfüllungsinteresse** gedeckelt. Niemand soll durch die Anfechtung besser stehen als bei Durchführung des Vertrags.
 
-## Die "Kehrseite": Schadensersatz ([§ 122 BGB](https://www.gesetze-im-internet.de/bgb/__122.html){target="_blank"})
+**Der Ausschluss.** Nach § 122 Abs. 2 BGB entfällt die Ersatzpflicht, wenn der Geschädigte den Anfechtungsgrund kannte oder fahrlässig nicht kannte.
 
-Wer wegen eines Irrtums anficht, zerstört das Vertrauen des Gegenübers in die Gültigkeit des Vertrages. Das Gesetz verlangt dafür eine Kompensation: Den Ersatz des **Vertrauensschadens** (negatives Interesse). 
-
-Der Anfechtende muss den Partner so stellen, wie dieser stünde, wenn er nie von dem Geschäft gehört hätte. Wenn der Partner also im Vertrauen auf den Vertrag andere günstige Gelegenheiten ausgeschlagen hat, muss der Anfechtende diesen Schaden ersetzen.
-
-Experimentieren Sie mit dem folgenden Rechner, um die Deckelung des Schadensersatzes durch das Erfüllungsinteresse zu verstehen:
-
-<iframe src="widgets/kapitel-10/widget-anfechtung-calculator.html" 
+::: {.widget}
+<iframe src="widgets/kapitel-10/widget-anfechtung-calculator.html"
         width="100%" height="550px" frameborder="0"
-        title="Schadensersatz-Rechner gemäß § 122 BGB">
+        title="Rechner zum Vertrauensschaden und seiner Deckelung nach § 122 BGB">
 </iframe>
+:::
 
-
-> **Wichtig:** Bei Täuschung oder Drohung gibt es keinen Schadensersatzanspruch für den Gegner – wer betrügt oder droht, ist nicht schutzwürdig!
+Bei Täuschung und Drohung nach § 123 BGB gibt es dagegen **keinen** Schadensersatzanspruch des Gegners. § 122 Abs. 1 BGB nennt nur die §§ 118, 119 und 120 BGB. Wer täuscht oder droht, ist nicht schutzwürdig.
 
 ::: {.quick-check}
-Welche Rechtsfolge hat eine wirksame Anfechtung?
+Ein Händler verschreibt sich und bietet eine Ware zu einem Zehntel des gewollten Preises an. Welcher Anfechtungsgrund liegt vor?
 
-- Das Geschäft wird erst ab dem Zeitpunkt der Anfechtung ungültig (ex nunc).
-- **Das Geschäft ist von Anfang an als nichtig anzusehen (ex tunc).**
-- Das Geschäft bleibt wirksam, aber der Preis wird angepasst.
+- Inhaltsirrtum, § 119 Abs. 1 Alt. 1 BGB
+- **Erklärungsirrtum, § 119 Abs. 1 Alt. 2 BGB**
+- Eigenschaftsirrtum, § 119 Abs. 2 BGB
+- Motivirrtum, nicht anfechtbar
 :::
 
 ::: {.quick-check}
-Wann muss bei einer Anfechtung wegen Irrtums Schadensersatz nach [§ 122 BGB](https://www.gesetze-im-internet.de/bgb/__122.html){target="_blank"} geleistet werden?
+Wann schuldet der Anfechtende **keinen** Vertrauensschaden?
 
-- **Wenn der Anfechtende einen Irrtum nach [§ 119 BGB](https://www.gesetze-im-internet.de/bgb/__119.html){target="_blank"} geltend macht.**
-- Wenn der Anfechtende arglistig getäuscht wurde ([§ 123 BGB](https://www.gesetze-im-internet.de/bgb/__123.html){target="_blank"}).
-- Nie, die Anfechtung ist immer kostenlos.
+- Nie, er schuldet ihn immer
+- Nur wenn er unverzüglich angefochten hat
+- **Wenn wegen Täuschung oder Drohung angefochten wird oder der Gegner den Grund kannte oder kennen musste**
+- Nur wenn der Gegner ebenfalls geirrt hat
 :::
 
-# Wiederholungsfragen für den Selbsttest
-1. Warum stellt das bloße Ausstellen von Ware im Schaufenster noch kein Angebot dar? (Stichwort: Invitatio ad offerendum)
+# Abrufteil: Glossar und Selbstkontrolle
 
-2. Was unterscheidet den Erklärungsirrtum vom Inhaltsirrtum?
+| Begriff | Kurzerklärung |
+|---|---|
+| Privatautonomie | Freiheit, die eigenen Rechtsverhältnisse selbst zu gestalten |
+| Willenserklärung | Willensäußerung, auf einen Rechtserfolg gerichtet |
+| Objektiver Empfängerhorizont | Auslegungsmaßstab nach §§ 133, 157 BGB |
+| Konkludent | Durch schlüssiges Verhalten erklärt |
+| Handlungswille | Wille, sich überhaupt zu bewegen |
+| Erklärungsbewusstsein | Bewusstsein, rechtlich Erhebliches zu tun |
+| Geschäftswille | Wille zu genau diesem Geschäft |
+| Zugang | Gelangen in den Machtbereich mit Möglichkeit der Kenntnisnahme, § 130 BGB |
+| Invitatio ad offerendum | Aufforderung zur Abgabe eines Angebots, kein Angebot |
+| Essentialia negotii | Wesentliche Vertragsbestandteile |
+| Ex tunc | Von Anfang an, § 142 Abs. 1 BGB |
+| Inhaltsirrtum | Erklärung gewollt, Bedeutung verkannt, § 119 Abs. 1 Alt. 1 BGB |
+| Erklärungsirrtum | Erklärung so nicht gewollt, § 119 Abs. 1 Alt. 2 BGB |
+| Motivirrtum | Irrtum im Beweggrund, nicht anfechtbar |
+| Vertrauensschaden | Negatives Interesse, gedeckelt durch das Erfüllungsinteresse |
 
-3. Was bedeutet die Rechtsfolge „ex tunc“?
+## Selbstkontrolle
 
-4. Warum muss man bei einem Irrtum Schadensersatz leisten, bei einer Anfechtung wegen Täuschung aber nicht?
+Schriftlich, ohne nachzuschlagen. Frage 2 greift auf Einheit 5 zurück.
+
+1. Warum ist die Schaufensterauslage kein Angebot, obwohl Preis und Ware dort stehen?
+2. In Einheit 5 ging es um die Bestellung von „25 Gros" Toilettenpapier. Inhalts- oder Erklärungsirrtum? Begründen Sie mit dem Wortlaut des § 119 Abs. 1 BGB.
+3. Warum schuldet der Anfechtende bei Irrtum Schadensersatz, bei arglistiger Täuschung aber nicht?
+
+::: {.callout-note collapse="true" title="Vergleichsantworten"}
+**Zu 1.** Weil es an dem für ein Angebot erforderlichen Rechtsbindungswillen fehlt, und zwar aus einem sachlichen Grund: Der Händler kann nicht wissen, wie viele Personen zugreifen, und will sich nicht gegenüber beliebig vielen binden, obwohl sein Vorrat begrenzt ist. Nach dem objektiven Empfängerhorizont versteht auch ein verständiger Betrachter die Auslage so. Deshalb ist sie eine *invitatio ad offerendum*; das Angebot gibt die Kundschaft an der Kasse ab.
+
+**Zu 2.** **Inhaltsirrtum**, § 119 Abs. 1 Alt. 1 BGB. Der Wortlaut unterscheidet danach, ob jemand „über den Inhalt im Irrtum war" (Alt. 1) oder „eine Erklärung dieses Inhalts überhaupt nicht abgeben wollte" (Alt. 2). Die Bestellerin wollte genau die Worte „25 Gros" schreiben und hat sie geschrieben; sie irrte allein über deren Bedeutung. Ein Erklärungsirrtum läge vor, wenn sie sich verschrieben und etwa „25 Gros" statt „25 Stück" getippt hätte. Das Landgericht Hanau hat den Fall ebenso eingeordnet (NJW 1979, 721).
+
+**Zu 3.** Weil § 122 Abs. 1 BGB nur auf die §§ 118, 119 und 120 BGB verweist, nicht auf § 123 BGB. Dahinter steht eine Wertung: Beim Irrtum trifft den Anfechtenden kein Vorwurf, aber auch den Gegner nicht, und das enttäuschte Vertrauen muss ausgeglichen werden. Bei Täuschung oder Drohung hat der Gegner die Lage selbst herbeigeführt. Sein Vertrauen in die Gültigkeit verdient keinen Schutz, und es wäre widersinnig, dem Getäuschten auch noch eine Zahlungspflicht aufzuerlegen.
+:::
+
+In der nächsten Einheit geht es um drei Erweiterungen dieses Grundmodells: Was gilt, wenn jemand für einen anderen handelt, wann ist ausnahmsweise eine Form nötig, und wie werden Verbraucherinnen geschützt, wenn das Kleingedruckte nicht verhandelt wird?

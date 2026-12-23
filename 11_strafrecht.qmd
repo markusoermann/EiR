@@ -1,8 +1,10 @@
 ---
-title: "Grundstrukturen des Strafrechts"
-subtitle: "Einheit 11: Von Schuld und Strafe"
+title: "Grundstrukturen des Strafrechts: Von Schuld und Strafe"
+subtitle: "Einführung in das Recht – Einheit 11: Rechtsgüter, Deliktsaufbau und Strafverfahren"
 date: last-modified
 lang: de
+toc-depth: 1
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
 
 # Autoren-Daten
 author:
@@ -12,144 +14,296 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Einführung in das Recht"
-version: "1.0"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
-format: handout-typst
+format:
+  moodle-html: default
+  reader-typst: default
 ---
 
-# Das schärfste Schwert des Staates: Das Strafrecht
+::: {.callout-tip title="Lernziele"}
+Nach dieser Einheit können Sie:
 
-Nachdem wir uns im Zivilrecht mit dem Ausgleich zwischen Bürger/-innenn beschäftigt haben, wechseln wir nun die Perspektive radikal. Wir verlassen das Koordinationsverhältnis "Bürger gegen Bürger" und betreten das Subordinationsverhältnis: **Staat gegen Bürger**. 
+- Strafzwecke und Rechtsgüterlehre erklären,
+- den Gesetzlichkeitsgrundsatz in seinen Ausprägungen darstellen,
+- den dreistufigen Deliktsaufbau auf einen Fall anwenden,
+- Vorsatz und Fahrlässigkeit unterscheiden sowie Täterschaft, Teilnahme und Versuch einordnen,
+- den Gang des Strafverfahrens beschreiben und beurteilen, in welchem Stadium welche Beschuldigtenrechte greifen.
+:::
 
-Das Strafrecht ist das schärfste Schwert des Staates. Denn hier sind REchtsfolgen bis zum Entzug der Freiheit möglich. Da dies der intensivste Eingriff in die Grundrechte ist, ist dieses Rechtsgebiet von extrem strengen Regeln und verfassungsrechtlichen Leitplanken umgeben.
+# Das schärfste Schwert des Staates
 
-## Was schützt das Strafrecht? (Die Rechtsgüterlehre)
+Im Zivilrecht ging es um den Ausgleich zwischen gleichgeordneten Personen. Jetzt wechseln wir die Perspektive grundlegend: Wir verlassen das Koordinationsverhältnis und betreten ein Subordinationsverhältnis, in dem der Staat dem Einzelnen gegenübertritt. Sie erkennen die Systematik aus Einheit 2 wieder: Das Strafrecht ist der Sache nach öffentliches Recht.
 
-Strafrecht ist kein Selbstzweck. Wir bestrafen nicht, weil wir moralisch empört sind, sondern um **Rechtsgüter** zu schützen.
+Das Strafrecht ist das schärfste Mittel, über das der Staat verfügt, denn seine Rechtsfolgen reichen bis zum Entzug der Freiheit. Weil das der intensivste denkbare Grundrechtseingriff ist, umgeben dieses Rechtsgebiet besonders strenge verfassungsrechtliche Leitplanken.
 
-*   **Individualrechtsgüter:** Das, was dem Einzelnen gehört (Leib, Leben, Freiheit, Eigentum, Ehre).
-*   **Universalrechtsgüter:** Das, was für das Funktionieren der Gesellschaft nötig ist (Sicherheit des Straßenverkehrs, Funktionsfähigkeit der Justiz, Bestand des Staates).
+## Was das Strafrecht schützt
+
+Strafrecht ist kein Selbstzweck. Bestraft wird nicht, weil ein Verhalten moralisch empört, sondern um **Rechtsgüter** zu schützen.
+
+- **Individualrechtsgüter** stehen dem Einzelnen zu: Leben, körperliche Unversehrtheit, Freiheit, Eigentum, Vermögen, Ehre.
+- **Universalrechtsgüter** sichern das Funktionieren des Gemeinwesens: die Sicherheit des Straßenverkehrs, die Funktionsfähigkeit der Rechtspflege, der Bestand des Staates.
+
+Aus diesem Zweck folgt eine Begrenzung, die Sie sich merken sollten: Das Strafrecht ist **ultima ratio**, also das letzte Mittel. Wo mildere Instrumente ausreichen, etwa zivilrechtlicher Schadensersatz, verwaltungsrechtliche Untersagung oder ein Bußgeld, ist die Strafe unverhältnismäßig. Hier wirkt das Verhältnismäßigkeitsprinzip aus Einheit 9 auf den Gesetzgeber selbst.
 
 ::: {.drag-exercise}
-Das Strafrecht dient dem Schutz von *Rechtsgütern*. Die Strafe ist dabei die *Ultima Ratio* – das letzte Mittel.
+Das Strafrecht schützt *Rechtsgüter*; weil es nur eingreifen darf, wo mildere Mittel versagen, ist es *ultima ratio*; und weil nur der Staat strafen darf, ist das Strafverfahren ein *Subordinationsverhältnis*.
 :::
 
-## Der Zweck der Strafe: Warum wir (nicht) Rache üben
+## Warum überhaupt gestraft wird
 
-In einem modernen Rechtsstaat ist Strafe keine Rache. Wir folgen heute einem Mix aus verschiedenen Theorien:
+In einem Rechtsstaat ist Strafe keine Rache. Die heute herrschende Vereinigungstheorie verbindet mehrere Begründungen:
 
-1.  **Spezialprävention:** Wir wollen den Täter bessern (Resozialisierung) oder ihn davon abhalten, es wieder zu tun (Abschreckung).
-2.  **Generalprävention:** Wir senden ein Signal an die Allgemeinheit. Die Bürger sollen sehen, dass das Recht siegt (Vertrauen) und potenzielle Täter sollen abgeschreckt werden.
-3.  **Befriedung:** Der soziale Konflikt soll durch ein staatliches Urteil beendet werden.
+- **Spezialprävention:** Einwirkung auf den Täter selbst, sei es durch Resozialisierung, durch Abschreckung oder durch Sicherung.
+- **Generalprävention:** Wirkung auf die Allgemeinheit. Die **negative** Variante setzt auf Abschreckung potenzieller Täter, die **positive** auf die Bestätigung des Vertrauens in die Geltung des Rechts.
+- **Schuldausgleich:** Die Strafe reagiert auf begangenes Unrecht und findet in der Schuld zugleich ihre **Obergrenze**.
+- **Befriedung:** Der Konflikt wird durch ein staatliches Verfahren beendet, statt privat ausgetragen zu werden.
 
-# Die "Magna Charta des Verbrechers" (Art. 103 Abs. 2 GG)
+Der letzte Punkt verbindet sich mit der Friedensfunktion aus Einheit 1. Das staatliche Strafmonopol ist historisch die Antwort auf die Blutrache. Und der Schuldausgleich leistet mehr, als er auf den ersten Blick verspricht: Er begrenzt die Prävention. Ohne ihn ließe sich jede noch so harte Strafe mit Abschreckung rechtfertigen.
 
-Klingt zunächst paradox, ist aber für jeden Rechtsstaat ganz grundlegend: Das Strafrecht und das Verfassungsrecht schützen auch den Täter – nämlich davor, willkürlich bestraft zu werden. In [Art. 103 Abs. 2 GG](https://www.gesetze-im-internet.de/gg/art_103.html){target="_blank"} (und [§ 1 StGB](https://www.gesetze-im-internet.de/stgb/__1.html){target="_blank"}) ist das eherne Gesetz verankert: **"Nulla poena sine lege"** (Keine Strafe ohne Gesetz).
+# Der Gesetzlichkeitsgrundsatz
 
-Daraus ergeben sich vier zwingende Verbote für den Staat, die Sie hier interaktiv erkunden können:
+Der folgende Satz klingt paradox und ist doch Kern jedes Rechtsstaats: Das Strafrecht schützt auch den Beschuldigten, nämlich davor, willkürlich bestraft zu werden. Deshalb wird [Art. 103 Abs. 2 GG](https://www.gesetze-im-internet.de/gg/art_103.html){target="_blank"} seit Franz von Liszt gelegentlich die „Magna Charta des Verbrechers" genannt.
 
-<iframe src="widgets/kapitel-11/widget-nulla-poena.html" 
+> „Eine Tat kann nur bestraft werden, wenn die Strafbarkeit gesetzlich bestimmt war, bevor die Tat begangen wurde." ([Art. 103 Abs. 2 GG](https://www.gesetze-im-internet.de/gg/art_103.html){target="_blank"}, wortgleich [§ 1 StGB](https://www.gesetze-im-internet.de/stgb/__1.html){target="_blank"})
+
+Lateinisch verkürzt: *nullum crimen, nulla poena sine lege*. Aus diesem Satz folgen vier Verbote.
+
+::: {.widget}
+<iframe src="widgets/kapitel-11/widget-nulla-poena.html"
         width="100%" height="420px" frameborder="0"
-        title="Interaktive Übersicht: Die 4 Verbote des Gesetzmäßigkeitsprinzips">
+        title="Interaktive Übersicht der vier Ausprägungen des Gesetzlichkeitsgrundsatzes">
 </iframe>
+:::
 
 ::: {.details}
+#### Exkurs: Die vier Ausprägungen im Einzelnen
+**1. Gesetzesvorbehalt und Schriftlichkeit (*lege scripta*).** Die Strafbarkeit muss in einem geschriebenen Gesetz stehen. Gewohnheitsrecht genügt nicht, jedenfalls nicht zu Lasten des Täters. Sie erinnern sich an Einheit 3: Gewohnheitsrecht ist zwar eine Rechtsquelle, aber hier gerade nicht.
 
-#### Die vier Säulen der Rechtsstaatlichkeit
-1.  **Schriftlichkeitsgebot (*nullum crimen sine lege scripta*):** Strafbarkeit muss in einem Parlamentsgesetz stehen. Gewohnheitsrecht reicht nicht.
-2.  **Bestimmtheitsgebot (*nullum crimen sine lege certa*):** Das Gesetz muss präzise sein. "Sei kein böser Mensch" wäre als Straftatbestand verfassungswidrig. Man muss vorher wissen, was verboten ist.
-3.  **Analogieverbot (*nullum crimen sine lege stricta*):** Wenn eine Lücke im Gesetz besteht, darf man sie nicht einfach durch "ähnliche Anwendung" schließen, um den Täter doch noch zu bestrafen.
-4.  **Rückwirkungsverbot (*nullum crimen sine lege praevia*):** Man darf nicht heute ein Gesetz erlassen und jemanden für etwas bestrafen, das er gestern getan hat, als es noch erlaubt war.
+**2. Bestimmtheitsgebot (*lege certa*).** Das Gesetz muss hinreichend präzise sein. Ein Tatbestand „Wer sich unanständig verhält, wird bestraft" wäre verfassungswidrig, weil niemand vorher wüsste, was verboten ist. Das Gebot richtet sich an den **Gesetzgeber**.
+
+**3. Analogieverbot (*lege stricta*).** Eine Strafnorm darf nicht über ihren möglichen Wortsinn hinaus auf vergleichbare Fälle erstreckt werden. Das Gebot richtet sich an die **Gerichte**. Sie kennen es bereits aus Einheit 5 als die Stelle, an der die Wortlautgrenze zur Verfassungsschranke wird.
+
+**4. Rückwirkungsverbot (*lege praevia*).** Niemand darf für ein Verhalten bestraft werden, das zur Tatzeit nicht strafbar war. Auch eine nachträgliche Strafschärfung ist unzulässig. Eine nachträgliche Milderung ist dagegen zulässig und sogar geboten.
+
+**Der Zusammenhang:** Alle vier zielen auf dasselbe. Wer sein Verhalten am Recht ausrichten soll, muss vorher wissen können, was gilt. Das ist die Erwartungssicherheit aus Einheit 1, hier in ihrer schärfsten Form.
 :::
 
-# Der Alogrithmus: Wie man eine Straftat prüft
+# Der Deliktsaufbau
 
-Ein Urteil fällt nicht einfach vom Himmel. Wir prüfen jede Straftat in einem strengen dreistufigen Schema. Nur wenn alle drei Stufen bejaht werden, ist die Person strafbar.
+Ein Strafurteil fällt nicht vom Himmel. Jede Tat wird in einem **dreistufigen Schema** geprüft, und nur wenn alle drei Stufen bejaht werden, ist die Person strafbar. Sie arbeiten die Stufen strikt in dieser Reihenfolge ab, denn jede setzt die vorige voraus.
 
-<iframe src="widgets/kapitel-11/widget-straftat-checker.html" 
+::: {.widget}
+<iframe src="widgets/kapitel-11/widget-straftat-checker.html"
         width="100%" height="450px" frameborder="0"
-        title="Interaktive Prüfung: Das 3-Stufen-Modell der Straftat">
+        title="Interaktive Prüfung des dreistufigen Deliktsaufbaus">
 </iframe>
+:::
 
+::: {.flip-card}
+#### Stufe 1: Tatbestandsmäßigkeit
+Erfüllt das Verhalten die Merkmale der Strafnorm? Geprüft wird **objektiv**, was geschehen ist (Handlung, Erfolg, Kausalität, Zurechnung), und **subjektiv**, was der Täter dabei wusste und wollte (Vorsatz). Fehlt ein Merkmal, endet die Prüfung hier.
+:::
 
-1.  **Tatbestandsmäßigkeit:** Passt das Verhalten auf die Beschreibung im Gesetz? (Objektiv: Was ist passiert? Subjektiv: Wollte der Täter das?)
-2.  **Rechtswidrigkeit:** Gab es eine gesetztliche Norm, die das Verhalten rechtfertigt? (War es vielleicht Notwehr?)
-3.  **Schuld:** Ist der Täter persönlich verantwortlich? (War er vielleicht schuldunfähig wegen Alter oder Krankheit?)
+::: {.flip-card}
+#### Stufe 2: Rechtswidrigkeit
+Ist die Tat ausnahmsweise erlaubt? Die Tatbestandsmäßigkeit **indiziert** die Rechtswidrigkeit; geprüft wird also nur, ob ein Rechtfertigungsgrund eingreift. Der wichtigste ist die Notwehr nach [§ 32 StGB](https://www.gesetze-im-internet.de/stgb/__32.html){target="_blank"}: die Verteidigung, „die erforderlich ist, um einen gegenwärtigen rechtswidrigen Angriff von sich oder einem anderen abzuwenden".
+:::
 
-## Vorsatz oder Fahrlässigkeit? ([§ 15 StGB](https://www.gesetze-im-internet.de/stgb/__15.html){target="_blank"})
+::: {.flip-card}
+#### Stufe 3: Schuld
+Ist dem Täter persönlich ein Vorwurf zu machen? Hier geht es nicht mehr um die Tat, sondern um die Person. Ausgeschlossen ist die Schuld etwa bei Kindern unter vierzehn Jahren ([§ 19 StGB](https://www.gesetze-im-internet.de/stgb/__19.html){target="_blank"}) oder bei einer seelischen Störung, welche die Einsichts- oder Steuerungsfähigkeit aufhebt ([§ 20 StGB](https://www.gesetze-im-internet.de/stgb/__20.html){target="_blank"}).
+:::
 
-Dies ist eine der wichtigsten Weichenstellungen. Grundsätzlich ist im Strafrecht nur vorsätzliches Handeln strafbar.
+**Warum diese Reihenfolge zwingend ist:** Auf Stufe 2 fragen Sie, ob die *Tat* ausnahmsweise erlaubt war; das lässt sich erst beurteilen, wenn feststeht, welche Tat vorliegt. Auf Stufe 3 fragen Sie, ob der *Täter* verantwortlich ist; das setzt voraus, dass überhaupt Unrecht vorliegt. Wer die Stufen vermischt, kommt regelmäßig zu falschen Ergebnissen, etwa indem er einen Schuldunfähigen für gerechtfertigt hält. Der Unterschied ist praktisch bedeutsam: Gegen einen Gerechtfertigten gibt es keine Notwehr, gegen einen schuldlos Handelnden grundsätzlich schon.
 
-*   **Vorsatz:** Wissen und Wollen der Tat. Man will das Ergebnis herbeiführen oder nimmt es zumindest billigend in Kauf.
-*   **Fahrlässigkeit:** Man hat "nicht aufgepasst" (Sorgfaltspflicht verletzt).
+## Vorsatz und Fahrlässigkeit
 
-> **Wichtig:** Fahrlässigkeit ist nur strafbar, wenn das Gesetz es explizit sagt (z. B. fahrlässige Tötung, [§ 222 StGB](https://www.gesetze-im-internet.de/stgb/__222.html){target="_blank"}). Eine "fahrlässige Sachbeschädigung" z.B. gibt es im Strafrecht nicht!
+Eine der wichtigsten Weichenstellungen steht in [§ 15 StGB](https://www.gesetze-im-internet.de/stgb/__15.html){target="_blank"}: Strafbar ist nur vorsätzliches Handeln, wenn das Gesetz nicht ausdrücklich fahrlässiges Handeln mit Strafe bedroht.
+
+**Vorsatz** ist Wissen und Wollen der Tatbestandsverwirklichung. Es genügt, dass der Täter den Erfolg billigend in Kauf nimmt.
+
+**Fahrlässig** handelt, wer die im Verkehr erforderliche Sorgfalt außer Acht lässt. Beachten Sie den Unterschied zum Zivilrecht aus Einheit 10.3: Dort ist der Maßstab rein objektiv. Im Strafrecht kommt auf der Schuldebene hinzu, ob gerade **dieser** Täter nach seinen persönlichen Fähigkeiten die Sorgfalt einhalten konnte. Strafe setzt persönliche Vorwerfbarkeit voraus, Schadensersatz nicht.
+
+Die Folge der Vorsatzregel ist weitreichend: Es gibt keine fahrlässige Sachbeschädigung, keinen fahrlässigen Diebstahl und keinen fahrlässigen Betrug. Fahrlässigkeitsdelikte sind die Ausnahme und stehen ausdrücklich im Gesetz, etwa die fahrlässige Tötung in [§ 222 StGB](https://www.gesetze-im-internet.de/stgb/__222.html){target="_blank"}.
 
 ::: {.quick-check}
-Stellen Sie sich vor: A wirft aus Unachtsamkeit eine teure Vase bei B um. Hat A eine Sachbeschädigung gemäß [§ 303 StGB](https://www.gesetze-im-internet.de/stgb/__303.html){target="_blank"} begangen?
+A stößt beim Vorbeigehen unachtsam eine teure Vase von B um. Hat A eine Sachbeschädigung nach § 303 StGB begangen?
 
-- Ja, er hat die Vase ja kaputt gemacht.
-- **Nein, da [§ 303 StGB](https://www.gesetze-im-internet.de/stgb/__303.html){target="_blank"} nur vorsätzliches Handeln bestraft und keine fahrlässige Variante kennt.**
-- Nur, wenn die Vase mehr als 1.000 Euro wert war.
+- Ja, die Vase ist zerstört
+- **Nein, § 303 StGB kennt keine Fahrlässigkeitsvariante, und § 15 StGB verlangt dann Vorsatz**
+- Nur wenn der Wert 1.000 Euro übersteigt
+- Ja, aber die Strafe wird gemildert
 :::
+
+Dass A zivilrechtlich nach § 823 Abs. 1 BGB auf Schadensersatz haftet, bleibt davon unberührt. Derselbe Lebenssachverhalt kann strafrechtlich folgenlos und zivilrechtlich teuer sein. Sie erinnern sich an den Fahrradunfall aus Einheit 2: Ein Sachverhalt, mehrere Verfahren, unterschiedliche Maßstäbe.
 
 ## Täterschaft, Teilnahme und Versuch
 
-Nicht nur wer selbst zusticht, wird bestraft. Das StGB differenziert hier fein:
+Nicht nur wer selbst zugreift, wird bestraft.
 
-*   **Täterschaft ([§ 25 StGB](https://www.gesetze-im-internet.de/stgb/__25.html){target="_blank"}):** Wer die Tat als "eigene" will und beherrscht.
-*   **Anstiftung ([§ 26 StGB](https://www.gesetze-im-internet.de/stgb/__26.html){target="_blank"}):** Wer den Täter zur Tat überredet ("bestimmt"). Strafe wie der Täter!
-*   **Beihilfe ([§ 27 StGB](https://www.gesetze-im-internet.de/stgb/__27.html){target="_blank"}):** Wer nur unterstützt (Schmiere stehen). Die Strafe wird gemildert.
+- **Täterschaft** ([§ 25 StGB](https://www.gesetze-im-internet.de/stgb/__25.html){target="_blank"}): Wer die Tat selbst oder durch einen anderen begeht, oder gemeinschaftlich mit anderen. Maßgeblich ist nach herrschender Auffassung die Tatherrschaft.
+- **Anstiftung** ([§ 26 StGB](https://www.gesetze-im-internet.de/stgb/__26.html){target="_blank"}): Wer einen anderen zu dessen Tat **bestimmt**, also den Tatentschluss hervorruft. Die Strafe entspricht der des Täters.
+- **Beihilfe** ([§ 27 StGB](https://www.gesetze-im-internet.de/stgb/__27.html){target="_blank"}): Wer die Tat eines anderen unterstützt, etwa durch Schmierestehen. Die Strafe wird gemildert.
 
-Und was ist mit dem **Versuch ([§ 22 StGB](https://www.gesetze-im-internet.de/stgb/__22.html){target="_blank"})**? Das "unmittelbare Ansetzen" zur Tat reicht oft schon aus. Bei **Verbrechen** (Mindeststrafe 1 Jahr, z. B. Raub oder Mord) ist der Versuch *immer* strafbar. Bei **Vergehen** (Mindeststrafe unter 1 Jahr, z. B. Diebstahl) nur, wenn es im Gesetz steht.
+Beim **Versuch** verlangt [§ 22 StGB](https://www.gesetze-im-internet.de/stgb/__22.html){target="_blank"}, dass jemand „nach seiner Vorstellung von der Tat zur Verwirklichung des Tatbestandes unmittelbar ansetzt". Ob der Versuch strafbar ist, hängt von der Deliktskategorie ab:
 
-# Der "Katalog des Bösen": Der Besondere Teil (StGB BT)
+| | Verbrechen | Vergehen |
+|---|---|---|
+| **Definition** | Im Mindestmaß Freiheitsstrafe von einem Jahr oder darüber (§ 12 Abs. 1 StGB) | Geringeres Mindestmaß oder Geldstrafe (§ 12 Abs. 2 StGB) |
+| **Beispiele** | Mord, Totschlag, Raub | Diebstahl, Körperverletzung, Betrug |
+| **Versuch strafbar?** | **Stets** (§ 23 Abs. 1 StGB) | Nur wenn das Gesetz es ausdrücklich bestimmt |
 
-Hier finden wir die konkreten Delikte. Es folgt eine kleine Auswahl wichtiger udn bekannter Straftatbestände. Wir teilen sie nach den geschützten Rechtsgütern ein:
+Zwei Fallstricke. Erstens: Maßgeblich ist das **Mindestmaß**, nicht das Höchstmaß. Zweitens bestimmt [§ 12 Abs. 3 StGB](https://www.gesetze-im-internet.de/stgb/__12.html){target="_blank"} ausdrücklich, dass Schärfungen und Milderungen für besonders schwere oder minder schwere Fälle bei der Einteilung **außer Betracht** bleiben. Ein besonders schwerer Diebstahl bleibt also ein Vergehen.
 
-### Delikte gegen das Leben und den Körper
-*   **Mord ([§ 211 StGB](https://www.gesetze-im-internet.de/stgb/__211.html){target="_blank"}):** Tötung mit besonderen Grausamkeits- oder Motivmerkmalen (z. B. Habgier, Heimtücke). Rechtsfolge: Lebenslang.
-*   **Totschlag ([§ 212 StGB](https://www.gesetze-im-internet.de/stgb/__212.html){target="_blank"}):** Vorsätzliche Tötung ohne diese Mordmerkmale.
-*   **Körperverletzung ([§ 223 StGB](https://www.gesetze-im-internet.de/stgb/__223.html){target="_blank"}):** Jede vorsätzliche körperliche Misshandlung oder Gesundheitsschädigung.
+Dass der Versuch des Diebstahls trotzdem strafbar ist, folgt nicht aus seiner Schwere, sondern aus [§ 242 Abs. 2 StGB](https://www.gesetze-im-internet.de/stgb/__242.html){target="_blank"}, der genau das ausdrücklich anordnet. Das ist das Muster, nach dem Sie suchen: ein eigener Absatz im jeweiligen Tatbestand.
 
-### Delikte gegen das Vermögen
-*   **Diebstahl ([§ 242 StGB](https://www.gesetze-im-internet.de/stgb/__242.html){target="_blank"}):** Die Wegnahme einer fremden beweglichen Sache.
-*   **Betrug ([§ 263 StGB](https://www.gesetze-im-internet.de/stgb/__263.html){target="_blank"}):** Wer andere täuscht, um sich zu bereichern und dem anderen schadet.
-*   **Raub ([§ 249 StGB](https://www.gesetze-im-internet.de/stgb/__249.html){target="_blank"}):** Die Kombination aus Diebstahl und Gewalt gegen eine Person.
+# Der Besondere Teil: eine Auswahl
 
-# Der Weg zum Urteil: Das Strafverfahren (StPO)
+Im Besonderen Teil stehen die einzelnen Delikte, geordnet nach den geschützten Rechtsgütern. Eine kleine Auswahl, bei der es weniger auf Vollständigkeit ankommt als darauf, die **Struktur** zu erkennen.
 
-Das materielle Recht (StGB) sagt uns, was strafbar ist. Das formelle Strafprozessrecht (StPO) sagt uns, wie man den Täter findet und verurteilt.
+**Delikte gegen Leben und Körper.** Der **Totschlag** nach [§ 212 StGB](https://www.gesetze-im-internet.de/stgb/__212.html){target="_blank"} ist die vorsätzliche Tötung eines Menschen. Der **Mord** nach [§ 211 StGB](https://www.gesetze-im-internet.de/stgb/__211.html){target="_blank"} setzt zusätzlich ein Mordmerkmal voraus; diese Merkmale betreffen entweder die Beweggründe (etwa Habgier oder niedrige Beweggründe), die Begehungsweise (etwa Heimtücke oder Grausamkeit) oder den verfolgten Zweck (etwa Verdeckungsabsicht). Rechtsfolge ist lebenslange Freiheitsstrafe. Die **Körperverletzung** nach [§ 223 StGB](https://www.gesetze-im-internet.de/stgb/__223.html){target="_blank"} kennen Sie bereits aus Einheit 3.
 
-## Die Säulen des Verfahrens
-*   **Offizialprinzip:** Der Staat klagt an, nicht das Opfer. Die Staatsanwaltschaft ist "Herrin des Ermittlungsverfahrens".
-*   **Legalitätsprinzip:** Die Staatsanwaltschaft *muss* ermitteln, wenn sie einen begründeten Anfangsverdacht hat. Sie darf nicht einfach wegschauen.
-*   **Unschuldsvermutung:** Jeder gilt als unschuldig, bis das Gegenteil bewiesen ist (*in dubio pro reo* – Im Zweifel für den Angeklagten).
-*   **Recht auf Aussageverweigerung:** Niemand muss sich selbst belasten (*Nemo tenetur*). Man darf die Aussage verweigern.
+**Delikte gegen Eigentum und Vermögen.** Hier zeigt sich besonders deutlich, wie präzise Tatbestände gebaut sind.
 
-## Der Ablauf
+Der **Diebstahl** nach [§ 242 Abs. 1 StGB](https://www.gesetze-im-internet.de/stgb/__242.html){target="_blank"} verlangt die Wegnahme einer fremden beweglichen Sache „in der Absicht, die Sache sich oder einem Dritten rechtswidrig zuzueignen". Die **Zueignungsabsicht** ist kein Beiwerk, sondern konstitutiv: Wer ein fremdes Fahrrad ausschließlich nimmt, um damit nach Hause zu fahren und es dort stehen zu lassen, hat keinen Diebstahl begangen. Wer eine Norm ohne ihre subjektiven Merkmale zitiert, zitiert sie falsch.
 
-Der Weg von der ersten Anzeige bis zum rechtskräftigen Urteil folgt einem festen prozessualen Ablauf, den wir in vier Phasen unterteilen:
+Der **Betrug** nach [§ 263 Abs. 1 StGB](https://www.gesetze-im-internet.de/stgb/__263.html){target="_blank"} ist ein Kettendelikt. Vier Schritte müssen lückenlos aufeinander aufbauen:
 
-<iframe src="widgets/kapitel-11/widget-prozess-stufen.html" 
+1. **Täuschung** über Tatsachen, durch „Vorspiegelung falscher oder durch Entstellung oder Unterdrückung wahrer Tatsachen",
+2. dadurch verursachter **Irrtum** bei einer Person,
+3. eine darauf beruhende **Vermögensverfügung** und
+4. ein dadurch eintretender **Vermögensschaden**.
+
+Hinzu kommt auf subjektiver Seite die **Absicht**, sich oder einem Dritten einen rechtswidrigen Vermögensvorteil zu verschaffen. Reißt die Kette an einer Stelle, scheidet Betrug aus. Deshalb ist der automatisierte „Betrug" gegenüber einem Computer kein Betrug im Sinne des § 263 StGB: Eine Maschine irrt nicht. Für diese Lücke hat der Gesetzgeber den Computerbetrug in § 263a StGB geschaffen. Sie sehen hier dieselbe Figur wie beim Graffiti in Einheit 4: Wo der Wortlaut nicht trägt, muss der Gesetzgeber handeln, nicht das Gericht.
+
+Der **Raub** nach [§ 249 StGB](https://www.gesetze-im-internet.de/stgb/__249.html){target="_blank"} verbindet die Wegnahme mit Gewalt gegen eine Person oder mit Drohungen mit gegenwärtiger Gefahr für Leib oder Leben.
+
+::: {.case-study}
+#### Fall: Die Tankstelle
+T betritt eine Tankstelle, hält der Kassiererin K eine täuschend echte Spielzeugpistole vor und fordert das Geld aus der Kasse. K hält die Waffe für echt, bekommt große Angst und händigt 800 Euro aus. T flieht und will das Geld behalten. Draußen wird er von Kunde D festgehalten; T schlägt um sich und trifft D schmerzhaft an der Schulter, um sich zu befreien. D lässt los, T entkommt.
+
+**Aufgaben:** Prüfen Sie, welche Delikte in Betracht kommen. Gehen Sie beim Hauptdelikt den dreistufigen Aufbau durch. Wie wirkt sich aus, dass die Pistole nicht echt war?
+
+::: {.solution}
+**Lösung:**
+
+**1. Raub, § 249 Abs. 1 StGB.**
+
+*Stufe 1, Tatbestandsmäßigkeit.* Objektiv: Das Geld ist eine fremde bewegliche Sache; T nimmt es weg, indem er fremden Gewahrsam bricht und eigenen begründet. Das Nötigungsmittel ist die **Drohung mit gegenwärtiger Gefahr für Leib oder Leben**, denn K fürchtet, erschossen zu werden. Dass die Pistole eine Attrappe ist, ändert daran **nichts**: Bei der Drohung kommt es auf den Eindruck beim Opfer an, nicht auf die objektive Gefährlichkeit. Subjektiv handelt T vorsätzlich und mit Zueignungsabsicht.
+
+*Stufe 2, Rechtswidrigkeit.* Kein Rechtfertigungsgrund ersichtlich; die Tatbestandsmäßigkeit indiziert die Rechtswidrigkeit.
+
+*Stufe 3, Schuld.* Keine Anhaltspunkte für Schuldunfähigkeit.
+
+*Ergebnis:* T hat sich wegen Raubes strafbar gemacht.
+
+**2. Warum nicht die Qualifikation?** Der schwere Raub nach § 250 StGB knüpft unter anderem an das **Verwenden einer Waffe** an. Eine Spielzeugpistole ist keine Waffe im technischen Sinn. Ob und unter welchen Voraussetzungen eine Scheinwaffe ein „anderes gefährliches Werkzeug" oder ein sonstiges Mittel im Sinne der Qualifikationstatbestände ist, ist eine eigene und umstrittene Frage. Für den Grundtatbestand des § 249 StGB kommt es darauf nicht an.
+
+**3. Körperverletzung, § 223 Abs. 1 StGB.** Der Schlag gegen D ist eine körperliche Misshandlung; T handelte vorsätzlich.
+
+*Keine Notwehr.* T könnte sich auf § 32 StGB berufen wollen. Das scheitert daran, dass D ihn rechtmäßig festhielt; das Festhalten eines auf frischer Tat Betroffenen ist durch das Festnahmerecht gedeckt. Ein **rechtswidriger** Angriff im Sinne des § 32 Abs. 2 StGB liegt damit nicht vor. Gegen rechtmäßiges Handeln ist Notwehr nicht zulässig.
+
+**4. Kein Betrug.** Prüfen Sie die Kette: Eine Täuschung über Tatsachen liegt zwar vor, aber K verfügt nicht aufgrund eines **Irrtums** freiwillig über das Vermögen, sondern gibt dem **Zwang** nach. Betrug und Raub schließen einander hier aus; es fehlt an der betrugstypischen Vermögensverfügung.
+
+**Die Lehre aus dem Fall:** Jedes Tatbestandsmerkmal hat seinen eigenen Maßstab. Bei der Drohung zählt die Perspektive des Opfers, bei der Waffenqualifikation die objektive Beschaffenheit, und bei der Notwehr die Rechtswidrigkeit des Angriffs.
+:::
+:::
+
+# Das Strafverfahren
+
+Das materielle Strafrecht sagt, was strafbar ist. Das Strafprozessrecht sagt, wie das festgestellt wird. Beides zusammen entscheidet darüber, ob jemand tatsächlich bestraft wird. Sie erinnern sich an die Unterscheidung von materiellem und formellem Recht aus Einheit 2.
+
+## Die tragenden Prinzipien
+
+- **Offizialprinzip:** Der Staat verfolgt, nicht das Opfer. Herrin des Ermittlungsverfahrens ist die Staatsanwaltschaft.
+- **Legalitätsprinzip:** Bei zureichenden tatsächlichen Anhaltspunkten muss die Staatsanwaltschaft ermitteln. Sie darf nicht nach Belieben wegsehen. Durchbrochen wird das durch das **Opportunitätsprinzip**, das Einstellungen etwa bei geringer Schuld erlaubt und in der Praxis einen großen Teil der Verfahren erledigt.
+- **Unschuldsvermutung:** Bis zum rechtskräftigen Nachweis der Schuld gilt die beschuldigte Person als unschuldig. Sie folgt aus dem Rechtsstaatsprinzip und ausdrücklich aus Art. 6 Abs. 2 EMRK, deren Bedeutung Sie aus Einheit 6 kennen.
+- ***In dubio pro reo*:** Davon zu unterscheiden ist die Beweisregel: Verbleiben nach erschöpfter Beweisaufnahme Zweifel an Tatsachen, ist zugunsten der beschuldigten Person zu entscheiden. Die Unschuldsvermutung bestimmt den **Status**, *in dubio pro reo* löst die **Beweisnot**.
+- ***Nemo tenetur se ipsum accusare*:** Niemand muss zu seiner eigenen Überführung beitragen. Die beschuldigte Person darf schweigen, und ihr Schweigen darf nicht zu ihren Lasten gewertet werden.
+
+::: {.widget}
+<iframe src="widgets/kapitel-11/widget-prozess-stufen.html"
         width="100%" height="480px" frameborder="0"
-        title="Strafprozess-Navigator: Die Phasen des Verfahrens">
+        title="Navigator durch die Phasen des Strafverfahrens">
 </iframe>
+:::
+
+## Welche Rechte wann greifen
+
+Das letzte Lernziel dieser Einheit fokussiert darauf, die Rechte den Verfahrensstadien zuzuordnen. Die folgende Übersicht gibt das Grundmuster:
+
+| Stadium | Wer führt | Zentrale Rechte der beschuldigten Person |
+|---|---|---|
+| **Ermittlungsverfahren** | Staatsanwaltschaft, unterstützt durch die Polizei | Schweigerecht, Belehrung vor der ersten Vernehmung, Recht auf Verteidigung, Richtervorbehalt bei schweren Eingriffen |
+| **Zwischenverfahren** | Das Gericht entscheidet über die Eröffnung | Stellungnahme zur Anklage, Beweisanträge, Akteneinsicht über die Verteidigung |
+| **Hauptverfahren** | Das Gericht in öffentlicher Hauptverhandlung | Unmittelbarkeit und Mündlichkeit, Fragerecht, letztes Wort, rechtliches Gehör nach Art. 103 Abs. 1 GG |
+| **Rechtsmittelverfahren** | Berufungs- oder Revisionsgericht | Berufung gegen amtsgerichtliche Urteile, Revision gegen landgerichtliche; Verbot der Schlechterstellung bei eigenem Rechtsmittel |
 
 ::: {.details}
-#### Berufung vs. Revision in der StPO
-Gegen Urteile des Amtsgerichts gibt es die **Berufung** (neue Beweise möglich). Gegen Urteile des Landgerichts meist nur die **Revision** (nur Prüfung auf Rechtsfehler).
+#### Exkurs: Berufung und Revision im Strafverfahren
+Gegen Urteile des **Amtsgerichts** ist die **Berufung** statthaft. Die Sache wird vor dem Landgericht neu verhandelt, Zeugen werden erneut vernommen, neue Beweismittel sind möglich.
+
+Gegen Urteile des **Landgerichts** im ersten Rechtszug gibt es regelmäßig nur die **Revision**. Geprüft wird allein, ob das Urteil auf einer Verletzung des Rechts beruht; die Tatsachenfeststellungen sind bindend.
+
+Sie kennen diese Unterscheidung bereits aus Einheit 8. Im Strafverfahren hat sie eine zusätzliche Pointe: Weil schwere Taten von vornherein beim Landgericht verhandelt werden, gibt es gerade in den gewichtigsten Fällen **keine** zweite Tatsacheninstanz. Die Qualität der erstinstanzlichen Beweisaufnahme ist dort entscheidend.
 :::
 
 ::: {.quick-check}
-Wer entscheidet am Ende des Ermittlungsverfahrens darüber, ob Anklage erhoben wird?
+Wer entscheidet am Ende des Ermittlungsverfahrens, ob Anklage erhoben wird?
 
-- Die Polizei
+- Die Polizei, die die Ermittlungen geführt hat
 - **Die Staatsanwaltschaft**
-- Das Opfer
+- Das Gericht, das später verhandelt
+- Das Opfer durch Strafantrag
 :::
 
-Damit sind wir am Ende dieser Lerneinheit zum Strafrecht und auch am Ende des Kurses "Einführung ins Recht" angelangt. Mir bleibt nur noch, Ihnen viel Erfolg bei der Prüfung zu wünschen. Bleiben Sie (straf-)rechtstreu!
+# Abrufteil: Glossar und Selbstkontrolle
+
+| Begriff | Kurzerklärung |
+|---|---|
+| Rechtsgut | Geschütztes Interesse, individuell oder universal |
+| Ultima ratio | Strafe nur, wo mildere Mittel versagen |
+| Vereinigungstheorie | Verbindung von Prävention und Schuldausgleich |
+| Positive Generalprävention | Bestätigung des Vertrauens in die Geltung des Rechts |
+| Gesetzlichkeitsgrundsatz | Art. 103 Abs. 2 GG, § 1 StGB |
+| Bestimmtheitsgebot | adressiert den Gesetzgeber |
+| Analogieverbot | adressiert die Gerichte |
+| Rückwirkungsverbot | keine nachträgliche Strafbarkeit |
+| Dreistufiger Aufbau | Tatbestand, Rechtswidrigkeit, Schuld |
+| Indizwirkung | Tatbestandsmäßigkeit indiziert Rechtswidrigkeit |
+| Notwehr | § 32 StGB, nur gegen rechtswidrige Angriffe |
+| § 15 StGB | Nur Vorsatz, sofern das Gesetz nichts anderes bestimmt |
+| Verbrechen | Mindestmaß ein Jahr Freiheitsstrafe, § 12 Abs. 1 StGB |
+| Versuch | Unmittelbares Ansetzen, § 22 StGB; Strafbarkeit nach § 23 Abs. 1 StGB |
+| Legalitätsprinzip | Verfolgungspflicht der Staatsanwaltschaft |
+| Opportunitätsprinzip | Gesetzliche Durchbrechungen der Verfolgungspflicht |
+| In dubio pro reo | Beweisregel zugunsten der beschuldigten Person |
+| Nemo tenetur | Keine Pflicht zur Selbstbelastung |
+
+## Selbstkontrolle
+
+Schriftlich, ohne nachzuschlagen. Frage 1 greift auf Einheit 5 zurück, Frage 3 auf Einheit 10.3.
+
+1. Warum ist das Analogieverbot im Strafrecht eine verfassungsrechtliche Schranke, im Zivilrecht aber nicht einmal eine Regel?
+2. Ein Vierzehnjähriger nimmt in Notwehr einem Angreifer die Waffe ab. Auf welcher Stufe des Deliktsaufbaus wird das relevant, und warum ist die Reihenfolge wichtig?
+3. Vergleichen Sie den Fahrlässigkeitsbegriff des § 276 Abs. 2 BGB mit dem strafrechtlichen. Worin liegt der Unterschied, und woraus folgt er?
+
+::: {.callout-note collapse="true" title="Vergleichsantworten"}
+**Zu 1.** Weil im Strafrecht der Staat strafend in Freiheit und Eigentum eingreift. Art. 103 Abs. 2 GG verlangt, dass die Strafbarkeit **vor** der Tat gesetzlich bestimmt war; eine Analogie zu Lasten des Täters würde die Strafbarkeit nachträglich ausdehnen und diesen Schutz aushöhlen. Im Zivilrecht droht keine Strafe, und das Gericht muss auch dann entscheiden, wenn das Gesetz schweigt. Dort ist die Analogie deshalb nicht nur erlaubt, sondern bei planwidriger Regelungslücke sogar geboten.
+
+**Zu 2.** Die Notwehr wird auf **Stufe 2** relevant (Rechtswidrigkeit, § 32 StGB), das Alter auf **Stufe 3** (Schuld, § 19 StGB). Die Reihenfolge ist wichtig, weil die Prüfung bei Rechtfertigung bereits auf Stufe 2 endet: Ist die Tat gerechtfertigt, liegt kein Unrecht vor, und die Schuldfrage stellt sich gar nicht mehr. Außerdem unterscheiden sich die Folgen: Gegen gerechtfertigtes Handeln gibt es keine Notwehr, gegen schuldloses grundsätzlich schon.
+
+**Zu 3.** Zivilrechtlich ist der Maßstab rein **objektiv**: Es kommt auf die im Verkehr erforderliche Sorgfalt an, nicht auf das individuelle Können. Strafrechtlich tritt auf der **Schuldebene** eine subjektive Prüfung hinzu, ob gerade dieser Täter nach seinen persönlichen Fähigkeiten und Kenntnissen die Sorgfalt einhalten konnte. Der Grund liegt in den unterschiedlichen Zwecken: Das Zivilrecht verteilt einen Schaden und schützt das Vertrauen des Verkehrs. Das Strafrecht spricht einen **persönlichen Vorwurf** aus, und der setzt voraus, dass die Person anders hätte handeln können.
+:::
+
+# Zum Abschluss des Kurses
+
+Damit endet die Einführung in das Recht. Wir haben mit der Frage begonnen, woraus Recht seine Verbindlichkeit bezieht, und enden bei der schärfsten Form, in der der Staat es durchsetzt.
+
+Wenn Sie aus diesem Semester drei Dinge mitnehmen, dann diese: Erstens lesen Sie Normen nach ihrer Struktur, also Tatbestand und Rechtsfolge. Zweitens sollten juristische Ergebnisse immer begründet sein, statt nur behauptt; die Begründung ist die Leistung, die sie erbrinben oder für die sie Profis bezahlen. Drittens prüfen Sie auch selbst Fundstellen am Originaltext nach, auch wenn die Quelle seriös wirkt. In diesem Semester haben Sie mehrfach gesehen, dass sich Normen ändern und verbreitete Faustregeln falsch sein können.
+
+Aus Wissensinseln sind, so hoffe ich, Wissenskontinente geworden. Viel Erfolg in der Klausur.

@@ -1,8 +1,10 @@
 ---
-title: "Zivilrecht - Basics"
-subtitle: "Einheit 10.2: Stellvertretung, Form, Verbraucherschutz & AGB"
+title: "Zivilrecht – Basics: Stellvertretung, Form, Verbraucherschutz & AGB"
+subtitle: "Einführung in das Recht – Einheit 10.2: Handeln für andere und die Grenzen der Vertragsfreiheit"
 date: last-modified
 lang: de
+toc-depth: 1
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
 
 # Autoren-Daten
 author:
@@ -12,142 +14,235 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Einführung in das Recht"
-version: "1.0"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
-format: handout-typst
+format:
+  moodle-html: default
+  reader-typst: default
 ---
 
-# Die Stellvertretung ([§§ 164 ff. BGB](https://www.gesetze-im-internet.de/bgb/__164.html){target="_blank"})
+::: {.callout-tip title="Lernziele"}
+Nach dieser Einheit können Sie:
 
-In einer arbeitsteiligen Wirtschaft kann nicht jeder alles selbst erledigen. Das Recht der Stellvertretung ermöglicht es, dass eine Person (Vertreter) handelt, die Rechtsfolgen aber eine andere Person (Vertretener) treffen - ob das jetzt eine natürliche Person ist oder eine juristische Person wie eine GmbH. Es ist die rechtliche Delegation von Entscheidungsmacht.
+- die Voraussetzungen wirksamer Stellvertretung prüfen und Vertreter von Boten abgrenzen,
+- die gesetzlichen Formvorschriften und die Folgen eines Formverstoßes bestimmen,
+- das Widerrufsrecht im Verbrauchervertrag nach Voraussetzungen, Frist und Rechtsfolge darstellen,
+- eine AGB-Klausel auf Einbeziehung und Inhaltskontrolle prüfen und ihre Wirksamkeit beurteilen.
+:::
+
+# Die Stellvertretung
+
+In der letzten Einheit haben Sie gelernt, wie eine Person durch eigene Willenserklärung einen Vertrag schließt. In einer arbeitsteiligen Wirtschaft erledigt jedoch niemand alles selbst. Die **Stellvertretung** nach den [§§ 164 ff. BGB](https://www.gesetze-im-internet.de/bgb/__164.html){target="_blank"} ermöglicht, dass eine Person handelt und die Rechtsfolgen eine andere treffen. Sie ist die rechtliche Form delegierter Entscheidungsmacht, und ohne sie könnte keine GmbH und keine Behörde funktionieren.
 
 ## Das Grundkonzept
 
-Der Stellvertreter gibt eine **eigene Willenserklärung** ab, tut dies aber **im Namen des Vertretenen**. Das Ergebnis: Der Vertrag kommt direkt zwischen dem Vertretenen und dem Dritten zustande. Der Vertreter selbst bleibt im Idealfall rechtlich unsichtbar – er wird nicht Vertragspartner und schuldet somit auch keine eigene Leistung.
+Der Vertreter gibt eine **eigene Willenserklärung** ab, tut dies aber **im Namen des Vertretenen**. Der Vertrag kommt unmittelbar zwischen dem Vertretenen und dem Dritten zustande. Der Vertreter bleibt rechtlich unsichtbar: Er wird nicht Vertragspartner und schuldet keine Leistung.
 
-### Abgrenzung: Bote vs. Stellvertreter
+## Vertreter oder Bote?
 
-Diese Abgrenzung ist ein absoluter Klassiker:
+Diese Abgrenzung ist ein Klassiker und hat handfeste Folgen.
 
-*   **Stellvertreter:** Bildet einen eigenen Willen und hat Entscheidungsspielraum (z. B. im Rahmen des Auftrags „Kauf mir ein schönes Geschenk bis 50 Euro“). Wer "wertet", der vertritt.
-*   **Bote:** Ist nur eine „menschliche Briefpost“, überbringt eine fremde, fertige Willenserklärung ohne eigenen Spielraum (z.B. „Sag ihm, ich kaufe das Auto für 5.000 Euro“).
+| | Stellvertreter | Bote |
+|---|---|---|
+| **Was er tut** | Bildet einen **eigenen** Willen | Überbringt einen **fremden**, fertigen Willen |
+| **Spielraum** | Hat Entscheidungsspielraum | Hat keinen |
+| **Beispielauftrag** | „Kauf mir ein schönes Geschenk bis 50 Euro" | „Sag ihm, ich kaufe das Auto für 5.000 Euro" |
+| **Geschäftsfähigkeit** | Muss mindestens beschränkt geschäftsfähig sein | Muss gar nicht geschäftsfähig sein |
+| **Wessen Irrtum zählt?** | Der des Vertreters | Der des Geschäftsherrn |
 
-> **Merksatz:** Der Vertreter gibt ab, der Bote überbringt. 
+**Merksatz:** Der Vertreter gibt ab, der Bote überbringt.
 
-Das folgende Tool hilft Ihnen, die feinen Unterschiede in der Praxis zu erkennen. Testen Sie, wie sich Entscheidungsspielraum und Geschäftsfähigkeit auf die rechtliche Einordnung auswirken.
-
-<iframe src="widgets/kapitel-10/widget-bote-vertreter.html" 
+::: {.widget}
+<iframe src="widgets/kapitel-10/widget-bote-vertreter.html"
         width="100%" height="400px" frameborder="0"
-        title="Bote vs. Vertreter Vergleich">
+        title="Interaktiver Vergleich von Bote und Stellvertreter">
 </iframe>
+:::
 
 ::: {.details}
-#### Die Sache mit der Geschäftsfähigkeit
-Ein Stellvertreter muss mindestens **beschränkt geschäftsfähig** sein ([§ 165 BGB](https://www.gesetze-im-internet.de/bgb/__165.html){target="_blank"}) – schließlich trifft er eigene Entscheidungen. Ein Bote muss dagegen gar nicht geschäftsfähig sein; selbst ein 6-jähriges Kind kann als Bote fungieren, da es nur eine Nachricht transportiert wie ein USB-Stick mit Beinen.
+#### Exkurs: Warum die Geschäftsfähigkeit hier unterschiedlich behandelt wird
+[§ 165 BGB](https://www.gesetze-im-internet.de/bgb/__165.html){target="_blank"} trägt die Überschrift „Beschränkt geschäftsfähiger Vertreter" und bestimmt: Die Wirksamkeit einer vom Vertreter abgegebenen Willenserklärung „wird nicht dadurch beeinträchtigt, dass der Vertreter in der Geschäftsfähigkeit beschränkt ist".
+
+Die Norm sagt also ausdrücklich nur, dass **beschränkte** Geschäftsfähigkeit nicht schadet. Daraus folgt im Umkehrschluss, dass ein vollständig Geschäftsunfähiger nicht Vertreter sein kann: Er kann schon keine eigene Willenserklärung abgeben, und genau darauf kommt es beim Vertreter an.
+
+Der Grund für die Großzügigkeit gegenüber Minderjährigen liegt darin, dass das Geschäft den Vertreter selbst gar nicht belastet. Die Rechtsfolgen treffen den Vertretenen, der die Vollmacht erteilt hat und deshalb das Risiko trägt. Beim **Boten** stellt sich die Frage erst gar nicht: Er transportiert nur eine fertige Erklärung. Auch ein sechsjähriges Kind kann Bote sein.
+
+Sie sehen hier ein Muster, das Ihnen im Zivilrecht oft begegnet: Das Gesetz knüpft Schutzvorschriften an die Frage, **wen die Rechtsfolgen treffen**.
 :::
 
 ## Prüfungsschema der Stellvertretung
 
-Damit die Delegation von rechtsgeschäftlichem Handeln mittels Stellvertretung gelingt, prüfen wir vier Voraussetzungen:
+1. **Zulässigkeit.** Grundsätzlich bei jedem Rechtsgeschäft möglich. Ausgenommen sind höchstpersönliche Geschäfte wie Eheschließung und Testament; dort kann niemand für Sie Ja sagen.
+2. **Eigene Willenserklärung** des Handelnden, also Abgrenzung zum Boten.
+3. **Offenkundigkeit.** Nach [§ 164 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__164.html){target="_blank"} muss erkennbar sein, dass im fremden Namen gehandelt wird. Wer das verschweigt, wird nach [§ 164 Abs. 2 BGB](https://www.gesetze-im-internet.de/bgb/__164.html){target="_blank"} selbst Vertragspartner, und der Mangel des Willens, im eigenen Namen zu handeln, bleibt unbeachtlich. Er kann also **nicht** wegen dieses Irrtums anfechten.
+   *Ausnahme:* das „Geschäft für den, den es angeht" bei Bargeschäften des täglichen Lebens, etwa im Supermarkt, wo es der Verkaufsseite gleichgültig ist, für wen gezahlt wird.
+4. **Vertretungsmacht**, also das rechtliche Können.
 
-1.  **Zulässigkeit:** Grundsätzlich bei jedem Rechtsgeschäft möglich. *Ausnahme:* Höchstpersönliche Geschäfte (z.B. Eheschließung oder Testament – man kann niemanden schicken, der für einen "Ja" sagt).
-2.  **Eigene Willenserklärung:** Der Handelnde muss einen eigenen Entscheidungsspielraum haben (Abgrenzung zum Boten).
-3.  **Offenkundigkeitsprinzip:** Der Vertreter muss deutlich machen, dass er nicht für sich selbst handelt ([§ 164 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__164.html){target="_blank"}). Wer das verschweigt, wird selbst Vertragspartner ([§ 164 Abs. 2 BGB](https://www.gesetze-im-internet.de/bgb/__164.html){target="_blank"}) – und kann das Geschäft nicht wegen Irrtums anfechten!
-    *   *Ausnahme:* „Geschäft für den, den es angeht“ (Bargeschäfte des täglichen Lebens - z.B. im Supermarkt, bei denen es dem Verkäufer egal ist, wer hinter dem Geld steht).
-4.  **Vertretungsmacht:** Das „rechtliche Können“. Wer ohne Macht handelt, ist ein *falsus procurator*. Hier kann der scheinbar Vertretene das Geschäft nachträglich genehmigen ([§ 177 BGB](https://www.gesetze-im-internet.de/bgb/__177.html){target="_blank"}), ansonsten haftet der falsus procurator dem Dritten auf Erfüllung oder Schadensersatz ([§ 179 BGB](https://www.gesetze-im-internet.de/bgb/__179.html){target="_blank"}).
+## Woher die Vertretungsmacht stammt
 
-## Quellen der Vertretungsmacht
-
-1.  **Gesetzlich:** z.B. Eltern für ihre Kinder ([§ 1629 BGB](https://www.gesetze-im-internet.de/bgb/__1629.html){target="_blank"}), der Geschäftsführer für die GmbH.
-2.  **Rechtsgeschäftlich (Vollmacht):** Durch eine einseitige Erklärung des Vertretenen. Man unterscheidet hierbei zwischen der **Innenvollmacht** (Erklärung gegenüber dem Vertreter) und der **Außenvollmacht** (Erklärung gegenüber dem Dritten).
-3.  **Rechtsschein:** Wenn der Vertretene zwar keine Vollmacht erteilt hat, aber den Anschein erweckt, der Dritte dürfe darauf vertrauen (Duldungs- und Anscheinsvollmacht).
+- **Gesetzlich**, etwa die Eltern für ihr Kind nach [§ 1629 BGB](https://www.gesetze-im-internet.de/bgb/__1629.html){target="_blank"} oder die Geschäftsführung für die GmbH.
+- **Rechtsgeschäftlich** durch **Vollmacht**, eine einseitige Erklärung des Vertretenen. Man unterscheidet die **Innenvollmacht** gegenüber dem Vertreter und die **Außenvollmacht** gegenüber dem Dritten.
+- **Kraft Rechtsscheins**, wenn zwar keine Vollmacht erteilt wurde, der Vertretene aber einen entsprechenden Anschein gesetzt hat. Bei der **Duldungsvollmacht** weiß er vom Auftreten des Vertreters und schreitet nicht ein; bei der **Anscheinsvollmacht** hätte er es bei pflichtgemäßer Sorgfalt erkennen können.
 
 ::: {.case-study}
-#### Der falsus procurator
-Ein Angestellter bestellt ohne Absprache einen teuren Firmenwagen für seinen Chef. 
-1. Der Chef kann das Geschäft **genehmigen** ([§ 177 BGB](https://www.gesetze-im-internet.de/bgb/__177.html){target="_blank"}), dann wird er Vertragspartner.
-2. Verweigert er die Genehmigung, haftet der Angestellte dem Verkäufer nach dessen Wahl auf **Erfüllung oder Schadensersatz** ([§ 179 BGB](https://www.gesetze-im-internet.de/bgb/__179.html){target="_blank"}).
+#### Fall: Der eigenmächtige Firmenwagen
+Angestellter A bestellt bei Händler H ohne jede Absprache einen Firmenwagen für 60.000 Euro „für die Müller GmbH". A hat keine Vollmacht und weiß das auch. Geschäftsführerin M verweigert die Genehmigung.
+
+**Aufgaben:** Ist die GmbH an den Vertrag gebunden? Wen kann H in Anspruch nehmen, und worauf? Ändert sich etwas, wenn A irrig an seine Vollmacht geglaubt hätte, oder wenn H den Mangel kannte?
 
 ::: {.solution}
-Wer ohne Macht handelt, spielt mit dem Feuer. Der Dritte ist geschützt, da er auf die Identität des Vertragspartners vertraut hat.
+**Lösung:**
+
+**1. Keine Bindung der GmbH.** A handelte als **Vertreter ohne Vertretungsmacht**, als *falsus procurator*. Nach [§ 177 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__177.html){target="_blank"} ist der Vertrag schwebend unwirksam und hängt von der Genehmigung ab. M verweigert sie, der Vertrag wird endgültig unwirksam. Die GmbH schuldet nichts.
+
+**2. Haftung des A.** Nach [§ 179 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__179.html){target="_blank"} ist der Vertreter, der seine Vertretungsmacht nicht nachweist, „dem anderen Teil **nach dessen Wahl** zur Erfüllung oder zum Schadensersatz verpflichtet", wenn der Vertretene die Genehmigung verweigert. H hat also ein Wahlrecht und kann von A sogar Lieferung und Zahlung des Kaufpreises verlangen. Da A den Mangel kannte, bleibt es bei dieser scharfen Haftung.
+
+**3. Abwandlung: A kannte den Mangel nicht.** Dann greift [§ 179 Abs. 2 BGB](https://www.gesetze-im-internet.de/bgb/__179.html){target="_blank"}: A haftet nur auf den **Vertrauensschaden**, und auch dieser ist durch das Erfüllungsinteresse gedeckelt. Sie erkennen dieselbe Konstruktion wie bei § 122 BGB aus der letzten Einheit: Wer schuldlos irrt, haftet milder.
+
+**4. Abwandlung: H kannte den Mangel.** Dann entfällt die Haftung nach § 179 Abs. 3 BGB. Wer weiß, dass sein Gegenüber keine Vollmacht hat, verdient keinen Vertrauensschutz. Auch das kennen Sie bereits: § 122 Abs. 2 BGB folgt derselben Wertung.
+
+**Die Lehre:** Das Gesetz staffelt die Haftung nach Kenntnis. Je mehr jemand wusste, desto weniger ist er schutzwürdig, und zwar auf beiden Seiten.
 :::
 :::
 
-# Formvorschriften ([§§ 125 ff. BGB](https://www.gesetze-im-internet.de/bgb/__125.html){target="_blank"})
+# Formvorschriften
 
-Grundsatz im deutschen Recht: **Formfreiheit**. Sie können Verträge über Millionenbeträge per Handschlag schließen. Warum verlangt das Gesetz dann manchmal doch die Schriftform oder einen Notar?
+Im deutschen Recht gilt der Grundsatz der **Formfreiheit**. Sie können Verträge über Millionenbeträge per Handschlag schließen. Warum verlangt das Gesetz dann an manchen Stellen doch mehr?
 
-## Funktionen der Form
+## Wozu Form dient
 
-1.  **Warnfunktion:** Schutz vor Übereilung (z.B. bei der Bürgschaft – wer unterschreibt, soll den Ernst der Lage spüren).
-2.  **Beweisfunktion:** Klare Dokumentation, was genau vereinbart wurde.
-3.  **Beratungsfunktion:** Der Notar muss die Beteiligten über die rechtlichen Risiken belehren.
+- **Warnfunktion:** Schutz vor Übereilung. Wer unterschreibt oder zum Notar muss, spürt den Ernst der Lage.
+- **Beweisfunktion:** Was vereinbart wurde, ist später nachweisbar.
+- **Beratungsfunktion:** Die Notarin muss über die rechtlichen Folgen belehren.
+- **Klarstellungsfunktion:** Der Zeitpunkt des Vertragsschlusses wird eindeutig.
 
-Mit dem folgenden Form-Explorer können Sie verschiedene Alltagsszenarien durchspielen und die jeweils geforderte Form sowie deren Zweck entdecken.
-
-<iframe src="widgets/kapitel-10/widget-form-explorer.html" 
+::: {.widget}
+<iframe src="widgets/kapitel-10/widget-form-explorer.html"
         width="100%" height="400px" frameborder="0"
-        title="Interaktiver Form-Explorer">
+        title="Interaktiver Explorer zu Formerfordernissen und ihren Zwecken">
 </iframe>
+:::
 
-## Wichtige Formarten
+## Die wichtigsten Formarten
 
-*   **Schriftform ([§ 126 BGB](https://www.gesetze-im-internet.de/bgb/__126.html){target="_blank"}):** Eigenhändige Unterschrift auf Papier.
-*   **Textform ([§ 126b BGB](https://www.gesetze-im-internet.de/bgb/__126b.html){target="_blank"}):** Lesbare Erklärung auf dauerhaftem Datenträger (z.B. E-Mail). Keine Unterschrift nötig.
-*   **Notarielle Beurkundung ([§ 128 BGB](https://www.gesetze-im-internet.de/bgb/__128.html){target="_blank"}):** Der "Goldstandard" (z.B. beim Grundstückskauf, [§ 311b BGB](https://www.gesetze-im-internet.de/bgb/__311b.html){target="_blank"}).
+**Schriftform**, [§ 126 BGB](https://www.gesetze-im-internet.de/bgb/__126.html){target="_blank"}: eigenhändige Namensunterschrift auf der Urkunde. Bei einem Vertrag müssen beide Parteien auf derselben Urkunde unterzeichnen.
+
+**Elektronische Form**, [§ 126a BGB](https://www.gesetze-im-internet.de/bgb/__126a.html){target="_blank"}: Sie kann die gesetzliche Schriftform ersetzen, verlangt aber mehr als eine E-Mail. Der Aussteller muss „seinen Namen hinzufügen und das elektronische Dokument mit seiner **qualifizierten elektronischen Signatur** versehen". Eine eingescannte Unterschrift oder ein Mailtext genügt dafür nicht. Das ist für die digitale Praxis die entscheidende Hürde.
+
+**Textform**, [§ 126b BGB](https://www.gesetze-im-internet.de/bgb/__126b.html){target="_blank"}: lesbare Erklärung auf einem dauerhaften Datenträger, ohne Unterschrift. Eine E-Mail genügt. Die Textform ist deshalb die praktisch wichtigste Form im Online-Verkehr.
+
+**Notarielle Beurkundung:** Das Formerfordernis selbst steht jeweils in der besonderen Vorschrift, etwa für den Grundstückskaufvertrag in [§ 311b Abs. 1 Satz 1 BGB](https://www.gesetze-im-internet.de/bgb/__311b.html){target="_blank"}. [§ 128 BGB](https://www.gesetze-im-internet.de/bgb/__128.html){target="_blank"} regelt dazu nur eine Erleichterung: Es genügt, wenn „zunächst der Antrag und sodann die Annahme des Antrags von einem Notar beurkundet wird". Die Parteien müssen also nicht gleichzeitig anwesend sein.
+
+## Die Folge eines Formverstoßes
+
+[§ 125 Satz 1 BGB](https://www.gesetze-im-internet.de/bgb/__125.html){target="_blank"}: Ein Rechtsgeschäft, das der durch Gesetz vorgeschriebenen Form ermangelt, ist **nichtig**. Das ist eine harte Folge, und sie tritt ohne Rücksicht darauf ein, ob die Parteien sich einig waren.
+
+Beachten Sie den Unterschied zu Satz 2: Fehlt die nur **vereinbarte** Form, ist das Geschäft im Zweifel nichtig, aber die Parteien können es anders regeln.
 
 ::: {.drag-exercise}
-Die *Schriftform* erfordert eine Unterschrift, die *Textform* reicht bei E-Mails aus, die *Beurkundung* findet beim Notar statt.
+Wer eigenhändig unterschreibt, wahrt die *Schriftform*; wer eine lesbare Erklärung ohne Unterschrift auf einem dauerhaften Datenträger abgibt, genügt der *Textform*; und wer ein elektronisches Dokument mit qualifizierter Signatur versieht, erfüllt die *elektronische* Form.
 :::
 
-# Verbraucherschutz & AGB
+# Verbraucherschutz und AGB
 
-Das ursprüngliche BGB von 1900 ging ganz im Sinne des Liberalismus davon aus, dass jeder Vertragspartner grundsätzlich gleich gut informiert sein kann und mit allen anderen Wirtschaftsakteuren auf Augenhöhe verhandelt. Heute hat sich die Erkenntnis durchgesetzt, dass dies in der Realität nicht zutrifft: Der Verbraucher (§ 13) ist gegenüber dem Unternehmer (§ 14) oft strukturell unterlegen. Daher greift der Gesetzgeber ein.
+Das BGB von 1900 ging davon aus, dass Vertragspartner einander gleich gut informiert und auf Augenhöhe gegenüberstehen. Heute ist anerkannt, dass das häufig nicht zutrifft. Der **Verbraucher** nach [§ 13 BGB](https://www.gesetze-im-internet.de/bgb/__13.html){target="_blank"} ist dem **Unternehmer** nach [§ 14 BGB](https://www.gesetze-im-internet.de/bgb/__14.html){target="_blank"} strukturell unterlegen, und zwar in Information, Verhandlungsmacht und Zeit. Deshalb greift der Gesetzgeber in die Vertragsfreiheit ein.
 
-## Das Widerrufsrecht ([§§ 312g, 355 BGB](https://www.gesetze-im-internet.de/bgb/__312g.html){target="_blank"})
+Das ist bemerkenswert: Die Privatautonomie aus Einheit 10.1 wird hier zugunsten ihrer eigenen Voraussetzungen beschränkt. Wer strukturell nicht frei verhandeln kann, ist auch nicht wirklich autonom.
 
-Bei Fernabsatzverträgen (Online-Shopping) oder Haustürgeschäften hat der Verbraucher ein **14-tägiges Widerrufsrecht**. Er kann sich ohne Angabe von Gründen vom Vertrag lösen. Warum? Weil er die Ware im Web nicht vorab prüfen oder in der Haustürsituation überrumpelt werden kann.
+## Das Widerrufsrecht
 
-## Digitale Produkte ([§§ 327 ff. BGB](https://www.gesetze-im-internet.de/bgb/__327.html){target="_blank"})
+Bei Fernabsatzverträgen und außerhalb von Geschäftsräumen geschlossenen Verträgen gewährt [§ 312g Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__312g.html){target="_blank"} ein Widerrufsrecht nach [§ 355 BGB](https://www.gesetze-im-internet.de/bgb/__355.html){target="_blank"}. Die Frist beträgt **14 Tage**, der Widerruf braucht **keine Begründung**.
 
-Ganz neu im BGB: Wer mit seinen **Daten bezahlt**, genießt nun denselben Schutz wie bei Geldzahlungen ([§ 327 Abs. 3 BGB](https://www.gesetze-im-internet.de/bgb/__327.html){target="_blank"}). Zudem gibt es eine **Update-Pflicht**: Der Verkäufer einer Smartwatch oder Software muss Sicherheitsupdates liefern, sonst ist das Produkt mangelhaft.
+Der Grund liegt in der Situation: Im Fernabsatz kann die Ware vor dem Kauf nicht geprüft werden, an der Haustür besteht Überrumpelungsgefahr. Wichtig für die Praxis: Die Frist beginnt nicht automatisch mit Vertragsschluss, sondern setzt eine ordnungsgemäße Belehrung voraus. Fehlt sie, verlängert sich die Frist erheblich.
 
-## Allgemeine Geschäftsbedingungen (AGB)
+Die Rechtsfolge ist nicht die Nichtigkeit, sondern die Umwandlung in ein Rückgewährschuldverhältnis: Beide Seiten geben zurück, was sie erhalten haben.
 
-Das "Kleingedruckte", dass wir alle nie lesen. Sie dienen der Effizienz bei Massengeschäften. Da sie einseitig gestellt und in der Regel gerade nicht ausgehandelt werden, prüft das Gericht sie streng:
+## Digitale Produkte
 
-1.  **Einbeziehung:** Wurde der Kunde deutlich darauf hingewiesen? Hatte er die Möglichkeit zur Kenntnisnahme?
-2.  **Überraschungsverbot ([§ 305c BGB](https://www.gesetze-im-internet.de/bgb/__305c.html){target="_blank"}):** Klauseln, die so ungewöhnlich sind, dass der Kunde nicht mit ihnen rechnen muss, werden erst gar nicht Vertragsbestandteil.
-3.  **Inhaltskontrolle ([§§ 307-309 BGB](https://www.gesetze-im-internet.de/bgb/__307.html){target="_blank"}):** Klauseln, die den Kunden unangemessen benachteiligen, sind **nichtig**.
+Seit dem 1. Januar 2022 regelt der Titel über **Verträge über digitale Produkte** in den [§§ 327 ff. BGB](https://www.gesetze-im-internet.de/bgb/__327.html){target="_blank"} die Bereitstellung digitaler Inhalte und Dienstleistungen an Verbraucher. Sie kennen dieses Regime bereits aus Einheit 5, wo es den alten Streit um die Rechtsnatur von Software beendet hat.
 
-Gehen Sie die drei Stufen der AGB-Prüfung im Simulator durch, um das Schema zu festigen.
+Zwei Neuerungen sollten Sie kennen:
 
-<iframe src="widgets/kapitel-10/widget-agb-check.html" 
+**Bezahlen mit Daten.** Das Regime erfasst auch Verträge, in denen der Verbraucher keinen Geldpreis zahlt, sondern personenbezogene Daten bereitstellt ([§ 327 Abs. 3 BGB](https://www.gesetze-im-internet.de/bgb/__327.html){target="_blank"}). Das kostenlose soziale Netzwerk ist damit kein rechtsfreier Gefälligkeitsraum mehr.
+
+**Aktualisierungspflicht.** Nach [§ 327f Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__327f.html){target="_blank"} muss der Unternehmer sicherstellen, dass während des maßgeblichen Zeitraums „Aktualisierungen, die für den Erhalt der Vertragsmäßigkeit des digitalen Produkts erforderlich sind, bereitgestellt werden", und ausdrücklich: „Zu den erforderlichen Aktualisierungen gehören auch **Sicherheitsaktualisierungen**." Wie lange, richtet sich bei dauerhafter Bereitstellung nach dem Bereitstellungszeitraum, sonst nach der berechtigten Erwartung des Verbrauchers.
+
+Das verschiebt die Vertragsmäßigkeit von einem **Zeitpunkt** auf einen **Zeitraum**. Ein Produkt kann bei Übergabe mangelfrei sein und später mangelhaft werden, weil Updates ausbleiben. Für vernetzte Geräte ist das eine der wichtigsten Änderungen des jüngeren Schuldrechts.
+
+## Allgemeine Geschäftsbedingungen
+
+AGB sind das Kleingedruckte, das niemand liest. Sie sind für Massengeschäfte unentbehrlich, werden aber einseitig gestellt und gerade nicht ausgehandelt. Deshalb prüft das Gesetz sie in drei Stufen.
+
+**Stufe 1: Einbeziehung** ([§ 305 Abs. 2 BGB](https://www.gesetze-im-internet.de/bgb/__305.html){target="_blank"}). Gegenüber Verbrauchern werden AGB nur Vertragsbestandteil, wenn der Verwender ausdrücklich auf sie hinweist und die Möglichkeit zumutbarer Kenntnisnahme verschafft, und wenn die andere Seite einverstanden ist.
+
+**Stufe 2: Überraschende und mehrdeutige Klauseln** ([§ 305c BGB](https://www.gesetze-im-internet.de/bgb/__305c.html){target="_blank"}). Nach Absatz 1 werden Bestimmungen, die „so ungewöhnlich sind, dass der Vertragspartner des Verwenders mit ihnen nicht zu rechnen braucht", schon nicht Vertragsbestandteil. Nach Absatz 2 gehen Auslegungszweifel zu Lasten des Verwenders. Diese **Unklarheitenregel** ist praktisch mindestens ebenso wichtig wie das Überraschungsverbot.
+
+**Stufe 3: Inhaltskontrolle.** Hier arbeiten Sie von hinten nach vorn: [§ 309 BGB](https://www.gesetze-im-internet.de/bgb/__309.html){target="_blank"} enthält Klauselverbote **ohne** Wertungsmöglichkeit, [§ 308 BGB](https://www.gesetze-im-internet.de/bgb/__308.html){target="_blank"} solche **mit** Wertungsmöglichkeit, und [§ 307 BGB](https://www.gesetze-im-internet.de/bgb/__307.html){target="_blank"} ist die Generalklausel: Unwirksam ist, was den Vertragspartner entgegen Treu und Glauben unangemessen benachteiligt. Die Reihenfolge 309, 308, 307 ist kein Zufall, sondern geht vom Speziellen zum Allgemeinen.
+
+Eine Rechtsfolge, die überrascht: Ist eine Klausel unwirksam, bleibt der **Vertrag im Übrigen wirksam**, und an die Stelle der Klausel tritt das Gesetz ([§ 306 BGB](https://www.gesetze-im-internet.de/bgb/__306.html){target="_blank"}). Eine geltungserhaltende Reduktion auf das gerade noch Zulässige findet nicht statt. Wer zu weit greift, verliert die Klausel ganz.
+
+::: {.widget}
+<iframe src="widgets/kapitel-10/widget-agb-check.html"
         width="100%" height="400px" frameborder="0"
-        title="AGB-Prüfungsschema">
+        title="Interaktives AGB-Prüfungsschema in drei Stufen">
 </iframe>
-
-::: {.quick-check}
-Welche Folge hat ein Verstoß gegen eine gesetzliche Formvorschrift?
-
-- Der Vertrag bleibt gültig, kostet aber ein Bußgeld.
-- **Der Vertrag ist gemäß [§ 125 BGB](https://www.gesetze-im-internet.de/bgb/__125.html){target="_blank"} nichtig.**
-- Der Vertrag kann innerhalb von 14 Tagen widerrufen werden.
 :::
 
 ::: {.quick-check}
-Wann ist eine AGB-Klausel nach [§ 305c BGB](https://www.gesetze-im-internet.de/bgb/__305c.html){target="_blank"} unwirksam?
+Welche Folge hat der Verstoß gegen eine **gesetzliche** Formvorschrift?
 
-- Wenn sie in kleinerer Schrift gedruckt ist.
-- **Wenn sie so überraschend ist, dass der Vertragspartner nicht mit ihr zu rechnen braucht.**
-- Wenn der Kunde sie nicht gelesen hat.
+- Der Vertrag bleibt wirksam, es droht ein Bußgeld
+- **Der Vertrag ist nach § 125 Satz 1 BGB nichtig**
+- Der Vertrag ist schwebend unwirksam bis zur Nachholung der Form
+- Der Vertrag kann binnen 14 Tagen widerrufen werden
 :::
 
-# Wiederholungsfragen
-1. Warum ist die Unterscheidung zwischen Bote und Stellvertreter für die Wirksamkeit einer Erklärung bei Minderjährigen entscheidend?
-2. Welchen Zweck erfüllt die "Warnfunktion" bei Grundstücksverträgen?
-3. Was bedeutet "Bezahlen mit Daten" im Kontext des modernen Verbraucherschutzes?
-4. Inwiefern schützt das Offenkundigkeitsprinzip den Rechtsverkehr?
+::: {.quick-check}
+Eine AGB-Klausel ist nach § 307 BGB unwirksam. Was folgt daraus für den Vertrag?
+
+- Der gesamte Vertrag ist nichtig
+- Die Klausel wird auf das zulässige Maß zurückgeführt
+- **Der Vertrag bleibt wirksam, an die Stelle der Klausel tritt das Gesetz**
+- Der Verwender darf die Klausel einmal nachbessern
+:::
+
+# Abrufteil: Glossar und Selbstkontrolle
+
+| Begriff | Kurzerklärung |
+|---|---|
+| Stellvertreter | Gibt eine eigene Erklärung im fremden Namen ab |
+| Bote | Überbringt eine fremde, fertige Erklärung |
+| Offenkundigkeitsprinzip | Handeln im fremden Namen muss erkennbar sein, § 164 Abs. 1 BGB |
+| Falsus procurator | Vertreter ohne Vertretungsmacht, §§ 177, 179 BGB |
+| Duldungsvollmacht | Vertretener kennt das Auftreten und duldet es |
+| Anscheinsvollmacht | Vertretener hätte es erkennen können |
+| Formfreiheit | Grundsatz des deutschen Vertragsrechts |
+| Schriftform | Eigenhändige Unterschrift, § 126 BGB |
+| Elektronische Form | Qualifizierte elektronische Signatur, § 126a BGB |
+| Textform | Lesbar auf dauerhaftem Datenträger, ohne Unterschrift, § 126b BGB |
+| § 125 Satz 1 BGB | Nichtigkeit bei Verstoß gegen gesetzliche Form |
+| Widerrufsrecht | 14 Tage, ohne Begründung, §§ 312g, 355 BGB |
+| Bezahlen mit Daten | als Gegenleistung zulässig, § 327 Abs. 3 BGB |
+| Aktualisierungspflicht | § 327f BGB, einschließlich Sicherheitsupdates |
+| Verbot geltungserhaltender Reduktion bei AGB | § 306 BGB, Lücke wird durch Gesetz gefüllt |
+
+## Selbstkontrolle
+
+Schriftlich, ohne nachzuschlagen. Frage 2 greift auf Einheit 10.1 zurück.
+
+1. Ein Minderjähriger soll für seine Mutter ein Fahrrad kaufen. Warum ist entscheidend, ob er Vertreter oder Bote ist?
+2. Vergleichen Sie § 179 Abs. 2 und 3 BGB mit § 122 Abs. 1 und 2 BGB. Welches gemeinsame Prinzip steckt dahinter?
+3. Ein Online-Shop verwendet eine Klausel, die alle Gewährleistungsrechte ausschließt. Sie ist unwirksam. Welchen Inhalt hat der Vertrag dann?
+
+::: {.callout-note collapse="true" title="Vergleichsantworten"}
+**Zu 1.** Als **Bote** müsste er gar nicht geschäftsfähig sein, weil er nur eine fertige fremde Erklärung überbringt. Als **Vertreter** gibt er eine eigene Willenserklärung ab; dafür muss er nach dem Rechtsgedanken des § 165 BGB mindestens beschränkt geschäftsfähig sein, was ab sieben Jahren der Fall ist. Praktisch wichtiger ist eine zweite Folge: Beim Vertreter kommt es für Irrtum und Kenntnis auf **seine** Person an, beim Boten auf die des Geschäftsherrn. Wer also einen falschen Preis nennt, löst je nach Rolle unterschiedliche Anfechtungslagen aus.
+
+**Zu 2.** Beide Normenpaare staffeln die Haftung nach **Kenntnis und Schutzwürdigkeit**. Wer den Mangel seiner Position nicht kannte, haftet milder und nur auf den Vertrauensschaden, gedeckelt durch das Erfüllungsinteresse (§ 179 Abs. 2, § 122 Abs. 1 BGB). Wer auf der anderen Seite den Mangel kannte oder kennen musste, verliert seinen Schutz ganz (§ 179 Abs. 3, § 122 Abs. 2 BGB). Das Zivilrecht schützt Vertrauen, aber nur, wenn es berechtigt war.
+
+**Zu 3.** Der Vertrag bleibt im Übrigen **wirksam**, § 306 Abs. 1 BGB. An die Stelle der unwirksamen Klausel treten die **gesetzlichen Vorschriften**, § 306 Abs. 2 BGB, hier also das volle kaufrechtliche Gewährleistungsrecht. Eine geltungserhaltende Reduktion auf ein gerade noch zulässiges Maß findet nicht statt. Für den Verwender ist das die scharfe Folge: Er steht schlechter da, als hätte er von vornherein maßvoll formuliert.
+:::
+
+In der nächsten Einheit sehen wir uns an, was passiert, wenn der wirksam geschlossene Vertrag nicht so läuft wie geplant. Es geht um Schuldverhältnisse und um das Leistungsstörungsrecht.

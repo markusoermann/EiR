@@ -3,6 +3,8 @@ title: "Grundlagen des Rechts: Sourcecode der Gesellschaft"
 subtitle: "Einführung in das Recht – Einheit 1: Konzepte, Normen und Funktionen"
 date: last-modified
 lang: de
+toc-depth: 1
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
 
 # Autoren-Daten
 author:
@@ -12,80 +14,128 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Einführung in das Recht"
-version: "1.0"
-
+version: "2.0"
 
 # --- Ausgabe-Formate ---
-format: moodle-html
+format:
+  moodle-html: default
+  reader-typst: default
 ---
+
+::: {.callout-tip title="Lernziele"}
+Nach dieser Einheit können Sie:
+
+- den Rechtsbegriff anhand seiner konstitutiven Merkmale erklären,
+- Recht von Brauch, Sitte und Moral abgrenzen und die hoheitliche Durchsetzbarkeit als Alleinstellungsmerkmal begründen,
+- die Positionen von Naturrecht und Rechtspositivismus gegenüberstellen und die Radbruch'sche Formel auf einen Konfliktfall anwenden,
+- die Funktionen des Rechts an Alltagsbeispielen belegen,
+- gängige Kritik am Recht einordnen und beurteilen, welche Einwände das Rechtssystem selbst adressiert.
+:::
 
 # Willkommen in der Matrix
 
-Herzlich willkommen zur Einführung in das Recht. Bevor wir die rote Pille nehmen und uns in die Rechtsmatrix stürzen, lassen Sie uns erst einmal das Spielfeld markieren. Wir werden in diesem Kurs nicht Paragraphen wälzen, sondern den "Sourcecode" unserer Gesellschaft näher kennenlernen. 
+Herzlich willkommen zur Einführung in das Recht. Bevor wir die rote Pille nehmen und uns in die Rechtsmatrix stürzen, legen wir fest, was wir gemeinsam vorhaben. Wir werden in diesem Kurs den Sourcecode unserer Gesellschaft lesen lernen.
 
-Denken Sie doch einmal darüber nach: Wann war Ihre **letzte persönliche Berührung mit dem Recht**?. Sie werden überrascht sein, wie oft Sie heute bereits mit dem Recht in Berührung gekommen sind. Vielleicht haben Sie etwas gekauft: Recht! Haben Sie eine App heruntergeladen: Recht! Haben Sie sich im Straßenverkehr verhalten: Recht! Wir stellen fest: Recht ist überall. Wäre es also nicht toll, etwas mehr darüber zu wissen?
+Denken Sie einmal nach: Wann war Ihre **letzte persönliche Berührung mit dem Recht**? Die meisten Menschen greifen zu spektakulären Antworten, etwa einem Strafzettel oder einem Gerichtstermin. Die richtige Antwort liegt fast immer näher. Haben Sie heute etwas gekauft? Das war ein Kaufvertrag nach [§ 433 BGB](https://www.gesetze-im-internet.de/bgb/__433.html){target="_blank"}. Haben Sie eine App geöffnet? Dann haben Sie Nutzungsbedingungen akzeptiert, vermutlich ungelesen. Sind Sie bei Grün über die Straße gegangen? Auch das war Recht, nämlich [§ 37 StVO](https://www.gesetze-im-internet.de/stvo_2013/__37.html){target="_blank"}.
+
+Recht ist nicht der Ausnahmezustand, sondern der Normalfall. Es ist so dicht um Sie herum gewebt, dass es unsichtbar wird, ähnlich wie Sie das Betriebssystem Ihres Rechners nur dann bemerken, wenn es abstürzt. Dieser Kurs macht das Unsichtbare sichtbar.
 
 ::: {.details}
-#### Das Motto: Von Wissensinseln zu Wissenskontinenten
-Wir alle tragen juristische Fragmente in uns: Mieterfahrungen, AGB-Bestätigungen beim Online-Shopping oder das vage Wissen, dass man im Supermarkt nicht einfach alles mitnehmen darf, ohne zu bezahlen. Unser Ziel ist es, diese isolierten *Wissensinseln* genauer zu vermessen und zu zusammenhängenden *Wissenskontinenten* zu verbinden.
+#### Exkurs: Von Wissensinseln zu Wissenskontinenten
+Niemand kommt ohne juristisches Vorwissen in diesen Kurs. Sie alle tragen Fragmente mit sich: die Erfahrung mit einer Mietkaution, das reflexhafte Wegklicken von AGB, das sichere Gefühl, dass man im Supermarkt nicht einfach einpacken und gehen darf. Diese Fragmente sind nicht falsch. Sie sind nur isoliert, unvermessen und oft ungenau.
+
+Unser Motto für das Semester lautet deshalb: von *Wissensinseln* zu *Wissenskontinenten*. Wir vermessen Ihre vorhandenen Inseln, korrigieren die Küstenlinien und bauen Brücken dazwischen. Am Ende steht kein auswendig gelerntes Gesetzbuch, sondern eine Landkarte, auf der Sie sich orientieren können, auch in Gebieten, die wir nie betreten haben.
 :::
 
-# Lernziele und das "Kleingedruckte"
+# Das Kleingedruckte: Was dieser Kurs von Ihnen will
 
-In diesem Modul geht es nicht um das Auswendiglernen von Gesetzen, sondern um:
+In diesem Modul geht es nicht um das Auswendiglernen von Gesetzen. Es geht um vier Fähigkeiten: ein belastbares Verständnis des Rechtsbegriffs, einen souveränen Überblick über das Rechtssystem, die Aneignung der juristischen Fachsprache (Präzision statt Prosa) und die Entwicklung von Problemlösungskompetenz.
 
-1. Das fundamentale Verständnis des Rechtsbegriffs.
+Am Ende des Semesters erwartet Sie eine Klausur von 90 Minuten. Rechnen Sie mit einer Mischung aus Wissensfragen, Transferaufgaben und einigen Knobelaufgaben für die Denksportler unter Ihnen. Sie dürfen eine unkommentierte Gesetzessammlung mitbringen, farbig unterstreichen, Querverweise auf Normen an den Rand schreiben und Klebemarker benutzen. Mehr aber bitte nicht.
 
-2. Einen souveränen Überblick über das Rechtssystem.
+Ein Hinweis zur Arbeitsweise, der über die Note entscheidet: Lesen allein genügt nicht. Die Fachsprache des Rechts bleibt nur haften, wenn Sie sie aktiv abrufen. Legen Sie deshalb ab heute ein **Glossar** an, auf Papier oder digital. Jede Einheit endet mit einem Abrufteil, der Ihnen dabei hilft.
 
-3. Die Aneignung der juristischen Fachsprache (Präzision statt Prosa).
+Wenn Sie parallel ein Lehrbuch lesen möchten, empfehle ich Gerhard Robbers, *Einführung in das deutsche Recht*, 9. Auflage, Nomos 2026. Über die THWS-Bibliothek ist die Vorauflage als E-Book kostenfrei zugänglich. 
+Die Normtexte selbst finden Sie unter 
+[gesetze-im-internet.de](https://www.gesetze-im-internet.de/){target="_blank"} (Bundesrecht), 
+[gesetze-bayern.de](https://www.gesetze-bayern.de/){target="_blank"} (Landesrecht) und 
+[eur-lex.europa.eu](https://eur-lex.europa.eu/){target="_blank"} (Unionsrecht).
 
-4. Die Entwicklung von Problemllösungskompetenz.
+# Die Legitimationsfrage: Woraus bezieht Recht seine Verbindlichkeit?
 
-Am Ende des Semesters erwartet Sie eine 90-minütige Klausur. Rechnen Sie mit einer Mischung aus Wissensfragen, Transferaufgaben und – für die Denksportler unter Ihnen – kniffligen Knobelaufgaben.
+Was *ist* Recht eigentlich? Die Frage klingt harmlos, aber sie zielt auf einen wunden Punkt. Denn hinter ihr steht eine zweite, unbequemere Frage: Warum soll ich mich daran halten? Oder genauer formuliert, wie es die Rechtstheorie tut: **Woraus leitet das Recht seine Verbindlichkeit her?**
 
-# Konzepte von Recht: Naturrecht vs. Positivismus
-
-Was *ist* Recht eigentlich? Die Antwort hängt stark davon ab, welche Brille man aufsetzt. In der Rechtsphilosophie streiten sich über diese Frage seit Jahrhunderten zwei Hauptströmungen: das Naturrecht und der Rechtspositivismus.
+Auf diese Frage geben zwei große Strömungen seit Jahrhunderten unterschiedliche Antworten.
 
 ::: {.flip-card}
-#### Naturrecht (Überpositives Recht)
-Das Recht besteht aus Normen, die unabhängig davon gelten, ob sie von staatlichen Organen gesetzt wurden oder nicht. Quellen für das Naturrecht sind Gott (religiös), die Natur des Menschen (anthropologisch) oder die Vernunft (rational). "Richtige" Normen im Sinne des Natturrechts sind also dann im jeweiligen Sinne moralische Normen und stehen im Zweifel auch über dem positiven, das heißt dem vom Menschen gesetzten Recht.
+#### Naturrecht (überpositives Recht)
+Recht besteht aus Normen, die unabhängig davon gelten, ob staatliche Organe sie gesetzt haben. Ihre Quelle kann Gott sein (religiöse Begründung), die Natur des Menschen (anthropologische Begründung), die praktische Vernunft (rationale Begründung), die geschichtliche Erfahrung oder der gemeinsame Bestand internationalen Menschenrechtsdenkens. Richtiges Recht ist danach im jeweiligen Sinne moralisches Recht und steht im Zweifel über dem vom Menschen gesetzten Recht.
 :::
 
 ::: {.flip-card}
 #### Rechtspositivismus
-Recht besteht ausschließlich aus Normen, die von einer legitimierten Instanz (Staat) formell gesetzt wurden. Entscheidend ist die Geltung und Wirksamkeit der Normen, nicht notwendigerweise ihr moralischer Gehalt.
+Recht besteht ausschließlich aus Normen, die eine legitimierte Instanz formell gesetzt hat. Entscheidend sind Geltung und Wirksamkeit der Norm, nicht ihr moralischer Gehalt. Auch extrem unmoralisches Recht kann danach rechtliche Verbindlichkeit beanspruchen, sofern es ordnungsgemäß von den zuständigen Stellen gesetzt wurde. Moralisch verbindlich wird es dadurch nicht.
 :::
 
-**Die Zerreißprobe: Recht und Moral**
+Der Kern des Streits lässt sich auf zwei Thesen zuspitzen. Der Positivismus vertritt die **Separationsthese**: Recht und Moral sind begrifflich unabhängig voneinander, Geltung folgt allein aus ordnungsgemäßer Setzung. Das Naturrecht vertritt die **Verbindungsthese**: zwischen Recht und Moral besteht eine notwendige inhaltliche Verknüpfung, extrem ungerechtes „Recht" ist gar kein Recht.
 
-Die Debatte ist kein akademisches Glasperlenspiel, sondern hat ganz praktische Relevanz. Besonders deutlich wird dies bei der Aufarbeitung von Unrechtsregimen wie dem Nationalsozialismus. Wenn Rechtspositivismus bedeutet, dass "Gesetz gleich Gesetz, egal was der Inhalt ist" ist, dann kann auch das grausamste Unrecht verbindlich sein, solange es formell korrekt beschlossen wurde.
+## Die Zerreißprobe: Recht und Moral
 
-Naturrechtler halten dagegen: Recht verliert seine Verbindlichkeit, wenn es gegen fundamentale moralische Gebote verstößt. In Deutschland folgen wir heute einem "vorsichtigen Rechtspositivismus". Die deutsche und europäische Rechtsordnung erkennt das gesetzte Recht an, koppelt es aber an die wertentscheidenden Grundlagen des Grundgesetzes, der Charta der Grundrechte der Europäschen Union und die Europäische Menschenrechtskonvention. Diese Normen sind so fundamental, dass sie nicht durch einfache Mehrheitsentscheidungen geändert werden können. Sie bilden eine Art "Schranke" für das einfache positive Recht.
+Diese Debatte ist kein akademisches Glasperlenspiel. Sie wurde in Deutschland praktisch drängend, als nach 1945 die Justiz vor der Frage stand, wie mit Taten umzugehen sei, die nach dem Wortlaut nationalsozialistischer Gesetze „legal" waren. Wenn gilt, dass Gesetz gleich Gesetz ist, unabhängig vom Inhalt, dann kann auch das grausamste Unrecht verbindlich sein, solange es formell korrekt beschlossen wurde.
 
 ::: {.case-study}
-#### Die Radbruch’sche Formel
-Nach 1945 stand die Justiz vor dem Problem, wie mit Naziverbrechen umzugehen sei, die nach dem Wortlaut der von den Nationalsozialisten erlassenen Gesetze "legal" waren. Gustav Radbruch formulierte die Lösung in Anlehnung an antike Naturrechtslehren: Wo die Gerechtigkeit nicht einmal nachgestrebt wird, wo die Gleichheit, die den Kern der Gerechtigkeit ausmacht, bei der Setzung positiven Rechts bewusst verleugnet wurde, da ist das Gesetz nicht nur „unrichtiges“ Recht, vielmehr entbehrt es überhaupt der Rechtsnatur.
+#### Fall: Das Unrecht in Gesetzesform
+Gustav Radbruch, Rechtsphilosoph und früherer Reichsjustizminister, formulierte 1946 eine Antwort, die bis heute zitiert wird. Sie besteht aus zwei Teilen, die oft verwechselt werden.
+
+Der erste Teil, die sogenannte **Unerträglichkeitsformel**, wägt ab: „Der Konflikt zwischen der Gerechtigkeit und der Rechtssicherheit dürfte dahin zu lösen sein, daß das positive, durch Satzung und Macht gesicherte Recht auch dann den Vorrang hat, wenn es inhaltlich ungerecht und unzweckmäßig ist, es sei denn, daß der Widerspruch des positiven Gesetzes zur Gerechtigkeit ein so unerträgliches Maß erreicht, daß das Gesetz als »unrichtiges Recht« der Gerechtigkeit zu weichen hat."
+
+Der zweite Teil, die **Verleugnungsformel**, zieht eine schärfere Grenze: „wo Gerechtigkeit nicht einmal erstrebt wird, wo die Gleichheit, die den Kern der Gerechtigkeit ausmacht, bei der Setzung positiven Rechts bewußt verleugnet wurde, da ist das Gesetz nicht etwa nur »unrichtiges Recht«, vielmehr entbehrt es überhaupt der Rechtsnatur."
+
+**Frage:** Worin liegt der praktische Unterschied zwischen beiden Teilen?
 
 ::: {.solution}
-Diese Formel erlaubt es, extrem unfaires, ungerechtes Gesetztesrecht (gesetzliches Unrecht) zu erkennen und zu ignorieren.
+**Lösung:** Die Unerträglichkeitsformel verlangt eine **Abwägung** im Einzelfall. Sie gibt dem gesetzten Recht grundsätzlich den Vorrang und lässt es nur weichen, wenn der Widerspruch zur Gerechtigkeit ein unerträgliches Maß erreicht. Wo diese Schwelle liegt, muss begründet werden.
+
+Die Verleugnungsformel braucht keine Abwägung. Sie greift, wenn Gleichheit bei der Normsetzung **bewusst verleugnet** wurde. Dann fehlt der Regelung von vornherein die Rechtsnatur, sie ist nicht unrichtiges Recht, sondern überhaupt kein Recht. Radbruch selbst zog diese Linie für jene Bestimmungen, die Menschen als Untermenschen behandelten und ihnen die Menschenrechte versagten.
 :::
+:::
+
+*Quelle: Gustav Radbruch, Gesetzliches Unrecht und übergesetzliches Recht, SJZ 1946, 105 (107).*
+
+## Wie weit folgt die deutsche Rechtsordnung dem?
+
+Das Bundesverfassungsgericht hat die Frage für den praktischen Rechtsgebrauch zurückhaltend entschieden. Die Verfassungsprüfung an naturrechtlichen Vorstellungen zu orientieren verbiete sich wegen der Vielfalt der Naturrechtslehren. Maßstab für Einzelfragen sei allein das Grundgesetz. Gleichwohl könne selbst eine Verfassungsnorm nichtig sein, wenn sie grundlegende Gerechtigkeitspostulate „in schlechthin unerträglichem Maße" missachtet. Sie erkennen die Formulierung wieder: Radbruchs Unerträglichkeitsformel ist hier in die Rechtsprechung eingewandert.
+
+Dass dies kein historisches Thema ist, zeigte sich ein halbes Jahrhundert später erneut. In den Prozessen gegen die Schützen an der innerdeutschen Grenze berief sich die Verteidigung auf Rechtfertigungsgründe des DDR-Rechts. Das Bundesverfassungsgericht bestätigte 1996, dass sich ein Staat nicht auf Vertrauensschutz berufen kann, wenn er für schwerstes kriminelles Unrecht Rechtfertigungsgründe schafft und dieses Unrecht unter Verstoß gegen international anerkannte Menschenrechte sogar fördert.
+
+> **Rechtsprechung:** BVerfGE 3, 225 (Ls. 2 f.) sowie BVerfGE 95, 96 (Mauerschützen), Beschluss vom 24.10.1996, 2 BvR 1851/94 u. a.
+
+In Deutschland folgen wir heute einem „vorsichtigen Rechtspositivismus". Die deutsche und europäische Rechtsordnung erkennt das gesetzte Recht an, koppelt es aber an die wertentscheidenden Grundlagen des Grundgesetzes, der Charta der Grundrechte der Europäischen Union (GRCh) und der Europäischen Menschenrechtskonvention (EMRK). Diese Normen sind so fundamental, dass einfache Mehrheitsentscheidungen sie nicht ändern können. Sie bilden eine Schranke für das einfache positive Recht.
+
+::: {.quick-check}
+Ein Gesetz wird formell korrekt beschlossen, verpflichtet aber eine Bevölkerungsgruppe, ihr Vermögen entschädigungslos abzugeben, allein wegen ihrer Herkunft. Wie beurteilt die Radbruch'sche Formel diesen Fall?
+
+- Das Gesetz gilt, weil es formell korrekt zustande gekommen ist
+- **Die Gleichheit wurde bewusst verleugnet, dem Gesetz fehlt die Rechtsnatur**
+- Das Gesetz gilt bis zu seiner Aufhebung durch das Parlament
+- Die Formel ist auf Vermögensfragen nicht anwendbar
 :::
 
 # Recht im Gefüge sozialer Normen
 
-Wir verhalten uns nicht nur deshalb "ordentlich", weil Gesetze uns sagen, was wir zu tun und zu lassen haben und die Polizei uns dabe gelegentlich beobachtet. Unser Alltagsverhalten wird vielmehr von einem dichten Geflecht normativer Phänomene beeinflusst.
+Wir verhalten uns nicht nur deshalb regelkonform, weil Gesetze es verlangen und die Polizei gelegentlich Streife feht. Unser Alltagsverhalten steuert ein dichtes Geflecht normativer Erwartungen, von denen das Recht nur eines ist.
+
+Allen diesen Erwartungen ist eines gemeinsam: Sie sind **normativ**. Sie beschreiben nicht, wie die Welt ist, sondern stellen einen Anspruch darauf, wie sie sein soll. Wer sie verletzt, widerlegt sie nicht. Eine Norm wird nicht dadurch falsch, dass sich jemand nicht an sie hält. Genau das unterscheidet sie von einem Naturgesetz.
 
 ::: {.drag-exercise}
-Unterscheiden wir die Kategorien: *Brauch* bezeichnet das regelmäßige "Machen", *Sitte* die überlieferte Lebensgewohnheit der Gruppe, *Moral* die ethisch-innerlichen Bindungen und *Recht* die staatlich durchsetzbaren Sollensvorgaben.
+Das regelmäßige, eingeübte Tun ohne weitere Begründung nennt man *Brauch*, die überlieferte Lebensgewohnheit einer Gruppe heißt *Sitte*, die innerlich verpflichtende Überzeugung vom richtigen Handeln bezeichnet man als *Moral*, und die staatlich durchsetzbare Sollensvorgabe ist das *Recht*.
 :::
 
-**Der entscheidende Unterschied**
+**Der entscheidende Unterschied.** Verstoßen Sie gegen die Sitte, etwa indem Sie im Schlafanzug zur Vorlesung erscheinen, müssen Sie mit gerümpften Nasen rechnen, im Extremfall mit sozialem Ausschluss. Das kann schmerzhaft sein, bleibt aber eine Reaktion der Gesellschaft. Verstoßen Sie gegen das Recht, steht etwas qualitativ anderes bereit: **staatlicher Zwang**. Nur Recht lässt sich hoheitlich mit den Machtmitteln des Staates durchsetzen, notfalls durch den Gerichtsvollzieher, die Pfändung des Kontos oder den unmittelbaren körperlichen Zwang.
 
-Während Sie bei einem Verstoß gegen die Sitte (beispielsweise das Erscheinen im Schlafanzug zur Vorlesung) lediglich mit rümpfenden Nasen oder sozialem Ausschluss rechnen müssen, bietet das Recht etwas Einzigartiges zu seiner Durchsetzung: **Staatlichen Zwang**. Nur das Recht kann hoheitlich mit den Machtmitteln des Staates, die bis zum körperlich wirkenden Zwang reichen, durchgesetzt werden – notfalls mit der Unterstützung des Gerichtsvollziehers. 
+Dieser Zwang ist dabei nicht die Regel, sondern die Rückfallebene. Die allermeisten Verträge werden erfüllt, ohne dass je ein Gericht davon erfährt. Entscheidend ist die *Chance* auf Durchsetzung: Sie macht die Erwartung belastbar, und erst eine belastbare Erwartung ermöglicht Kooperation zwischen Fremden.
 
 ::: {.quick-check}
 Was ist das wesentliche Alleinstellungsmerkmal des Rechts gegenüber Sitte und Moral?
@@ -96,50 +146,98 @@ Was ist das wesentliche Alleinstellungsmerkmal des Rechts gegenüber Sitte und M
 - Das Alter der Normen
 :::
 
-# Elemente und Funktionen des modernen Rechts
+# Die Merkmale des Rechts
 
-Recht ist mehr als nur gesetzliche Verbotsschilder. Das Rechtssystem ist das Betriebssystem der Gesellschaft. Und das geschriebene Recht ist damit ihr Sourcecode.Wenn wir den Rechtsbegriff zerlegen, finden wir sechs konstitutive Elemente.
+Wenn wir den Rechtsbegriff zerlegen, finden wir sechs konstitutive Elemente. Sie sind kein Katalog zum Auswendiglernen, sondern ein Prüfraster: Wo eines davon fehlt, haben Sie es vermutlich nicht mit Recht zu tun.
 
-::: {.details}
-#### Die Merkmale des Rechts
-1. **Soziale Normen:** Recht ist ein System sozialer Normen, das das Miteinander regelt.
-2. **Verbindlichkeit:** Es sind "Sollens-Aussagen", keine bloßen Ist-Aussagen.
-3. **Legitimation:** Erzeugt durch befugte Institutionen wie Parlamente, Gerichte, Vertragsparteien und Verwaltungen.
-4. **Verfahren:** Entsteht nicht willkürlich, sondern in geregelten Prozessen.
-5. **Durchsetzbarkeit:** Die Chance auf hoheitlichen Zwang.
-6. **Richtigkeitsgewähr:** Der Anspruch, zumindest im Kern "gerecht" zu sein.
-:::
+| Merkmal | Was es bedeutet | Woran Sie es erkennen |
+|---|---|---|
+| **Soziale Normen** | Recht regelt das Miteinander, nicht das Verhältnis zur Natur | Es braucht mindestens zwei Beteiligte |
+| **Verbindlichkeit** | Sollens-Aussagen, keine Ist-Aussagen | Formulierungen z.B. mit „muss", „darf nicht", „ist verpflichtet" |
+| **Legitimation** | Erzeugt durch befugte Instanzen: Parlamente, Gerichte, Verwaltungen, Vertragsparteien | Es lässt sich angeben, wer die Norm gesetzt hat und woher die Befugnis stammt |
+| **Verfahren** | Entsteht nicht willkürlich, sondern in geregelten Prozessen | Gesetzgebungsverfahren, Gerichtsverfahren, Vertragsschluss |
+| **Durchsetzbarkeit** | Die Chance auf hoheitlichen Zwang | Es gibt einen Weg zum Gericht und einen Vollstreckungsmechanismus |
+| **Richtigkeitsgewähr** | Der Anspruch, zumindest im Kern gerecht zu sein | Die Norm beansprucht nicht nur Macht, sondern Begründbarkeit |
 
-**Was leistet das Recht für uns?**
+Das letzte Merkmal ist das umstrittenste und zugleich das interessanteste. Es behauptet nicht, dass jede Norm gerecht *ist*. Es behauptet, dass jede Rechtsnorm den **Anspruch erhebt**, begründbar zu sein. Ein Gesetzgeber, der offen erklärt, seine Regelung sei willkürlich und solle es bleiben, verlässt den Boden des Rechts.
 
-Ohne Recht herrscht das Recht des Stärkeren – oder das nackte Chaos. Das Recht übernimmt drei zentrale Funktionen für unseren gesellschaftlichen Zusammenhalt:
+# Was Recht leistet
 
-*   **Friedensfunktion:** Es ersetzt die Selbstjustiz durch geordnete Verfahren. Wer sich in seinen Rechten verletzt sieht, zieht vor Gericht, nicht in den Krieg.
-*   **Gestaltungsfunktion:** Recht ist ein Lenkungsinstrument. Beispielsweise lenken Steuergesetze oder Umweltauflagen das Verhalten der Bürger und Unternehmen.
-*   **Sicherheitsfunktion:** Recht schafft Erwartungssicherheit. Wenn ich heute einen Vertrag schließe, muss ich darauf vertrauen können, dass dieser auch morgen noch gilt. Das ermöglicht Kooperation erst auf einem komplexen Niveau.
+Ohne Recht herrscht das Recht des Stärkeren. Das Rechtssystem übernimmt deshalb Funktionen, ohne die eine arbeitsteilige Gesellschaft nicht auskommt.
+
+**Friedensfunktion.** Recht ersetzt die Selbstjustiz durch geordnete Verfahren. Wer sich in seinen Rechten verletzt sieht, zieht vor Gericht und nicht in den Krieg. Der Preis dafür ist Geduld, der Gewinn ist, dass nicht die Stärke entscheidet.
+
+**Sicherheitsfunktion.** Recht schafft Erwartungssicherheit. Wenn ich heute einen Vertrag schließe, muss ich darauf vertrauen können, dass er morgen noch gilt. Diese Funktion ist fundamentaler, als sie klingt. Soziale Kooperation beruht auf dem Reziprozitätsprinzip, also auf der Erwartung einer künftigen Gegenleistung. Unter Bekannten kann diese Erwartung allein durch Vertrauen tragen. Unter Fremden, in einer Gesellschaft von Millionen, trägt sie nicht mehr. Recht springt genau hier ein: Es reduziert Unsicherheit und Komplexität so weit, dass Kooperation auch dort möglich wird, wo persönliches Vertrauen fehlt.
+
+**Gestaltungsfunktion.** Recht ist ein Steuerungsinstrument. Steuergesetze, Umweltauflagen oder Fördertatbestände lenken das Verhalten von Bürgerinnen, Bürgern und Unternehmen. In dieser Perspektive ist Recht der Versuch, andere gesellschaftliche Bereiche gezielt zu beeinflussen, etwa die Wirtschaft oder die Wissenschaft. Warum diese Steuerung oft anders wirkt als geplant, ist eine der Kernfragen der Regulierungsforschung.
+
+**Freiheitssicherungsfunktion.** Recht bindet nicht nur die Bürgerinnen und Bürger, es bindet vor allem den Staat. Die Grundrechte der [Art. 1 bis 19 GG](https://www.gesetze-im-internet.de/gg/index.html){target="_blank"} richten sich an die staatliche Gewalt und begrenzen sie. Wer Recht nur als Instrument der Herrschaft denkt, übersieht, dass es historisch ebenso ein Instrument gegen Herrschaft ist. Diese Doppelnatur werden wir in den Einheiten zu den Institutionen immer wieder antreffen.
 
 # Kritik am Recht: Wenn der Code buggy ist
 
-Jedes mächtige und komplexe Werkzeug kann auch mal nicht funktionieren oder missbraucht werden. Das Recht steht daher ständig in der Kritik – oft zu Recht.
+Jedes mächtige Werkzeug lässt sich missbrauchen, und jedes komplexe System versagt gelegentlich. Das Recht steht daher in der Kritik, oft zu Recht.
 
-1.  **Machtinstrument:** In den falschen Händen dient Recht nur der Absicherung von Privilegien oder der Unterdrückung von Minderheiten.
-2.  **Entfremdung:** Durch seine hohe Abstraktion und Formalisierung wirkt Recht oft lebensfern und bürokratisch ("Juristendeutsch").
-3.  **Ineffizienz:** Lange Verfahrensdauern und hohe Kosten können den Zugang zum Recht faktisch verhindern.
+**Recht als Machtinstrument.** In den falschen Händen sichert Recht Privilegien ab oder unterdrückt Minderheiten. Wer über die Normsetzung verfügt, verfügt über ein scharfes Werkzeug. Die Rechtsgeschichte liefert dafür reichlich Anschauungsmaterial.
 
-**Die zwei Welten des Rechts**
+**Entfremdung.** Durch Abstraktion und Formalisierung wirkt Recht lebensfern. „Juristendeutsch" ist keine Schikane, sondern der Preis der Präzision. Dieser Preis ist aber real: Wer die Sprache nicht beherrscht, muss Hilfe in Anspruch nehmen, um zu seinem Recht zu kommen.
 
-Zum Abschluss werfen wir einen Blick auf die wissenschaftliche Einordnung. Wir müssen zwei Welten strikt trennen:
+**Ineffizienz.** Lange Verfahrensdauern und hohe Kosten können den Zugang zum Recht faktisch verhindern. Ein Anspruch, den durchzusetzen teurer ist als sein Wert, ist faktisch wertlos.
 
-*   **Die Welt des Seins:** Hier forschen die Soziologie und die Politikwissenschaft. Sie fragen: *Wie entsteht eine Norm?* und *Welche faktischen Auswirkungen hat sie?*
-*   **Die Welt des Sollens:** Hier arbeitet die Rechtswissenschaft (Jurisprudenz). Wir fragen: *Wie ist die Norm anzuwenden?* und *Was ist rechtens?*
+**Vollzugsdefizit.** Eine Norm, die niemand kontrolliert, ändert wenig. Das Auseinanderfallen von geschriebenem Recht und gelebter Wirklichkeit ist eines der zentralen Themen der Rechtssoziologie.
 
-In der nächsten Einheit verlassen wir das philosophische Fundament und betreten die Architektur des Systems: Die verschiedenen Rechtsbereiche und Rechtsgebiete.
+Bemerkenswert ist, dass das Rechtssystem auf einen Teil dieser Kritik selbst reagiert hat: mit Prozesskostenhilfe gegen die Kostenbarriere, mit Verbandsklagen gegen Durchsetzungslücken, mit Bemühungen um verständliche Rechtssprache gegen die Entfremdung. Ob das genügt, ist eine Frage, über die Sie sich am Ende des Semesters ein eigenes Urteil bilden können sollen.
+
+# Zwei Welten: Sein und Sollen
+
+Zum Abschluss eine Unterscheidung, die Ihnen das ganze Semester begegnen wird. Wir müssen zwei Welten strikt trennen.
+
+**Die Welt des Seins.** Hier forschen Soziologie, Politikwissenschaft und Ökonomie. Sie fragen: Wie entsteht eine Norm? Wer hat sie durchgesetzt? Welche faktischen Wirkungen hat sie? Antworten auf diese Fragen sind wahr oder falsch und lassen sich empirisch überprüfen.
+
+**Die Welt des Sollens.** Hier arbeitet die Rechtswissenschaft. Sie fragt: Wie ist die Norm anzuwenden? Was ist rechtens? Antworten auf diese Fragen sind nicht wahr oder falsch, sondern **begründet oder unbegründet**. Eine Norm *gilt*, sie ist nicht *wahr*.
+
+Diese Unterscheidung hat eine praktische Folge, die Sie in Einheit 4 wiedersehen werden: Wenn Sie juristisch arbeiten, erklären Sie nichts, sondern Sie rechtfertigen etwas. Die juristische Schlussfolgerung hat zwar dieselbe logische Form wie ein wissenschaftlicher Schluss, aber einen anderen Geltungsanspruch. Wer beides verwechselt, argumentiert an der Sache vorbei, etwa indem er aus einer Statistik ableiten will, was rechtens sein soll.
 
 ::: {.quick-check}
-Welche Disziplin befasst sich primär mit der "Welt des Seins", d.h. mit den tatsächlichen gesellschaftlichen Ursachen von Normen?
+Welche Disziplin befasst sich primär mit der „Welt des Seins", also mit den tatsächlichen gesellschaftlichen Ursachen und Wirkungen von Normen?
 
 - Die Jurisprudenz
 - **Die Rechtssoziologie**
 - Die Rechtsdogmatik
 - Die Rechtsphilosophie
 :::
+
+# Glossar und Selbstkontrolle
+
+## Glossar
+
+Übertragen Sie die folgenden Begriffe in Ihr Glossar und formulieren Sie die Erklärung in eigenen Worten. Abschreiben hilft wenig, Umformulieren viel.
+
+| Begriff | Kurzerklärung |
+|---|---|
+| Naturrecht | Überpositives Recht, das unabhängig von staatlicher Setzung gilt |
+| Rechtspositivismus | Recht besteht nur aus ordnungsgemäß gesetzten Normen |
+| Separationsthese | Recht und Moral sind begrifflich unabhängig |
+| Verbindungsthese | Zwischen Recht und Moral besteht eine notwendige Verknüpfung |
+| Normativität | Anspruch darauf, wie etwas sein soll, nicht Beschreibung dessen, wie es ist |
+| Hoheitlicher Zwang | Durchsetzung mit den Machtmitteln des Staates |
+| Richtigkeitsgewähr | Anspruch jeder Rechtsnorm, begründbar zu sein |
+| Erwartungssicherheit | Verlässlichkeit künftiger Geltung als Grundlage von Kooperation |
+| Sein und Sollen | Trennung von empirischer Beschreibung und normativer Geltung |
+
+## Selbstkontrolle
+
+Beantworten Sie die folgenden Fragen **schriftlich und ohne nachzuschlagen**. Das ist der entscheidende Punkt: Wer nachschlägt, prüft sein Leseverständnis, wer frei formuliert, prüft sein Gedächtnis. Nur das Zweite hilft in der Klausur. Erst danach klappen Sie die Vergleichsantworten auf.
+
+1. Warum reicht es nicht, Recht als „die Summe aller Gesetze" zu definieren?
+2. Ein Unternehmen hält sich an alle gesetzlichen Vorgaben, verhält sich aber nach verbreiteter Auffassung unmoralisch. Wie würden Positivist und Naturrechtler diesen Befund jeweils beschreiben?
+3. Nennen Sie je ein Alltagsbeispiel für Brauch, Sitte, Moral und Recht aus Ihrer eigenen Woche.
+
+::: {.callout-note collapse="true" title="Vergleichsantworten"}
+**Zu 1.** Weil Gesetze nur eine Rechtsquelle unter mehreren sind. Richterrecht, Gewohnheitsrecht, Verträge und Verwaltungsakte erzeugen ebenfalls verbindliche Sollensvorgaben, ohne Gesetz zu sein. Zudem erfasst die Definition die Merkmale Legitimation, Verfahren und Durchsetzbarkeit nicht.
+
+**Zu 2.** Der Positivist sagt: Das Verhalten ist rechtmäßig und zugleich moralisch kritikwürdig, beides schließt sich nicht aus (Separationsthese). Der Naturrechtler prüft, ob der Widerspruch so schwer wiegt, dass die zugrunde liegende Regelung ihre Verbindlichkeit verliert, und wird das bei bloßer Unanständigkeit verneinen. Die Verbindungsthese greift erst im Extremfall.
+
+**Zu 3.** Individuell. Prüfen Sie beim Vergleich vor allem eines: Wäre Ihr Rechtsbeispiel tatsächlich hoheitlich durchsetzbar? Wenn nicht, haben Sie vermutlich eine Sitte beschrieben.
+:::
+
+In der nächsten Einheit verlassen wir das philosophische Fundament und schauen auf die Architektur des Systems: die verschiedenen Rechtsbereiche und Rechtsgebiete. Sie werden dort lernen, warum es einen erheblichen Unterschied macht, ob Sie sich mit Ihrem Nachbarn um einen Zaun streiten oder ob der Staat Ihnen ein Bußgeld auferlegt.

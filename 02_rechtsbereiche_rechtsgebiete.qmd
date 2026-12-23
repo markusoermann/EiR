@@ -1,8 +1,10 @@
 ---
 title: "Rechtsbereiche – Rechtsgebiete: Die Architektur der Rechtsordnung"
-subtitle: "Einführung in das Recht – Einheit 2: Rechtsbereiche - Rechtsgebiete"
+subtitle: "Einführung in das Recht – Einheit 2: Die drei Säulen, Abgrenzungstheorien und der Rechtsweg"
 date: last-modified
 lang: de
+toc-depth: 1
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
 
 # Autoren-Daten
 author:
@@ -12,157 +14,247 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Einführung in das Recht"
-version: "1.0"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
-format: moodle-html
+format:
+  moodle-html: default
+  reader-typst: default
 ---
+
+::: {.callout-tip title="Lernziele"}
+Nach dieser Einheit können Sie:
+
+- Privatrecht, öffentliches Recht und Strafrecht nach ihrem Regelungsgegenstand unterscheiden,
+- einen Sachverhalt mit Hilfe der modifizierten Subjektstheorie einem Rechtsbereich zuordnen,
+- materielles von formellem Recht unterscheiden und die Funktion des Verfahrensrechts erklären,
+- die wichtigsten Rechtsgebiete den drei Säulen zuordnen,
+- bei einem mehrdeutigen Sachverhalt beurteilen, welche Abgrenzungstheorie zum tragfähigeren Ergebnis führt.
+:::
 
 # Der Bauplan des Rechts
 
-Nachdem wir uns in der letzten Einheit mit dem "Warum" und dem Wesen des Rechts beschäftigt haben, schauen wir uns in dieser Einheit das "Wie" der Organisation an. Stellen Sie sich die Rechtsordnung nicht als einen ungeordneten Haufen von Regeln vor, sondern als ein sorgfältig konstruiertes Gebäude. Wer durch die falsche Tür geht (also den falschen Rechtsweg wählt), landet zwar vielleicht in einem Gerichtssaal, aber nicht bei dem Richter, der für das Problem zuständig ist.
+In der letzten Einheit ging es um das Warum und das Wesen des Rechts. Jetzt geht es um das Wie seiner Organisation. Stellen Sie sich die Rechtsordnung nicht als ungeordneten Haufen von Regeln vor, sondern als sorgfältig konstruiertes Gebäude. Wer durch die falsche Tür geht, also den falschen Rechtsweg wählt, landet vielleicht in einem Gerichtssaal, aber nicht bei der Richterin, die für sein Problem zuständig ist.
 
-In dieser Sitzung vermessen wir dieses Gebäude und legen einen grundlegenden Lageplan an, sodass Sie sich zurecht finden können. Wir klären, warum es einen Unterschied macht, ob Sie sich mit Ihrem Nachbarn um einen Zaun streiten oder ob der Staat Ihnen ein Bußgeld wegen Falschparkens aufbrummt.
+In dieser Einheit vermessen wir das Gebäude und legen einen Lageplan an. Wir klären, warum es einen erheblichen Unterschied macht, ob Sie sich mit Ihrem Nachbarn um einen Zaun streiten oder ob der Staat Ihnen ein Bußgeld wegen Falschparkens auferlegt.
 
-### Unsere Etappenziele für heute
+# Der Eisbrecher: Empörung an der Haustür
 
-Am Ende dieser Einheit werden Sie:
-
-1.  Die fundamentale **Einteilung der Rechtsordnung** in Privatrecht und Öffentliches Recht (einschließlich Strafrecht) verstanden haben.
-
-2.  Wissen, nach welchen **Theorien** Jurist/-innen diese Abgrenzung vornehmen.
-
-3.  In der Lage sein, lebensnahe Fälle dem richtigen **Rechtsweg** zuzuordnen.
-
-4.  Einen Überblick über die wichtigsten **Rechtsgebiete** und deren Platz im System gewonnen haben.
-
-# Der „Eisbrecher-Fall“: Empörung an der Haustür
-
-Starten wir direkt mit einer Situation, wie sie sich täglich auf Plattformen wie vinted oder Kleinanzeigen abspielen könnte.
+Beginnen wir mit einer Situation, wie sie sich täglich auf Plattformen wie Vinted oder Kleinanzeigen abspielt.
 
 ::: {.case-study}
 #### Fall: Die Winterjacke
-V verkauft an K über ein Online-Portal eine gebrauchte Winterjacke für 50 Euro. Bei der Übergabe an der Haustür stellt sich heraus, dass K nur 48 Euro passend dabei hat. K verspricht, die restlichen 2 Euro "morgen per PayPal" zu schicken. V ist jedoch ein Prinzipienreiter. Er verweigert die Herausgabe der Jacke, es kommt zum lautstarken Wortgefecht. V droht schließlich damit, die Polizei zu rufen, „um die Sache ordnungsrechtlich klären zu lassen“, und will zudem beim Bürgeramt Beschwerde einlegen, damit K „wegen unzuverlässigen Geschäftsgebarens“ gesperrt wird.
+V verkauft an K über ein Online-Portal eine gebrauchte Winterjacke für 50 Euro. Bei der Übergabe an der Haustür stellt sich heraus, dass K nur 48 Euro passend dabei hat. K verspricht, die restlichen 2 Euro morgen per PayPal zu schicken. V ist jedoch ein Prinzipienreiter. Er verweigert die Herausgabe der Jacke, es kommt zum lautstarken Wortgefecht. V droht schließlich damit, die Polizei zu rufen, „um die Sache ordnungsrechtlich klären zu lassen", und will zudem beim Bürgeramt Beschwerde einlegen, damit K „wegen unzuverlässigen Geschäftsgebarens" gesperrt wird.
 
 **Frage:** Hat V recht? Ist das ein Fall für die Polizei oder das Bürgeramt?
+
+::: {.solution}
+**Lösung:** Nein, in keiner Hinsicht.
+
+**Kein Fall für die Polizei.** Die Polizei wird bei Gefahren für die öffentliche Sicherheit und bei Straftaten tätig. K hat weder getäuscht noch weggenommen, er kann schlicht nicht vollständig zahlen. Eine Straftat liegt nicht vor, und die öffentliche Sicherheit ist nicht gefährdet. Ein lautstarker Streit an der Haustür begründet für sich keine polizeiliche Zuständigkeit in der Sache.
+
+**Kein Fall für das Bürgeramt.** K betreibt kein Gewerbe. Es gibt keine Behörde, die Privatpersonen für private Verkäufe „sperrt". V verwechselt die Plattform, die ihn tatsächlich sperren könnte, mit dem Staat. Dazu kommen wir am Ende der Einheit zurück.
+
+**Es ist reines Privatrecht.** V und K haben einen Kaufvertrag geschlossen ([§ 433 BGB](https://www.gesetze-im-internet.de/bgb/__433.html){target="_blank"}). V darf seine Leistung grundsätzlich zurückhalten, bis K vollständig zahlt (Einrede des nicht erfüllten Vertrags, [§ 320 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__320.html){target="_blank"}).
+
+**Aber:** [§ 320 Abs. 2 BGB](https://www.gesetze-im-internet.de/bgb/__320.html){target="_blank"} bestimmt, dass die Gegenleistung nicht verweigert werden kann, soweit die Verweigerung „nach den Umständen, insbesondere wegen verhältnismäßiger Geringfügigkeit des rückständigen Teils, gegen Treu und Glauben verstoßen würde". K hat 48 von 50 Euro geleistet. Es fehlen vier Prozent. V darf die Jacke also sehr wahrscheinlich nicht zurückhalten.
+
+V hat damit nicht nur die falsche Behörde im Blick, er liegt auch in der Sache falsch. Der Rest ist eine Frage für das Zivilgericht, nicht für den Staat als Hoheitsträger.
+:::
 :::
 
-Was glauben Sie? Ist das "ordnungsrechtlich" relevant?
-
-Die Antwort ist **Nein** - und am Ende dieser Einheit werden Sie wissen, warum.
-
-> **Intuition vs. Architektur:** In der Hitze des Gefechts rufen Menschen oft nach "dem Staat" oder "der Polizei". Aber das Recht unterscheidet genau, wann der Staat als ordnende Macht eingreifen darf und wann es sich um eine rein private Streitigkeit zwischen zwei Personen handelt, die „auf Augenhöhe“ miteinander verhandeln.
+In der Hitze des Gefechts rufen Menschen nach „dem Staat" oder „der Polizei". Das Recht unterscheidet jedoch genau, wann der Staat als ordnende Macht eingreifen darf und wann zwei Personen auf Augenhöhe eine private Angelegenheit untereinander regeln. Diese Unterscheidung ist der Gegenstand dieser Einheit.
 
 # Die drei Säulen des Rechtssystems
 
-Jurist/-innen teilen die gesamte Rechtsordnung traditionell in drei große Bereiche ein. Diese Einteilung ist keine bloße Theorie, sondern bestimmt unter anderem, welches Gericht am Ende entscheidet.
+Herkömmlich wird das Recht in drei große Bereiche unterteilt. Dieser Einteilung folgt der akademische Unterricht, und von ihr hängen der Stellenwert bestimmter Rechtsprinzipien sowie die Struktur des gesamten Rechtsschutzsystems ab.
 
-### Privatrecht (Zivilrecht)
+## Privatrecht
 
-Das Privatrecht ist das Recht der **Gleichordnung**. Hier stehen sich Bürger/-innen (oder Unternehmen) gegenüber. Niemand ist dem anderen weisungsbefugt. Wenn Sie ein Brötchen kaufen oder eine Wohnung mieten, bewegen Sie sich im Privatrecht.
+Das Privatrecht ist das Recht der **Gleichordnung**. Hier stehen sich Bürgerinnen, Bürger und Unternehmen gegenüber, und niemand ist dem anderen weisungsbefugt. Wenn Sie ein Brötchen kaufen, eine Wohnung mieten oder einen Arbeitsvertrag unterschreiben, bewegen Sie sich im Privatrecht.
 
 ::: {.flip-card}
 #### Privatrecht
-Regelt die Rechtsbeziehungen zwischen einzelnen, einander gleichgeordneten rechtlich unselbstständigen Personen (z.B. Käufer und Verkäufer). Leitprinzip ist die **Privatautonomie**.
+Regelt die Rechtsbeziehungen zwischen einander gleichgeordneten Rechtssubjekten, also zwischen beliebigen Personen wie Käufer und Verkäufer. Leitprinzip ist die **Privatautonomie**: Der Einzelne gilt als freies Rechtssubjekt, dem das Recht Institute zur Entfaltung seiner Persönlichkeit bereitstellt, etwa Vertrag, Eigentum, Gesellschaftsformen und Ehe. Zentrales Gesetz ist das Bürgerliche Gesetzbuch.
 :::
 
-### Öffentliches Recht
+## Öffentliches Recht
 
-Hier ist das Verhältnis ein anderes: Es herrscht ein **Über- und Unterordnungsverhältnis**. Auf der einen Seite steht der Staat (als Träger hoheitlicher Gewalt), auf der anderen der/die Bürger/-in. Der Staat handelt hier unter anderen durch Verwaltungsakte (z.B. Baugenehmigungen, Steuerbescheide oder Platzverweise).
+Hier ist das Verhältnis ein anderes. Auf der einen Seite steht ein Träger öffentlicher Gewalt, auf der anderen die Bürgerin oder der Bürger. Der Staat handelt mit hoheitlichen Mitteln, etwa durch Baugenehmigungen, Steuerbescheide oder Platzverweise.
 
 ::: {.flip-card}
 #### Öffentliches Recht
-Regelt das Verhältnis zwischen dem Staat und den einzelnen Bürger/-innen sowie die Organisation des Staates selbst. Der Staat tritt hier mit **hoheitlicher Gewalt** auf.
+Regelt das Verhältnis zwischen Trägern öffentlicher Gewalt und den Einzelnen sowie die Organisation des Staates selbst. Dazu zählen Verfassungsrecht, Wahl-, Staatsangehörigkeits-, Parteien- und Prozessrecht sowie das allgemeine und besondere Verwaltungsrecht (Polizei-, Kommunal-, Bau-, Steuerrecht).
 :::
 
-### Strafrecht
+## Strafrecht
 
-Das Strafrecht ist systematisch eigentlich ein Teil des Öffentlichen Rechts, da auch hier der Staat dem Bürger gegenübertritt. Wegen seiner enormen Bedeutung und der besonderen Eingriffsintensität (bis zur Freiheitsentziehung!) wird es jedoch meist als eigenständige dritte Säule behandelt.
+Das Strafrecht ist der Sache nach Teil des öffentlichen Rechts, denn nur der Staat verfügt über die Strafkompetenz. Wegen seiner Bedeutung und seiner besonderen Eingriffsintensität, die bis zur Freiheitsentziehung reicht, wird es traditionell als eigenständige dritte Säule behandelt. Zum Strafrecht im weiteren Sinne gehört auch das **Recht der Ordnungswidrigkeiten**, also die Ahndung minder schweren Unrechts mit Geldbußen und Verwarnungen.
 
-# Woher wissen wir das? Die Abgrenzungstheorien
+## Warum unterscheiden wir überhaupt?
 
-Wie entscheiden wir im Zweifel, ob eine Regel zum Privatrecht oder zum Öffentlichen Recht gehört? Jurist/-innen nutzen dafür verschiedene Theorien. Die wichtigste (und diejenige, die Sie sich merken sollten) ist die modifizierte Subjektstheorie.
+Die Begründung hat sich gewandelt, und das ist lehrreich. Im 19. Jahrhundert stand der Gedanke im Hintergrund, der Staat trete den Bürgern im öffentlichen Recht auf der Grundlage von Befehl und Gehorsam entgegen, während Gleichheit und Freiheit das Privatrecht prägten.
+
+Heute liegt der Schwerpunkt woanders, nämlich genau umgekehrt bei der Begrenzung des Staates: Im öffentlichen Recht unterliegt der Staat **stärkeren** Bindungen, insbesondere durch die Grundrechte, und seine Kompetenzen bedürfen besonderer Begründung. Die Einordnung einer Norm ins öffentliche Recht ist deshalb kein Nachteil für die Bürgerin, sondern ihr Schutz. Sie erkennen hier die Freiheitssicherungsfunktion aus Einheit 1 wieder.
+
+# Die Abgrenzungstheorien
+
+Wie entscheiden wir im Zweifel, ob eine Norm zum Privatrecht oder zum öffentlichen Recht gehört? Die Rechtswissenschaft hat dafür nacheinander drei Antworten entwickelt. Die ersten beiden sind überholt, Sie sollten sie aber kennen, weil ihre Schwächen erklären, warum sich die dritte durchgesetzt hat.
+
+**Interessentheorie.** Öffentliches Recht dient dem Allgemeininteresse, Privatrecht dem Individualinteresse. Das klingt einleuchtend, trägt aber nicht: Das Mietrecht schützt Individualinteressen und zugleich das Gemeinwohl bezahlbaren Wohnens, das Steuerrecht dient dem Allgemeinwohl und betrifft doch höchst individuelle Geldbeutel. Nahezu jede Norm verfolgt beides.
+
+**Subordinationstheorie.** Öffentliches Recht liegt vor, wo ein Über- und Unterordnungsverhältnis besteht. Auch das greift zu kurz, denn es gibt Verträge zwischen gleichgeordneten Hoheitsträgern, etwa zwischen zwei Gemeinden, die zweifellos öffentlich-rechtlich sind. Umgekehrt ist das Verhältnis zwischen einem Großkonzern und einer einzelnen Verbraucherin faktisch alles andere als gleichgeordnet und bleibt dennoch Privatrecht.
+
+**Modifizierte Subjektstheorie (Sonderrechtstheorie).** Sie ist heute herrschend und fragt nicht nach Interessen oder Machtverhältnissen, sondern nach dem Adressaten der Norm.
 
 ::: {.details}
-#### Die modifizierte Subjektstheorie (Sonderrechtstheorie)
-Eine Rechtsnorm ist dann dem **Öffentlichen Recht** zuzuordnen, wenn sie **ausschließlich einen Hoheitsträger** (also den Staat oder eine staatliche Behörde) in seiner Funktion als solchen berechtigt oder verpflichtet.
+#### Deep Dive: Die modifizierte Subjektstheorie
+Eine Rechtsnorm gehört zum **öffentlichen Recht**, wenn sie **ausschließlich** einen Träger öffentlicher Gewalt in dieser Eigenschaft berechtigt oder verpflichtet. Träger öffentlicher Gewalt ist dabei nicht nur der deutsche Staat, sondern auch eine supranationale Organisation wie die Europäische Union.
 
-Gegenprobe: Kann *jeder* Subjekt dieser Norm sein? Falls ja (z.B. "Wer einen Vertrag schließt..."), handelt es sich um Privatrecht. Falls nur der Staat betroffen ist (z.B. "Die Polizei kann zur Gefahrenabwehr..."), ist es Öffentliches Recht.
+Das **Privatrecht** wendet sich demgegenüber an **beliebige Rechtssubjekte**.
+
+**Die Gegenprobe, die Sie bei der Falllösung anwenden:** Lesen Sie den Tatbestand der Norm und fragen Sie, wer ihr Adressat sein kann.
+
+- „Wer einen Vertrag schließt …" oder „Wer vorsätzlich und widerrechtlich …": Jede und jeder kann gemeint sein. Das ist Privatrecht.
+- „Die Polizei kann zur Gefahrenabwehr …" oder „Die zuständige Behörde erteilt …": Nur ein Hoheitsträger kann gemeint sein. Das ist öffentliches Recht.
+
+**Worauf Sie achten müssen:** Das Wort „ausschließlich" trägt die ganze Last. Der Staat kann auch als beliebiges Rechtssubjekt auftreten, etwa wenn eine Stadt Büromaterial bestellt. Dann gilt Privatrecht, weil die Norm über den Kaufvertrag sich an jeden richtet und nicht nur an Hoheitsträger. Entscheidend ist nicht, *wer* handelt, sondern *an wen sich die Norm richtet*.
 :::
 
 ::: {.drag-exercise}
-Das *Privatrecht* dient dem Schutz privater Interessen, das *Öffentliche Recht* dient primär dem Gemeinwohl und der staatlichen Organisation.
+Die ältere *Interessentheorie* fragt nach dem verfolgten Zweck, die ebenfalls überholte *Subordinationstheorie* fragt nach dem Machtgefälle zwischen den Beteiligten, und die heute herrschende *Sonderrechtstheorie* fragt allein danach, wer Adressat der Norm sein kann.
 :::
 
-# Materielles vs. Formelles Recht
+# Materielles und formelles Recht
 
-Bevor wir in die Praxis gehen, müssen wir noch ein Werkzeugpaar verstehen:
+Quer zu allen drei Säulen verläuft ein zweites Begriffspaar, das Sie sauber trennen müssen.
 
-*   **Materielles Recht:** Das ist der Inhalt. Was steht mir zu? Welche Pflichten habe ich? (z.B. "Durch den Kaufvertrag wird der Verkäufer einer Sache verpflichtet, dem Käufer die Sache zu übergeben und das Eigentum an der Sache zu verschaffen", [§ 433 Abs. 1 S. 1 BGB](https://www.gesetze-im-internet.de/bgb/__433.html){target="_blank"}).
-*   **Formelles Recht:** Das ist der Weg. Wie bekomme ich mein Recht? Es regelt die Verfahren vor den Behörden und Gerichten (z.B. die Zivilprozessordnung - ZPO oder die Strafprozessordnung - StPO).
+**Materielles Recht** ist der Inhalt. Es beantwortet die Frage: Was steht mir zu, welche Pflichten habe ich? Ein Beispiel ist [§ 433 Abs. 1 Satz 1 BGB](https://www.gesetze-im-internet.de/bgb/__433.html){target="_blank"}, wonach der Verkäufer verpflichtet ist, dem Käufer die Sache zu übergeben und ihm das Eigentum daran zu verschaffen.
 
-# Praxis-Workshop: Jetzt sind Sie gefragt!
+**Formelles Recht** ist der Weg. Es beantwortet die Frage: Wie komme ich zu meinem Recht? Hierher gehören die Zivilprozessordnung (ZPO), die Verwaltungsgerichtsordnung (VwGO) und die Strafprozessordnung (StPO).
 
-Zeit, die Theorie am lebenden Objekt zu testen. Jetzt analysieren wir reale (oder fast reale) Ereignisse.
+Der Unterschied ist praktisch folgenreich. Ein materieller Anspruch, den Sie prozessual nicht durchsetzen können, etwa weil Sie das falsche Gericht angerufen haben, nützt Ihnen nichts.
+
+# Warum die Einordnung zählt: der Rechtsweg
+
+Jetzt wird konkret, warum die ganze Systematik mehr ist als Begriffsarbeit. Die Zuordnung entscheidet darüber, **welches Gericht** entscheidet und **welche Prinzipien** gelten.
+
+| Bereich | Zuständige Gerichtsbarkeit | Erste Instanz |
+|---|---|---|
+| Privatrecht | Ordentliche Gerichtsbarkeit (Zivilgerichte) | Amtsgericht bis 10.000 Euro Streitwert, darüber Landgericht ([§ 23 Nr. 1 GVG](https://www.gesetze-im-internet.de/gvg/__23.html){target="_blank"}) |
+| Öffentliches Recht | Verwaltungsgerichtsbarkeit | Verwaltungsgericht |
+| Strafrecht | Ordentliche Gerichtsbarkeit (Strafgerichte) | Amtsgericht oder Landgericht je nach Straferwartung |
+| Ordnungswidrigkeiten | Ordentliche Gerichtsbarkeit | **Amtsgericht** ([§ 68 Abs. 1 OWiG](https://www.gesetze-im-internet.de/owig_1968/__68.html){target="_blank"}) |
+
+Die letzte Zeile ist die häufigste Fehlerquelle. Eine Ordnungswidrigkeit wird von einer **Verwaltungsbehörde** verfolgt, der Einspruch gegen den Bußgeldbescheid führt aber nicht zum Verwaltungsgericht, sondern nach § 68 Abs. 1 OWiG zum **Amtsgericht**. Wer hier mechanisch von „Behörde" auf „Verwaltungsgericht" schließt, liegt falsch. Prägen Sie sich das ein, es ist ein beliebter Prüfungsinhalt.
+
+Mit dem Gericht wechselt aber nicht nur die Adresse, sondern auch die Art, wie der Prozess geführt wird. Im Zivilprozess gilt der **Beibringungsgrundsatz**: Die Parteien tragen vor, was sie für wichtig halten, und das Gericht entscheidet grundsätzlich nur über das, was ihm vorgetragen wurde. Wer eine entscheidende Tatsache nicht vorbringt, verliert mit ihr. Im Verwaltungsprozess und im Strafprozess gilt dagegen der **Amtsermittlungsgrundsatz**: Das Gericht muss den Sachverhalt von sich aus aufklären, unabhängig davon, was die Beteiligten vortragen.
+
+Dahinter steht genau die Logik, die wir oben entwickelt haben. Wo zwei gleichgeordnete Parteien streiten, dürfen sie über ihren Streitstoff selbst bestimmen, denn das ist Privatautonomie im Verfahren. Wo der Staat mit hoheitlicher Gewalt handelt oder gar straft, darf das Ergebnis nicht davon abhängen, wie geschickt sich jemand verteidigt. Die Zuordnung zu einer Säule entscheidet also nicht nur über das Gericht, sondern über die Spielregeln selbst.
+
+# Praxis-Workshop: Jetzt sind Sie gefragt
+
+Zeit, die Systematik an einem Sachverhalt zu testen, der alle drei Säulen zugleich berührt.
 
 ::: {.case-study}
-#### Fall: „Der Fahrradunfall“
+#### Fall: Der Fahrradunfall
 A fährt mit seinem Fahrrad unvorsichtig aus einer Einfahrt und rempelt den Fußgänger B an. B stürzt, sein Smartphone geht kaputt und er bricht sich den Arm. Die Polizei kommt zur Unfallaufnahme.
 
-**Aufgabe:** Sortieren Sie das Geschehen.
+**Aufgabe:** Ordnen Sie die folgenden drei Vorgänge jeweils einem Rechtsbereich zu und nennen Sie den Rechtsweg.
 
 1. B möchte Schadensersatz für das Handy und Schmerzensgeld.
-
 2. Der Staat leitet ein Verfahren wegen fahrlässiger Körperverletzung gegen A ein.
-
-3. Die Polizei erteilt A einen Bußgeldbescheid wegen eines Verstoßes gegen die Straßenverkehrsordnung.
+3. A erhält einen Bußgeldbescheid wegen eines Verstoßes gegen die Straßenverkehrsordnung.
 
 ::: {.solution}
+**Lösung:**
 
-1. **Privatrecht:** B gegen A (Schadenersatz nach [§ 823 BGB](https://www.gesetze-im-internet.de/bgb/__823.html){target="_blank"}). Weg: Zivilgericht.
+**1. Privatrecht.** B gegen A. Der Ersatz des Handyschadens folgt aus [§ 823 Abs. 1 BGB](https://www.gesetze-im-internet.de/bgb/__823.html){target="_blank"} (Verletzung von Eigentum und Körper), das Schmerzensgeld aus [§ 253 Abs. 2 BGB](https://www.gesetze-im-internet.de/bgb/__253.html){target="_blank"}. Beide Beteiligten stehen sich gleichgeordnet gegenüber, der Staat ist nur Streitentscheider. Rechtsweg: Zivilgericht, bei diesen Beträgen das Amtsgericht (§ 23 Nr. 1 GVG).
 
-2. **Strafrecht:** Staat gegen A ([§ 229 StGB](https://www.gesetze-im-internet.de/stgb/__229.html){target="_blank"}). Weg: Strafgericht.
+**2. Strafrecht.** Der Staat gegen A wegen fahrlässiger Körperverletzung ([§ 229 StGB](https://www.gesetze-im-internet.de/stgb/__229.html){target="_blank"}). Hier tritt der Staat mit seiner Strafkompetenz auf, B ist nicht Partei, sondern Verletzter und Zeuge. Rechtsweg: Strafgericht.
 
-3. **Öffentliches Recht (Verwaltungsrecht/Ordnungswidrigkeiten):** Staat gegen A. Weg: Verwaltungsbehörde / ggf. Amtsgericht.
+**3. Ordnungswidrigkeitenrecht**, also Teil des Strafrechts im weiteren Sinne und damit des öffentlichen Rechts. Verfolgt wird die Tat von einer Verwaltungsbehörde. **Der Rechtsweg führt aber nicht zum Verwaltungsgericht**, sondern über den Einspruch zum Amtsgericht (§ 68 Abs. 1 OWiG).
+
+**Die Lehre aus dem Fall:** Ein einziger Lebenssachverhalt kann gleichzeitig drei Verfahren in zwei Gerichtsbarkeiten auslösen. Die Verfahren laufen unabhängig voneinander. A kann strafrechtlich freigesprochen werden und trotzdem zivilrechtlich haften, weil die Beweisanforderungen unterschiedlich sind.
 :::
 :::
 
 # Rechtsgebiete-Mapping: Wo gehört was hin?
 
-Die Architektur steht, jetzt füllen wir sie mit Leben. Viele Rechtsgebiete lassen sich klar zuordnen, manche sind "Mischlinge".
+Die Architektur steht, jetzt füllen wir sie. Viele Rechtsgebiete lassen sich klar zuordnen, manche sind Mischformen.
 
 | Bereich | Beispiel-Rechtsgebiete | Zentrale Normen |
-| :--- | :--- | :--- |
-| **Privatrecht** | Bürgerliches Recht, Arbeitsrecht, Handelsrecht | BGB, HGB, ArbG |
-| **Öffentliches Recht** | Verfassungsrecht, Baurecht, Steuerrecht | GG, BauGB, AO |
-| **Strafrecht** | Kernstrafrecht, Betäubungsmittelstrafrecht | StGB, BtMG |
+|---|---|---|
+| **Privatrecht** | Bürgerliches Recht, Arbeitsrecht, Handels- und Gesellschaftsrecht, Urheberrecht | BGB, KSchG, TVG, HGB, UrhG |
+| **Öffentliches Recht** | Verfassungsrecht, Baurecht, Steuerrecht, Polizeirecht | GG, BauGB, AO, PAG |
+| **Strafrecht** | Kernstrafrecht, Nebenstrafrecht, Ordnungswidrigkeitenrecht | StGB, OWiG, StVO |
 
+Eine Anmerkung zum Arbeitsrecht, weil es gern falsch eingeordnet wird: Es ist Privatrecht, hat aber keine eigene Kodifikation. Seine Grundlagen stehen im BGB, ergänzt durch Spezialgesetze wie das Kündigungsschutzgesetz (KSchG) und das Tarifvertragsgesetz (TVG). Zuständig ist mit der Arbeitsgerichtsbarkeit dennoch ein eigener Gerichtszweig. Zuordnung zum Rechtsbereich und Gerichtszweig fallen also nicht immer zusammen.
 
-#### Interaktiver Lerncheck: Ordnen Sie die Rechtsgebiete zu
-
-Testen Sie Ihr bisher erworbenes Wissen und ordnen Sie die folgenden Gebiete den drei Hauptbereichen zu:
-
-<iframe src="widgets/kapitel-02/widget-zuordnung-rechtsgebiete.html" 
+::: {.widget}
+<iframe src="widgets/kapitel-02/widget-zuordnung-rechtsgebiete.html"
         width="100%" height="650px" frameborder="0"
-        title="Zuordnung von Rechtsgebieten">
+        title="Interaktive Zuordnung von Rechtsgebieten zu den drei Säulen">
 </iframe>
+:::
 
-> **Besonderheit Digitalisierung:** Wo ordnen wir die Datenschutzgrundverordnung (DSGVO) ein? Sie enthält sowohl öffentlich-rechtliche Pflichten gegenüber Aufsichtsbehörden als auch privatrechtliche Ansprüche auf Schadenersatz. Solche Querschnittsmaterien prägen unsere digitale Gesellschaft.
+# Wenn die Grenze verschwimmt
 
-# Abschluss & Ausblick
+Die saubere Dreiteilung ist ein Lageplan, kein Naturgesetz. Sie wird durch neue Rechtsgebiete, gewandelte staatstheoretische Überzeugungen und zahlreiche Überschneidungen zunehmend fragwürdig. Drei Erscheinungen seien hier schonmal genannt - wir vertiefen sie noch in späteren Einheiten.
 
-Warum beschäftigen wir uns so intensiv mit dieser Einteilung? Weil sie in der digitalen Gesellschaft über Handlungsfähigkeit entscheidet. Wenn Ihr Account gesperrt wird, müssen Sie wissen: Klagt man gegen eine "Behörde" (Öffentliches Recht) oder eine "Plattform" (Privatrecht)? Die Spielregeln und die zuständigen Richter sind völlig andere.
+**Verwaltungsprivatrecht.** Bedient sich der Staat privatrechtlicher Formen, etwa indem eine Stadt ihre Schwimmbäder über eine GmbH betreibt, kann er sich seinen verfassungsrechtlichen Bindungen nicht entziehen. Die Grundrechte wirken weiter. Andernfalls ließe sich der gesamte Grundrechtsschutz durch die Wahl der Rechtsform aushebeln.
+
+**Annäherung von der anderen Seite.** Auch im Privatrecht wird der Ungleichheit von Machtpositionen zunehmend nach Maßstäben Rechnung getragen, die ursprünglich zur Bändigung staatlicher Macht entwickelt wurden. Stichworte sind die Ausstrahlungswirkung der Grundrechte und die mittelbare Drittwirkung.
+
+**Querschnittsmaterien.** Wo ordnen wir die Datenschutz-Grundverordnung ein? Sie enthält öffentlich-rechtliche Pflichten gegenüber Aufsichtsbehörden und zugleich privatrechtliche Schadensersatzansprüche nach [Art. 82 DSGVO](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32016R0679){target="_blank"}. Solche Querschnittsmaterien prägen die digitale Gesellschaft, und die Zuordnung ist im Plattform- und Datenrecht besonders umkämpft, weil hoheitliche und privatrechtliche Steuerung dort ineinandergreifen.
+
+Damit kommen wir zu V aus dem Eingangs-Fall zurück. Wenn Ihr Account auf einer Plattform gesperrt wird, müssen Sie wissen, wen Sie vor sich haben. Gegen eine Behörde geht es ins öffentliche Recht und vor das Verwaltungsgericht. Gegen eine Plattform geht es ins Privatrecht und vor das Zivilgericht, denn die Sperrung ist zunächst nur die Ausübung eines Vertragsrechts. Die Spielregeln, die Fristen und die zuständigen Gerichte sind jeweils andere.
+
+Ganz so schlicht bleibt es allerdings nicht. Je mehr Marktmacht eine Plattform hat und je stärker sie den Raum öffentlicher Kommunikation prägt, desto näher rückt sie an eine Position heran, die früher dem Staat vorbehalten war. Genau hier wird die Ausstrahlungswirkung der Grundrechte praktisch: Das Zivilgericht prüft die Sperrung dann nicht mehr als beliebige Vertragsentscheidung, sondern wägt die Grundrechte beider Seiten gegeneinander ab. Die Säulen stehen also fest, aber sie berühren einander.
 
 ::: {.quick-check}
-Ein Student möchte gegen die Ablehnung seines BAföG-Bescheids vorgehen. In welchen Rechtsbereich gehört dieser Streit?
+Eine Studentin möchte gegen die Ablehnung ihres BAföG-Bescheids vorgehen. In welchen Rechtsbereich gehört dieser Streit?
 
 - Privatrecht
 - **Öffentliches Recht**
 - Strafrecht
-- Völkerrecht
+- Ordnungswidrigkeitenrecht
 :::
 
-In der nächsten Einheit schauen wir uns an, wie eine einzelne Rechtsnorm eigentlich aufgebaut ist. Wir lernen die Anatomie von "Wenn-Dann-Sätzen" kennen. Bis dahin: Augen auf im Alltag – ist das gerade Privatrecht oder will der Staat was von Ihnen?
+# Abrufteil: Glossar und Selbstkontrolle
 
+Übertragen Sie die folgenden Begriffe in Ihr Glossar und formulieren Sie die Erklärung in eigenen Worten.
+
+| Begriff | Kurzerklärung |
+|---|---|
+| Privatrecht | Recht zwischen gleichgeordneten, beliebigen Rechtssubjekten |
+| Öffentliches Recht | Normen, die ausschließlich Träger öffentlicher Gewalt berechtigen oder verpflichten |
+| Privatautonomie | Leitprinzip des Privatrechts: Selbstbestimmung des freien Rechtssubjekts |
+| Interessentheorie | Überholte Abgrenzung nach Allgemein- oder Individualinteresse |
+| Subordinationstheorie | Überholte Abgrenzung nach Über- und Unterordnung |
+| Sonderrechtstheorie | Herrschende Abgrenzung nach dem möglichen Normadressaten |
+| Materielles Recht | Inhalt: Rechte, Pflichten, Rechtsinstitute |
+| Formelles Recht | Weg: Verfahrens- und Prozessrecht |
+| Ordnungswidrigkeit | Minder schweres Unrecht, geahndet mit Geldbuße; Rechtsweg zum Amtsgericht |
+| Verwaltungsprivatrecht | Staatliches Handeln in privatrechtlicher Form bei fortbestehender Grundrechtsbindung |
+| Querschnittsmaterie | Regelungsbereich mit öffentlich-rechtlichen und privatrechtlichen Elementen |
+
+## Selbstkontrolle
+
+Beantworten Sie die Fragen schriftlich und ohne nachzuschlagen. Frage 1 greift auf Einheit 1 zurück.
+
+1. In Einheit 1 haben Sie die Freiheitssicherungsfunktion des Rechts kennengelernt. Welchen Zusammenhang hat sie mit der heutigen Begründung der Unterscheidung von öffentlichem Recht und Privatrecht?
+2. Eine Gemeinde bestellt bei einem Händler 200 Bürostühle. Welcher Rechtsbereich? Begründen Sie mit der Sonderrechtstheorie.
+3. Warum führt der Einspruch gegen einen Bußgeldbescheid nicht zum Verwaltungsgericht?
+
+::: {.callout-note collapse="true" title="Vergleichsantworten"}
+**Zu 1.** Beides ist dieselbe Idee aus zwei Blickwinkeln. Recht bindet nicht nur die Bürgerinnen und Bürger, sondern vor allem den Staat. Deshalb liegt der heutige Sinn der Unterscheidung nicht mehr in Befehl und Gehorsam, sondern darin, dass der Staat im öffentlichen Recht **stärkeren** Bindungen unterliegt, insbesondere durch die Grundrechte, und seine Kompetenzen besonders begründen muss. Die Einordnung ins öffentliche Recht schützt also die Bürgerin, statt sie zu benachteiligen.
+
+**Zu 2.** Privatrecht. Entscheidend ist nicht, dass eine Gemeinde handelt, sondern an wen sich die einschlägige Norm richtet. § 433 BGB richtet sich an jedes beliebige Rechtssubjekt, nicht ausschließlich an Hoheitsträger. Die Gemeinde tritt hier als normaler Käufer auf. Beachten Sie aber: Nach den Grundsätzen des Verwaltungsprivatrechts bleibt sie dabei an die Grundrechte gebunden, etwa bei der Auswahl des Vertragspartners.
+
+**Zu 3.** Weil das Ordnungswidrigkeitenrecht der Sache nach zum Strafrecht im weiteren Sinne gehört und die Zuständigkeit gesetzlich ausdrücklich geregelt ist: § 68 Abs. 1 OWiG weist die Entscheidung dem Amtsgericht zu. Dass die Verfolgung bei einer Verwaltungsbehörde beginnt, sagt über den Rechtsweg nichts aus.
+:::
+
+In der nächsten Einheit gehen wir von der Architektur des Gebäudes hinunter auf die Ebene des einzelnen Bausteins. Wir sehen uns an, wie eine Rechtsnorm aufgebaut ist, und lernen die Anatomie der Wenn-Dann-Sätze kennen. Bis dahin: Augen auf im Alltag. Ist das gerade Privatrecht, oder will der Staat etwas von Ihnen?

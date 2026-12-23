@@ -1,8 +1,10 @@
 ---
 title: "Institutionen des Rechts III – Die Verwaltung"
-subtitle: "Einheit 09: Die Exekutive – Wenn der Staat konkret wird"
+subtitle: "Einführung in das Recht – Einheit 9: Gesetzesbindung, Verwaltungsakt, Ermessen und Rechtsschutz"
 date: last-modified
 lang: de
+toc-depth: 1
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
 
 # Autoren-Daten
 author:
@@ -12,166 +14,274 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Einführung in das Recht"
-version: "1.0"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
-format: moodle-html
+format:
+  moodle-html: default
+  reader-typst: default
 ---
+
+::: {.callout-tip title="Lernziele"}
+Nach dieser Einheit können Sie:
+
+- die Bindung der Verwaltung an Gesetz und Recht sowie an die Grundrechte erklären,
+- den Aufbau der unmittelbaren und mittelbaren Staatsverwaltung beschreiben,
+- die Merkmale des Verwaltungsakts an einem Sachverhalt prüfen,
+- gebundene Entscheidung und Ermessen unterscheiden sowie Ermessensfehler benennen,
+- die statthafte Klageart vor dem Verwaltungsgericht bestimmen und die Wahl begründen.
+:::
 
 # Einleitung und Verortung
 
-Nachdem wir uns mit der Entwicklung der Gesetze (Legislative) und deren Kontrolle durch die Justiz (Judikative) befasst haben, betreten wir nun den Bereich der Exekutive, der sich mit der konkreten Ausführung der Gesetze befasst: die **Verwaltung**. Sie ist der Teil der Exekutive, der nicht nur politisch steuert, sondern im Alltag ganz konkret handelt.
+Nach Gesetzgebung und Rechtsprechung kommen wir zur dritten Gewalt, genauer zu ihrem handelnden Teil: der **Verwaltung**. Sie ist der Teil der Exekutive, der nicht politisch steuert, sondern im Alltag konkret handelt.
 
-Ob Sie einen Personalausweis beantragen, ein Knöllchen wegen Falschparkens erhalten oder BAföG beziehen – in all diesen Momenten begegnet Ihnen die Staatsgewalt in ihrer aktivsten Form. In dieser Einheit klären wir, warum die Verwaltung nicht tun darf, was sie will, wie sie organisiert ist und mit welchen Instrumenten sie arbeitet.
+Ob Sie einen Personalausweis beantragen, ein Bußgeld wegen Falschparkens erhalten oder BAföG beziehen: In all diesen Momenten begegnet Ihnen die Staatsgewalt in ihrer alltäglichsten Form. Statistisch werden Sie in Ihrem Leben mit keiner der drei Gewalten so oft zu tun haben wie mit dieser.
 
 ::: {.drag-exercise}
-Die Verwaltung ist die *gesetzesausführende* Gewalt, die durch *konkrete Maßnahmen* das gesellschaftliche Zusammenleben gestaltet. Sie ist von Rechtsprechung, Gesetzgebung und Regierung zu unterscheiden. 
+Weil sie die Gesetze im Einzelfall vollzieht, nennt man die Verwaltung die *gesetzesausführende* Gewalt; weil sie dabei nicht allgemein regelt, sondern den Einzelfall entscheidet, handelt sie durch *konkrete Maßnahmen*; und weil sie dafür stets eine gesetzliche Erlaubnis braucht, spricht man vom *Vorbehalt* des Gesetzes.
 :::
 
 # Verfassungsrechtliche Grundlagen
 
-Die Verwaltung agiert nicht im rechtsfreien Raum. In einem Rechtsstaat wie Deutschland ist sie an die "Kette" des Rechts gelegt. Dies dient vor allem der Verhinderung staatlicher Willkür.
+Die Verwaltung handelt nicht im rechtsfreien Raum. Im Rechtsstaat ist sie an die Kette des Rechts gelegt, und das dient der Verhinderung von Willkür.
 
-## Bindung an Recht und Gesetz ([Art. 20 Abs. 3 GG](https://www.gesetze-im-internet.de/gg/art_20.html){target="_blank"})
+## Bindung an Gesetz und Recht
 
-Dank [Art. 20 Abs. 3 GG](https://www.gesetze-im-internet.de/gg/art_20.html){target="_blank"} ist die Verwaltung strikt an die Rechtsordnung gebunden. Wir fassen das in zwei griffige Formeln zusammen:
+[Art. 20 Abs. 3 GG](https://www.gesetze-im-internet.de/gg/art_20.html){target="_blank"} bindet die vollziehende Gewalt an Gesetz und Recht. Daraus folgen zwei Formeln, die Sie sauber auseinanderhalten müssen:
 
-1.  **Vorrang des Gesetzes:** „Kein Handeln gegen das Gesetz“. Die Verwaltung darf nicht im Widerspruch zu bestehenden gesetzlichen Normen entscheiden.
-2.  **Vorbehalt des Gesetzes:** „Kein Handeln ohne Gesetz“. Insbesondere wenn der Staat die Bürger in der Ausübung ihrer Grundrechte einschränkt (Eingriffsverwaltung), braucht er dafür eine Erlaubnis vom Gesetzgeber – die sogenannte *Ermächtigungsgrundlage*.
+**Vorrang des Gesetzes: kein Handeln *gegen* das Gesetz.** Die Verwaltung darf nicht im Widerspruch zu bestehenden Normen entscheiden. Dieser Satz gilt für jedes Verwaltungshandeln ausnahmslos.
+
+**Vorbehalt des Gesetzes: kein Handeln *ohne* Gesetz.** Wo der Staat in Freiheit oder Eigentum eingreift, braucht er eine gesetzliche **Ermächtigungsgrundlage**. Dieser Satz gilt nicht für jedes Handeln, sondern vor allem für die Eingriffsverwaltung und für alle wesentlichen Entscheidungen.
+
+Der Unterschied ist praktisch bedeutsam. Fehlt eine Ermächtigungsgrundlage, ist der Eingriff schon deshalb rechtswidrig, ohne dass es auf den Inhalt ankäme. Bei der Falllösung ist die Suche nach der Ermächtigungsgrundlage deshalb immer der erste Schritt.
 
 ::: {.details}
-#### Exkurs: Der Vorbehalt des Gesetzes
-Früher (im Absolutismus) durfte die dem Monarchen unterstellte Verwaltung alles tun, was nicht verboten war. Heute ist es umgekehrt: Ohne gesetzliches "Go" darf eine Behörde nicht in Ihre Freiheit oder Ihr Eigentum eingreifen und darf Sie zudem nicht ohne zureichenden sachliuchen Grund anders behandeln als andere Bürgerinnen und Bürger. Das schützt uns vor staatlicher Willkür.
+#### Exkurs: Warum der Vorbehalt des Gesetzes historisch so wichtig ist
+Im Absolutismus durfte die dem Monarchen unterstellte Verwaltung alles tun, was nicht ausdrücklich verboten war. Der Bürger musste begründen, warum er etwas durfte.
+
+Heute ist das Verhältnis umgekehrt. Nicht die Freiheit braucht eine Rechtfertigung, sondern ihre Einschränkung. Ohne gesetzliche Grundlage darf keine Behörde in Ihre Freiheit oder Ihr Eigentum eingreifen, und sie darf Sie auch nicht ohne sachlichen Grund anders behandeln als andere.
+
+Hinter dieser Umkehr steht ein demokratisches Argument: Wesentliche Entscheidungen sollen vom Parlament getroffen werden, nicht von der Verwaltung. Je schwerer der Eingriff wiegt, desto bestimmter muss das Gesetz ihn regeln. Sie erkennen hier das Zusammenspiel von Demokratieprinzip und Rechtsstaatsprinzip aus Einheit 7.
 :::
 
 ## Die Grundrechtsbindung
 
-Anders als wir Privatpersonen, die sich im Rahmen der von Gesetzen definierten Leitplanken fast alles gegenseitig versprechen oder antun können, ist die Verwaltung gemäß [Art. 1 Abs. 3 GG](https://www.gesetze-im-internet.de/gg/art_1.html){target="_blank"} unmittelbar an die Grundrechte gebunden. Man unterscheidet dabei mehrere Dimensionen bzw. Wirkungsweisen, von denen wir uns zwei kurz näher anschauen:
+Nach [Art. 1 Abs. 3 GG](https://www.gesetze-im-internet.de/gg/art_1.html){target="_blank"} binden die Grundrechte Gesetzgebung, vollziehende Gewalt und Rechtsprechung als unmittelbar geltendes Recht. Für die Verwaltung folgen daraus drei Aussagen, die häufig vermengt werden.
 
--   **Abwehrrechte:** Sie können sich wehren, wenn die Behörde Ihnen ein Verhalten untersagt oder erschwert. Ist ihr Verhalten nicht gesetzlich geregelt, muss die Behörde Ihnen das Verhalten gestatten. Denn zu Ihren Gunsten greift jedenfalls die allgemeine Handlungsfreiheit aus [Art. 2 Abs. 1 GG](https://www.gesetze-im-internet.de/gg/art_2.html){target="_blank"}. In unserer liberalen Rechtsordnung gilt: "Was nicht verboten ist, ist erlaubt".
+**Erstens: Abwehrdimension.** Sie können sich gegen Maßnahmen wehren, die Ihnen etwas untersagen oder erschweren. Gibt es für ein Verhalten keine Verbotsnorm, greift zu Ihren Gunsten jedenfalls die allgemeine Handlungsfreiheit aus [Art. 2 Abs. 1 GG](https://www.gesetze-im-internet.de/gg/art_2.html){target="_blank"}. In einer liberalen Rechtsordnung gilt: Was nicht verboten ist, ist erlaubt.
 
--   **Drittwirkung:** Die Grundrechte binden den Staat immer – sogar dann, wenn er wie ein Privater auftritt. Der Staat kann seine Grundrechtsbindung nicht durch eine Flucht ins Privatrecht ablegen und muss zudem auch bei der Gestaltung des Privatrechts die Grundrechte beachten. Das gilt auch, wenn Gerichte über Streitigkeiten unter Privatpersonen entscheiden. Das Grundgesetz ist die "Verfassung des Staates", aber es ist auch die "Verfassung für die Bürger/-innen und der Gesellschaft insgesamt".
+**Zweitens: keine Flucht ins Privatrecht.** Der Staat bleibt an die Grundrechte gebunden, auch wenn er sich privatrechtlicher Formen bedient, etwa über eine kommunale GmbH. Diesen Grundsatz des **Verwaltungsprivatrechts** kennen Sie aus Einheit 2. Andernfalls ließe sich der gesamte Grundrechtsschutz durch die Wahl der Rechtsform aushebeln.
+
+**Drittens: mittelbare Drittwirkung.** Davon zu unterscheiden ist die Wirkung der Grundrechte **zwischen Privaten**. Zwischen Privatpersonen gelten die Grundrechte nicht unmittelbar; niemand kann sich seinem Nachbarn gegenüber direkt auf Art. 5 GG berufen. Sie wirken aber mittelbar, indem Gerichte, die ja selbst unmittelbar gebunden sind, die Generalklauseln des Zivilrechts im Licht der Grundrechte auslegen. Das Grundgesetz ist eben nicht nur die Verfassung des Staates, sondern eine Wertordnung, die in die gesamte Rechtsordnung ausstrahlt.
 
 # Organisation der Verwaltung
 
-Wer ist "der Staat" eigentlich, wenn wir von Verwaltung sprechen?
-
-## Öffentliches Recht vs. Privatrecht
-
-Die Verwaltung kann in zwei "Uniformen" auftreten:
-
-1.  **Hoheitlich (Öffentliches Recht):** Der Staat tritt mit Befehlsgewalt auf (z.B. Steuerbescheid: "Du musst zahlen!").
-
-2.  **Privatrechtlich:** Der Staat agiert wie ein normaler Geschäftspartner (z.B. Mieten von Büroräumen).
+Wer ist eigentlich „der Staat", wenn wir von Verwaltung sprechen?
 
 ::: {.flip-card}
 #### Sonderrechtstheorie
-Eine Norm ist öffentlich-rechtlich, wenn sie ausschließlich einen *Träger öffentlicher Gewalt* in seiner Funktion als solchen berechtigt oder verpflichtet.
+Eine Norm gehört zum öffentlichen Recht, wenn sie **ausschließlich** einen Träger öffentlicher Gewalt in dieser Eigenschaft berechtigt oder verpflichtet. Das Privatrecht wendet sich dagegen an beliebige Rechtssubjekte. Entscheidend ist nicht, wer handelt, sondern an wen sich die Norm richtet.
 :::
 
-## Der Verwaltungsaufbau
+Die Verwaltung kann in zwei Rollen auftreten. **Hoheitlich** handelt sie, wenn sie mit Befehlsgewalt auftritt, etwa durch einen Steuerbescheid. **Privatrechtlich** handelt sie, wenn sie wie ein gewöhnlicher Geschäftspartner auftritt, etwa beim Anmieten von Büroräumen. Nur im ersten Fall ergeht ein Verwaltungsakt, und nur dort ist der Verwaltungsrechtsweg eröffnet.
 
-Der deutsche Verwaltungsapparat ist komplex gegliedert. Wir unterscheiden vor allem zwischen **unmittelbarer** und **mittelbarer** Verwaltung. Die folgende Übersicht zeigt die verschiedenen Organisationsformen im Detail:
+## Unmittelbare und mittelbare Verwaltung
 
 | Form | Erklärung | Beispiele |
-| :--- | :--- | :--- |
-| **Unmittelbar** | Der Staat handelt durch eigene Behörden selbst. | Finanzamt, Polizei, Bundeswehr |
-| **Mittelbar** | Der Staat überträgt Aufgaben an rechtlich selbstständige Einheiten. | Gemeinden, THWS, TÜV |
+|---|---|---|
+| **Unmittelbar** | Der Staat handelt durch eigene, rechtlich unselbständige Behörden | Finanzamt, Polizei, Ministerien |
+| **Mittelbar** | Aufgaben sind auf rechtlich selbständige Träger übertragen | Gemeinden, Hochschulen, Sozialversicherungsträger |
 
-Innerhalb der mittelbaren Verwaltung gibt es spannende Konstruktionen:
--   **Körperschaften:** Haben Mitglieder (z.B. die Einwohner einer Gemeinde, die Studierenden der THWS).
--   **Anstalten:** Haben Nutzer (z.B. der Bayerische Rundfunk).
--   **Beliehene:** Private, die für einen Moment "Staat spielen" dürfen (z.B. der Schornsteinfeger bei der Brandstättenschau).
+Innerhalb der mittelbaren Verwaltung unterscheidet man nach dem Substrat des Trägers:
 
-# Ein Instrument, dass Sie kennen sollten: Der Verwaltungsakt (VA)
+- **Körperschaften** des öffentlichen Rechts haben **Mitglieder**, etwa die Einwohnerinnen einer Gemeinde oder die Studierenden und Lehrenden einer Hochschule.
+- **Anstalten** des öffentlichen Rechts haben **Benutzer** und einen Bestand an sachlichen und personellen Mitteln, etwa der Bayerische Rundfunk.
+- **Stiftungen** des öffentlichen Rechts haben ein gewidmetes **Vermögen**.
+- **Beliehene** sind Private, denen hoheitliche Befugnisse im eigenen Namen übertragen wurden, etwa der bevollmächtigte Bezirksschornsteinfeger bei der Feuerstättenschau oder der TÜV bei der Hauptuntersuchung.
 
-Der Verwaltungsakt (VA) ist das zentrale Handlungsinstrument von Behörden im Verhältnis zu den Bürger/-innen. Mit einem VA regelt die Behörde einen Einzelfall mit unmittelbarer Rechtswirkung nach außen. Ob eine Maßnahme ein VA ist, entscheidet sich entlang der sechs Merkmale des [§ 35 VwVfG](https://www.gesetze-im-internet.de/vwvfg/__35.html){target="_blank"}:
+Die Beleihung ist für Ihren Studiengang besonders interessant: Hier handelt ein Privater mit hoheitlicher Gewalt und ist deshalb selbst unmittelbar grundrechtsgebunden. Wer darüber nachdenkt, welche staatlichen Aufgaben an private Plattformbetreiber ausgelagert werden, landet schnell bei dieser Figur.
 
-<iframe src="widgets/kapitel-09/widget-va-checker.html" 
+::: {.widget}
+<iframe src="widgets/kapitel-09/widget-verwaltungsaufbau.html"
         width="100%" height="520px" frameborder="0"
-        title="Checkliste: Die 6 Merkmale des Verwaltungsakts">
+        title="Interaktive Übersicht zum Aufbau der Verwaltung">
 </iframe>
-
-::: {.details}
-#### Die sechs Merkmale des VA ([§ 35 VwVfG](https://www.gesetze-im-internet.de/vwvfg/__35.html){target="_blank"}) im Detail
-Ein VA liegt vor bei:
-
-1.  **Hoheitlicher Maßnahme:** Handeln einer Behörde in Ausübung ihrer öffentlichen Gewalt.
-
-2.  **Behörde:** Jede Stelle, die Verwaltungsaufgaben wahrnimmt.
-
-3.  **Regelung:** Es muss eine Rechtsfolge gesetzt werden (ein reiner Rat ist kein VA).
-
-4.  **Einzelfall:** Konkret-individuell (z.B. "Herr Meier, reißen Sie Ihre Mauer ab!").
-
-5.  **Öffentliches Recht:** Die Ermächtigung muss dem öffentlichen Recht angehören.
-
-6.  **Außenwirkung:** Die Wirkung muss gegenüber einer Person außerhalb der Verwaltung eintreten.
 :::
+
+# Der Verwaltungsakt
+
+Der Verwaltungsakt ist das zentrale Handlungsinstrument der Behörde gegenüber Bürgerinnen und Bürgern. [§ 35 Satz 1 VwVfG](https://www.gesetze-im-internet.de/vwvfg/__35.html){target="_blank"} definiert ihn:
+
+> „Verwaltungsakt ist jede Verfügung, Entscheidung oder andere hoheitliche Maßnahme, die eine Behörde zur Regelung eines Einzelfalls auf dem Gebiet des öffentlichen Rechts trifft und die auf unmittelbare Rechtswirkung nach außen gerichtet ist."
+
+Das ist eine **Legaldefinition**, wie Sie sie aus Einheit 3 kennen, und sie zerfällt in sechs Merkmale, die Sie wie eine Checkliste abarbeiten.
+
+::: {.widget}
+<iframe src="widgets/kapitel-09/widget-va-checker.html"
+        width="100%" height="520px" frameborder="0"
+        title="Interaktive Checkliste der sechs Merkmale des Verwaltungsakts">
+</iframe>
+:::
+
+| Nr. | Merkmal | Worauf Sie achten |
+|---|---|---|
+| 1 | **Hoheitliche Maßnahme** | Einseitiges Handeln mit Befehlsgewalt, nicht Vertrag |
+| 2 | **Behörde** | Jede Stelle, die Aufgaben der öffentlichen Verwaltung wahrnimmt, auch Beliehene |
+| 3 | **Regelung** | Es wird eine Rechtsfolge gesetzt; bloße Auskunft, Hinweis oder Warnung genügt nicht |
+| 4 | **Einzelfall** | Konkret-individuell; abstrakt-generell wäre eine Rechtsnorm |
+| 5 | **Öffentliches Recht** | Ermittelt über die Sonderrechtstheorie |
+| 6 | **Außenwirkung** | Wirkung gegenüber einer Person außerhalb der Verwaltung, nicht bloß innerdienstlich |
+
+Merkmal 4 verlangt eine Präzisierung. Nach [§ 35 Satz 2 VwVfG](https://www.gesetze-im-internet.de/vwvfg/__35.html){target="_blank"} ist auch die **Allgemeinverfügung** ein Verwaltungsakt: eine Regelung, die sich „an einen nach allgemeinen Merkmalen bestimmten oder bestimmbaren Personenkreis richtet oder die öffentlich-rechtliche Eigenschaft einer Sache oder ihre Benutzung durch die Allgemeinheit betrifft". Ein Verkehrsschild ist deshalb kein Gesetz, sondern ein Verwaltungsakt in Gestalt einer Allgemeinverfügung: konkret bezüglich der Situation, allgemein bezüglich der Adressaten.
 
 ::: {.quick-check}
 Ist ein Verkehrsschild ein Verwaltungsakt?
 
-- Nein, das ist ein Gesetz.
-- **Ja, es ist eine Allgemeinverfügung (ein Spezialfall des VA für einen großen Personenkreis, vgl. [§ 35 S. 2 VwVfG](https://www.gesetze-im-internet.de/vwvfg/__35.html){target="_blank"}).**
-- Nein, das ist nur eine Information.
+- Nein, es ist eine Rechtsnorm, weil es für unbestimmt viele Personen gilt
+- **Ja, als Allgemeinverfügung nach § 35 Satz 2 VwVfG**
+- Nein, es ist eine bloße Information ohne Regelungswirkung
+- Ja, aber nur gegenüber der Person, die es zuerst passiert
 :::
 
-## Ermessen und Spielräume
+# Spielräume: unbestimmter Rechtsbegriff und Ermessen
 
-Nicht immer sagt das Gesetz exakt voraus, was die Behörde tun muss.
+Hier liegt eine der wichtigsten Unterscheidungen des Verwaltungsrechts. Beide Begriffe beschreiben Spielräume, aber sie sitzen an **verschiedenen Stellen der Norm** und werden **unterschiedlich kontrolliert**.
 
--   **Gebundene Entscheidung:** "Wenn A, dann muss die Behörde B tun." (z.B. BAföG bewilligen bei Erfüllung der Kriterien).
+| | Unbestimmter Rechtsbegriff | Ermessen |
+|---|---|---|
+| **Wo in der Norm?** | **Tatbestandsseite** (Wenn-Seite) | **Rechtsfolgenseite** (Dann-Seite) |
+| **Typische Formulierung** | „bei Gefahr", „aus wichtigem Grund", „zuverlässig" | „kann", „darf", „ist befugt" |
+| **Gerichtliche Kontrolle** | Grundsätzlich **voll** überprüfbar | Nur auf **Ermessensfehler** |
+| **Begründung** | Es gibt nur eine richtige Auslegung | Mehrere Entscheidungen sind rechtmäßig |
+| **Ausnahme** | Beurteilungsspielraum, etwa bei Prüfungsbewertungen | Ermessensreduzierung auf Null |
 
--   **Ermessen:** "Wenn A, dann kann die Behörde entscheiden, ob sie B oder C tut."
-    -   *Wichtig:* Das Gericht prüft hier nicht, ob die Entscheidung "schlau" war, sondern nur, ob sie rechtmäßig im Sinne von ermessensfehlerfrei war. Das heißt, ob die Behörde die Grenzen des Ermessens eingehalten hat. Dass bedeutet, dass Bürger-innen Behördenentscheidungen, die auf Ermessen beruhen, nicht nur mit dem Argument angreifen können, dass eine andere Entscheidung sinnvoller oder rationaler wäre.
+Sie erkennen die Verbindung zu Einheit 3: Der unbestimmte Rechtsbegriff ist nichts anderes als ein **normatives Tatbestandsmerkmal**. Das Gericht kann ihn voll nachprüfen, weil es für die Auslegung einer Norm zuständig ist und weil es nach herrschender Auffassung nur eine richtige Auslegung gibt.
 
-# Rechtsschutz: Wie wehrt man sich?
+Beim Ermessen ist das anders. Hier hat der Gesetzgeber der Behörde bewusst einen Entscheidungsspielraum eröffnet, und das Gericht darf diese Entscheidung nicht durch eine eigene ersetzen.
 
-Gegen staatliches Handeln ist man nicht machtlos. [Art. 19 Abs. 4 GG](https://www.gesetze-im-internet.de/gg/art_19.html){target="_blank"} garantiert immer den Rechtsweg.
+## Die Arten des Ermessens
 
-## Der Widerspruch: Die zweite Chance
+- **Entschließungsermessen:** Wird die Behörde überhaupt tätig?
+- **Auswahlermessen:** Welche Maßnahme wählt sie, und gegen wen richtet sie sich?
 
-Bevor man vor Gericht zieht, gibt es oft das **Widerspruchsverfahren** ([§ 68 VwGO](https://www.gesetze-im-internet.de/vwgo/__68.html){target="_blank"}). Man gibt der Behörde einen Monat Zeit, die eigene Entscheidung noch einmal zu überdenken (Selbstkontrolle).
+[§ 40 VwVfG](https://www.gesetze-im-internet.de/vwvfg/__40.html){target="_blank"} setzt die Grenzen: Die Behörde hat ihr Ermessen „entsprechend dem Zweck der Ermächtigung auszuüben und die gesetzlichen Grenzen des Ermessens einzuhalten".
 
-## Klagearten vor dem Verwaltungsgericht
+## Die Ermessensfehler
 
-Je nachdem, was Sie erreichen wollen, wählen Sie das passende Werkzeug. Zwei besonders wichtige Klagearten betreffen Situationen, in denen Sie mit einem Verwaltungsakt nicht einverstanden sind oder die Behörde etwas in Form eines VA tun soll, was sie bisher abgelehnt hat.
+[§ 114 Satz 1 VwGO](https://www.gesetze-im-internet.de/vwgo/__114.html){target="_blank"} beschränkt die gerichtliche Prüfung darauf, ob „die gesetzlichen Grenzen des Ermessens überschritten sind oder von dem Ermessen in einer dem Zweck der Ermächtigung nicht entsprechenden Weise Gebrauch gemacht ist". Daraus hat die Praxis vier Fehlertypen entwickelt:
+
+1. **Ermessensausfall** (Ermessensnichtgebrauch): Die Behörde erkennt gar nicht, dass sie Ermessen hat, und hält sich für gebunden.
+2. **Ermessensunterschreitung:** Sie schöpft ihren Spielraum nicht aus, etwa indem sie einen in Betracht kommenden Adressaten von vornherein ausblendet.
+3. **Ermessensüberschreitung:** Sie wählt eine Rechtsfolge, die außerhalb des gesetzlichen Rahmens liegt.
+4. **Ermessensfehlgebrauch:** Sie wählt eine an sich zulässige Rechtsfolge, stützt sich dabei aber auf sachfremde Erwägungen oder übergeht wesentliche Belange.
+
+Ein wichtiger Sonderfall ist die **Ermessensreduzierung auf Null**: Wenn alle Entscheidungen außer einer rechtswidrig oder unverhältnismäßig wären, bleibt der Behörde kein Spielraum mehr, und aus dem „kann" wird faktisch ein „muss".
+
+**Was das Gericht nicht prüft.** Das Verwaltungsgericht fragt nicht, ob die Entscheidung klug oder zweckmäßig war, sondern nur, ob sie rechtmäßig ist. Das Argument, eine andere Entscheidung wäre sinnvoller gewesen, trägt vor Gericht nicht. Die **Zweckmäßigkeit** wird nur im Widerspruchsverfahren geprüft, dazu sogleich.
+
+# Rechtsschutz: wie man sich wehrt
+
+Gegen staatliches Handeln ist niemand machtlos. [Art. 19 Abs. 4 GG](https://www.gesetze-im-internet.de/gg/art_19.html){target="_blank"} garantiert: Wird jemand durch die öffentliche Gewalt in seinen Rechten verletzt, steht ihm der Rechtsweg offen. Diese Rechtsweggarantie ist eine der zentralen Errungenschaften des Grundgesetzes.
+
+## Das Widerspruchsverfahren und die bayerische Besonderheit
+
+Nach [§ 68 Abs. 1 Satz 1 VwGO](https://www.gesetze-im-internet.de/vwgo/__68.html){target="_blank"} sind vor Erhebung der Anfechtungsklage „Rechtmäßigkeit **und Zweckmäßigkeit** des Verwaltungsakts in einem Vorverfahren nachzuprüfen". Hier liegt der eigentliche Mehrwert: Das Widerspruchsverfahren prüft mehr als das Gericht, nämlich auch die Zweckmäßigkeit.
+
+Die Frist bindet allerdings **Sie**, nicht die Behörde: Nach [§ 70 Abs. 1 VwGO](https://www.gesetze-im-internet.de/vwgo/__70.html){target="_blank"} ist der Widerspruch „innerhalb eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist", zu erheben. Wer die Frist versäumt, verliert in der Regel den Rechtsschutz.
+
+**Achtung, bayerische Besonderheit.** § 68 Abs. 1 Satz 2 VwGO erlaubt dem Gesetzgeber, auf das Vorverfahren zu verzichten. Bayern hat davon 2007 weitreichend Gebrauch gemacht: Das Widerspruchsverfahren ist grundsätzlich **abgeschafft** und nur in bestimmten, gesetzlich aufgezählten Bereichen noch **fakultativ**, geregelt in Art. 12 des Bayerischen Gesetzes zur Ausführung der Verwaltungsgerichtsordnung. Die verbreitete Faustregel „erst Widerspruch, dann Klage" ist in Bayern also im Regelfall **falsch**. Prüfen Sie immer das Landesrecht, bevor Sie einen Verfahrensweg behaupten. Im Hochschulbereich allerdings findet das Widerspruchsverfahren auch in Bayern weiterhin regelmäßig Anwendung.
+
+## Die Klagearten
+
+Welche Klage statthaft ist, richtet sich danach, **was Sie erreichen wollen**, und nicht danach, worüber Sie sich ärgern.
 
 ::: {.flip-card}
 #### Anfechtungsklage
-Ziel: Die Aufhebung eines belastenden VA (z.B. das Bußgeld soll weg).
+Ziel ist die **Aufhebung** eines belastenden Verwaltungsakts. Beispiel: Das Grillverbot oder der Gebührenbescheid soll weg. Statthaft nur gegen einen Verwaltungsakt.
 :::
 
 ::: {.flip-card}
 #### Verpflichtungsklage
-Ziel: Die Behörde soll einen begünstigenden VA erlassen, den sie bisher abgelehnt hat (z.B. "Ich will meine Baugenehmigung!").
+Ziel ist der **Erlass** eines begünstigenden Verwaltungsakts, den die Behörde abgelehnt oder unterlassen hat. Beispiel: Die Baugenehmigung soll erteilt werden. Ebenfalls auf einen Verwaltungsakt gerichtet.
 :::
 
-Aber auch, wenn die Behörde nicht in Form eines VA handelt oder handeln soll, stehen Sie nie ohne Rechtsschutz da. Es gibt auch für oder gegen andere Handlungsformen des Staates entsprechende Klagearten wie etwa die allgemeine Leistungsklage.
+Nicht jedes Verwaltungshandeln ist ein Verwaltungsakt, und deshalb gibt es weitere Klagearten. Die **allgemeine Leistungsklage** zielt auf ein schlichtes Tun oder Unterlassen ohne Verwaltungsaktqualität, etwa den Widerruf einer behördlichen Äußerung. Die **Feststellungsklage** klärt das Bestehen oder Nichtbestehen eines Rechtsverhältnisses. Für den einstweiligen Rechtsschutz gibt es eigene Verfahren, weil ein Klageverfahren oft zu lange dauert.
+
+::: {.widget}
+<iframe src="widgets/kapitel-09/widget-klagearten-navigator.html"
+        width="100%" height="520px" frameborder="0"
+        title="Interaktiver Navigator zur Bestimmung der statthaften Klageart">
+</iframe>
+:::
 
 # Übung zur Anwendung
 
-Stellen Sie sich vor, das Ordnungsamt verbietet Ihnen per Bescheid das Grillen auf Ihrem Balkon, weil der Rauch die Nachbarn belästigt.
-
 ::: {.case-study}
-#### Der Grill-Fall
+#### Fall: Das Grillverbot
+Das Ordnungsamt der Stadt W untersagt Ihnen mit schriftlichem Bescheid das Grillen auf Ihrem Balkon, weil der Rauch die Nachbarn erheblich belästige. In der Ermächtigungsgrundlage heißt es: „Die zuständige Behörde **kann** die erforderlichen Maßnahmen treffen, um eine Gefahr abzuwehren." Der Bescheid enthält keinerlei Begründung dazu, warum ein vollständiges Verbot und nicht etwa eine zeitliche Beschränkung gewählt wurde.
+
+**Aufgaben:**
+
 1. Handelt es sich um einen Verwaltungsakt?
-2. Welchen Rechtsschutz haben Sie?
+2. Welcher Spielraum steht der Behörde zu, und liegt ein Fehler vor?
+3. Welchen Rechtsschutz haben Sie, wenn Sie in Bayern wohnen?
 
 ::: {.solution}
-1. Ja: Es ist eine hoheitliche Maßnahme einer Behörde zur Regelung eines Einzelfalls (Ihr Balkon!) auf dem Gebiet des öffentlichen Rechts mit Außenwirkung.
-2. Sie müssen zunächst **Widerspruch** einlegen. Bleibt dieser erfolglos, ist die **Anfechtungsklage** das richtige Mittel, um das Verbot aufzuheben.
+**Lösung:**
+
+**1. Verwaltungsakt.** Alle sechs Merkmale des § 35 Satz 1 VwVfG liegen vor. Das Ordnungsamt ist eine **Behörde**, der Bescheid ist eine einseitige **hoheitliche Maßnahme**, er setzt mit dem Verbot eine **Regelung**, betrifft mit Ihrem Balkon einen **Einzelfall** konkret-individuell, stützt sich auf eine Norm des **öffentlichen Rechts**, die ausschließlich Hoheitsträger ermächtigt, und wirkt Ihnen gegenüber **nach außen**.
+
+**2. Spielraum und Fehler.** Hier treffen beide Figuren aufeinander, und zwar sauber getrennt:
+
+Auf der **Tatbestandsseite** steht mit der „Gefahr" ein **unbestimmter Rechtsbegriff**. Ob eine Gefahr vorliegt, ist gerichtlich **voll** überprüfbar. Ob Grillrauch eine Gefahr für die öffentliche Sicherheit darstellt oder nur eine Unannehmlichkeit, kann das Gericht selbst entscheiden.
+
+Auf der **Rechtsfolgenseite** steht mit „kann" das **Ermessen**. Die Behörde hat Entschließungsermessen (ob sie überhaupt einschreitet) und Auswahlermessen (welche Maßnahme sie wählt).
+
+Der Bescheid ist voraussichtlich **ermessensfehlerhaft**. Ein vollständiges Verbot ist die schärfste denkbare Maßnahme; mildere Mittel wie eine zeitliche oder häufigkeitsbezogene Beschränkung liegen auf der Hand. Dass die Behörde diese nicht einmal erwägt, deutet auf **Ermessensunterschreitung** oder **Ermessensfehlgebrauch** hin, weil wesentliche Belange nicht einbezogen wurden. Das Fehlen jeder Begründung verstärkt diesen Befund.
+
+**3. Rechtsschutz in Bayern.** Statthaft ist die **Anfechtungsklage**, denn Ihr Ziel ist die Aufhebung eines belastenden Verwaltungsakts. Ein Widerspruchsverfahren müssen Sie in Bayern im Regelfall **nicht** durchlaufen, weil das Vorverfahren dort grundsätzlich abgeschafft und nur in bestimmten Bereichen fakultativ ist. Prüfen Sie dennoch stets die Rechtsbehelfsbelehrung des Bescheids und das einschlägige Landesrecht.
+
+**Vorsicht bei der Argumentation:** Vor Gericht hilft Ihnen das Argument nicht, eine zeitliche Beschränkung wäre „sinnvoller" gewesen. Das wäre eine Frage der Zweckmäßigkeit, die § 114 Satz 1 VwGO dem Gericht gerade entzieht. Sie müssen vortragen, dass die Behörde ihr Ermessen **fehlerhaft** ausgeübt hat, etwa weil sie mildere Mittel nicht erwogen hat.
 :::
 :::
 
-# Checkliste
+# Abrufteil: Glossar und Selbstkontrolle
 
-- [ ] Können Sie den Unterschied zwischen Vorrang und Vorbehalt des Gesetzes erklären?
-- [ ] Wissen Sie, was eine Körperschaft von einer Anstalt unterscheidet?
-- [ ] Können Sie die 6 Merkmale des Verwaltungsakts auf einen Fall anwenden und so erkennen, ob ein VA vorliegt?
-- [ ] Wissen Sie, wann man eine Anfechtungs- und wann eine Verpflichtungsklage erhebt?
+| Begriff | Kurzerklärung |
+|---|---|
+| Vorrang des Gesetzes | Kein Handeln gegen das Gesetz |
+| Vorbehalt des Gesetzes | Kein Eingriff ohne gesetzliche Ermächtigungsgrundlage |
+| Verwaltungsprivatrecht | Grundrechtsbindung auch bei privatrechtlicher Form |
+| Mittelbare Drittwirkung | Grundrechte wirken zwischen Privaten über Generalklauseln |
+| Körperschaft / Anstalt / Stiftung | Mitglieder / Benutzer / gewidmetes Vermögen |
+| Beliehener | Privater mit eigenen hoheitlichen Befugnissen |
+| Verwaltungsakt | § 35 Satz 1 VwVfG, sechs Merkmale |
+| Allgemeinverfügung | § 35 Satz 2 VwVfG, konkret-generell |
+| Unbestimmter Rechtsbegriff | Tatbestandsseite, voll überprüfbar |
+| Ermessen | Rechtsfolgenseite, nur Fehlerkontrolle, § 40 VwVfG, § 114 VwGO |
+| Ermessensausfall | Behörde erkennt ihren Spielraum nicht |
+| Ermessensreduzierung auf Null | Nur eine Entscheidung bleibt rechtmäßig |
+| Rechtsweggarantie | Art. 19 Abs. 4 GG |
+| Anfechtungsklage | Aufhebung eines belastenden Verwaltungsakts |
+| Verpflichtungsklage | Erlass eines abgelehnten begünstigenden Verwaltungsakts |
 
-Denken Sie daran: Die Verwaltung ist das "Interface" des Staates für den Bürger. Das Verwaltungsrecht sorgt dafür, dass dieses Interface fair und transparent funktioniert und sichert so eine verlässliche UX. Bis zur nächsten Einheit!
+## Selbstkontrolle
+
+Schriftlich, ohne nachzuschlagen. Frage 1 greift auf Einheit 3 zurück.
+
+1. Welche Figur aus Einheit 3 entspricht dem unbestimmten Rechtsbegriff, und warum folgt daraus, dass Gerichte ihn voll überprüfen dürfen?
+2. Eine Behörde schreibt in den Bescheid: „Nach der Vorschrift bleibt uns keine Wahl." Tatsächlich lautet die Norm „kann". Welcher Fehler liegt vor?
+3. Warum ist das Argument „eine mildere Maßnahme wäre vernünftiger gewesen" vor dem Verwaltungsgericht unbrauchbar, im Widerspruchsverfahren aber möglicherweise erfolgreich?
+
+::: {.callout-note collapse="true" title="Vergleichsantworten"}
+**Zu 1.** Es entspricht dem **normativen Tatbestandsmerkmal**. Beide verlangen eine rechtliche Wertung innerhalb des Wortlauts, und beide sitzen auf der Tatbestandsseite. Daraus folgt die volle gerichtliche Kontrolle: Die Auslegung einer Norm ist Rechtsanwendung, und dafür sind Gerichte zuständig. Nach herrschender Auffassung gibt es dabei nur eine richtige Auslegung. Nur ausnahmsweise wird der Behörde ein Beurteilungsspielraum zugebilligt, etwa bei Prüfungsbewertungen oder prognostischen Entscheidungen.
+
+**Zu 2.** Ein **Ermessensausfall**, auch Ermessensnichtgebrauch genannt. Die Behörde erkennt nicht, dass ihr überhaupt ein Spielraum eröffnet ist, und hält sich für gebunden. Der Bescheid ist deshalb rechtswidrig, und zwar unabhängig davon, ob das Ergebnis bei ordnungsgemäßer Ermessensausübung dasselbe gewesen wäre. Der Fehler liegt im Vorgang, nicht im Ergebnis.
+
+**Zu 3.** Weil das Gericht nach § 114 Satz 1 VwGO nur die **Rechtmäßigkeit** prüft, nicht die Zweckmäßigkeit. Es darf die Entscheidung der Behörde nicht durch eine eigene ersetzen. Das Widerspruchsverfahren geht nach § 68 Abs. 1 Satz 1 VwGO weiter: Dort werden Rechtmäßigkeit **und Zweckmäßigkeit** geprüft, weil die Behörde ihre eigene Entscheidung noch einmal vollständig überdenken darf. Wo es ein Vorverfahren gibt, ist das Zweckmäßigkeitsargument also am richtigen Ort. In Bayern fehlt diese Stufe allerdings meistens.
+:::
+
+Die Verwaltung ist das Interface des Staates für die Bürgerinnen und Bürger. Das Verwaltungsrecht sorgt dafür, dass dieses Interface berechenbar, überprüfbar und fair funktioniert. In der nächsten Einheit verlassen wir die Institutionen und werden konkret: Es geht ins Zivilrecht und damit zu dem Rechtsgebiet, in dem Sie täglich ohne jede Behörde Rechte und Pflichten begründen.
