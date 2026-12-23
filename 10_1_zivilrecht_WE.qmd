@@ -212,7 +212,9 @@ Wann schuldet der Anfechtende **keinen** Vertrauensschaden?
 - Nur wenn der Gegner ebenfalls geirrt hat
 :::
 
-# Abrufteil: Glossar und Selbstkontrolle
+# Glossar und Selbstkontrolle
+
+## Glossar
 
 | Begriff | Kurzerklärung |
 |---|---|

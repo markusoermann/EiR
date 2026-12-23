@@ -206,7 +206,9 @@ Die Europäische Kommission plant eine Verordnung über ein einheitliches EU-Abi
 :::
 :::
 
-# Abrufteil: Glossar und Selbstkontrolle
+# Glossar und Selbstkontrolle
+
+## Glossar
 
 | Begriff | Kurzerklärung |
 |---|---|

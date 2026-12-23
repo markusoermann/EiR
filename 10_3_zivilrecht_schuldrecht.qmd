@@ -215,7 +215,9 @@ Welcher Maßstab gilt für Fahrlässigkeit nach § 276 Abs. 2 BGB?
 - Der Maßstab, den die Parteien im Vertrag festlegen
 :::
 
-# Abrufteil: Glossar und Selbstkontrolle
+# Glossar und Selbstkontrolle
+
+## Glossar
 
 | Begriff | Kurzerklärung |
 |---|---|

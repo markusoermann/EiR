@@ -112,6 +112,8 @@ Daraus folgt eine Lehre, die über das Beispiel hinausreicht: **Auslegung ist Er
 
 # Wenn die Methoden sich widersprechen
 
+## Vorzugsregeln statt Rangfolge
+
 Die Lehrbuchdarstellung erweckt den Eindruck, die vier Methoden führten gemeinsam zu einem Ergebnis. In schwierigen Fällen tun sie das gerade nicht, und dann beginnt die eigentliche juristische Arbeit.
 
 Es gibt **keine verbindliche Rangfolge** der Methoden. Was es gibt, sind anerkannte Vorzugsregeln:
@@ -163,6 +165,8 @@ Mit dem folgenden Navigator können Sie Schritt für Schritt entscheiden, welche
 
 # Rechtsdogmatik und Prüfungsschemata
 
+## Rechtsdogmatik und herrschende Meinung
+
 Warum wird überhaupt gestritten, wenn es doch Methoden gibt? Weil die Methoden Begründungswege eröffnen, nicht Ergebnisse vorgeben. Die **Rechtsdogmatik** ist der Versuch, die Fülle der Normen und Entscheidungen in ein möglichst widerspruchsfreies System zu bringen. Dabei bildet sich zu vielen Fragen eine **herrschende Meinung** heraus, der die Mehrheit der Literatur und vor allem die obersten Gerichte folgen.
 
 Behalten Sie dabei im Blick, was Sie aus Einheit 3 wissen: Die herrschende Meinung ist keine Rechtsquelle. Sie ist ein gut begründeter überwiegender Konsens, und sie kann sich ändern. Wer sie zitiert, hat nicht argumentiert, sondern auf eine Argumentation verwiesen.
@@ -178,9 +182,9 @@ Wenn die Methoden auseinanderlaufen, bilden sich Meinungen, und irgendwann stehe
 
 Der häufigste Fehler von Juristen bei der Begutachtung eines Falls ist, den Streit vorzuführen, ohne ihn zu entscheiden. Der zweithäufigste ist, ihn zu entscheiden, ohne ihn zu benötigen. Zu prüfen ist deshalb immer zuerst, ob es auf den Streit im konkreten Fall überhaupt ankommt.
 
-Was Sie dagegen **nicht** brauchen, ist eine originelle eigene Position. Vertretbarkeit ist der Maßstab, nicht Richtigkeit. Und wenn Sie ein Gutachten Ihrer Rechtsabteilung oder einer beauftragten Kanzlei lesen, sollte sich dieses jeweils auf die herrschende Meinung stützen. Das klingt relativistisch, ist es aber nicht: Eine Begründung, die den Wortlaut überschreitet oder die Systematik zerstört, ist eben nicht vertretbar. Und ein Ergebnis eines Gutachtens, dass sich nur auf Mindermeinungen stützt, hat kaum Aussicht auf realen Erfolg, wenn es zur Entscheidung kommt.
+Was Sie dagegen **nicht** brauchen, ist eine originelle eigene Position. Vertretbarkeit ist der Maßstab, nicht Richtigkeit. Und wenn Sie ein Gutachten Ihrer Rechtsabteilung oder einer beauftragten Kanzlei lesen, sollte sich dieses jeweils auf die herrschende Meinung stützen. Das klingt relativistisch, ist es aber nicht: Eine Begründung, die den Wortlaut überschreitet oder die Systematik zerstört, ist eben nicht vertretbar. Und ein Ergebnis eines Gutachtens, das sich nur auf Mindermeinungen stützt, hat kaum Aussicht auf realen Erfolg, wenn es zur Entscheidung kommt.
 
-Aus der Dogmatik entstehen **Prüfungsschemata**: feststehende Reihenfolgen, in denen ein Anspruch, eien Rechtmäßigkeitsfrage oder ein Straftatbestand abgearbeitet wird. Sie sind die wiederverwendbaren Routinen der Juristerei. Sie ersparen es Jurstinnen, bei jedem Fall neu zu überlegen, in welcher Reihenfolge zu prüfen ist, und sie verhindern, dass Prüfungspunkte übersehen werden. Was sie nicht leisten: die Wertung an der entscheidenden Stelle.
+Aus der Dogmatik entstehen **Prüfungsschemata**: feststehende Reihenfolgen, in denen ein Anspruch, eine Rechtmäßigkeitsfrage oder ein Straftatbestand abgearbeitet wird. Sie sind die wiederverwendbaren Routinen der Juristerei. Sie ersparen es Juristinnen, bei jedem Fall neu zu überlegen, in welcher Reihenfolge zu prüfen ist, und sie verhindern, dass Prüfungspunkte übersehen werden. Was sie nicht leisten: die Wertung an der entscheidenden Stelle.
 
 # Recherche: wo die Antworten liegen
 
@@ -224,7 +228,9 @@ Die Leiterin eines Internats bestellt schriftlich „25 Gros Rollen Toilettenpap
 
 Sie wissen jetzt, wie man die Beduetung einer einzelnen Norm erschließt. In der nächsten Einheit geht es um das große Ganze: Welche Norm setzt sich durch, wenn zwei einander widersprechen? Die **Normenhierarchie** beantwortet diese Frage, und sie erklärt zugleich, warum die unionsrechtskonforme Auslegung überhaupt verlangt werden kann.
 
-# Abrufteil: Glossar und Selbstkontrolle
+# Glossar und Selbstkontrolle
+
+## Glossar
 
 | Begriff | Kurzerklärung |
 |---|---|

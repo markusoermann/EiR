@@ -98,6 +98,8 @@ Verwechseln Sie die beiden Zeilen nicht. Die Dispositionsmaxime betrifft die Fra
 
 # Der Aufbau der Gerichtsbarkeit in Deutschland
 
+## Die fünf Fachgerichtsbarkeiten
+
 Anders als in den Vereinigten Staaten, wo ein Supreme Court über allem thront, setzt Deutschland auf Spezialisierung. [Art. 95 Abs. 1 GG](https://www.gesetze-im-internet.de/gg/art_95.html){target="_blank"} errichtet fünf oberste Gerichtshöfe des Bundes, und jede Fachgerichtsbarkeit hat ihren eigenen Instanzenzug.
 
 ::: {.widget}
@@ -143,6 +145,8 @@ Die reine **Rechtsinstanz**. Geprüft wird nur, ob das Urteil auf einem Rechtsfe
 Daraus folgt eine praktische Konsequenz, die Mandantschaften häufig überrascht: Wer in der Berufungsinstanz eine Zeugenaussage nicht angreift, kann das in der Revision nicht nachholen. **Tatsachen werden unten entschieden, Recht wird oben entschieden.** Wer das verwechselt, verliert den Fall nicht in der Sache, sondern am Verfahren.
 
 # Die Verfassungsgerichtsbarkeit
+
+## Stellung und Aufgabe des Bundesverfassungsgerichts
 
 Das **Bundesverfassungsgericht** in Karlsruhe ist nach [Art. 93 GG](https://www.gesetze-im-internet.de/gg/art_93.html){target="_blank"} ein allen übrigen Verfassungsorganen gegenüber selbständiger und unabhängiger Gerichtshof des Bundes. Es gliedert sich in zwei Senate mit je acht Richterinnen und Richtern, die je zur Hälfte von Bundestag und Bundesrat gewählt werden. Die Amtszeit beträgt zwölf Jahre, eine Wiederwahl ist ausgeschlossen. Dieser Ausschluss ist kein Detail: Wer nicht wiedergewählt werden kann, muss niemandem gefallen.
 
@@ -219,7 +223,9 @@ Ordnen Sie jeden Sachverhalt der zuständigen Gerichtsbarkeit und der ersten Ins
 :::
 :::
 
-# Abrufteil: Glossar und Selbstkontrolle
+# Glossar und Selbstkontrolle
+
+## Glossar
 
 | Begriff | Kurzerklärung |
 |---|---|

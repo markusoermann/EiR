@@ -197,7 +197,9 @@ Damit die Pyramide nicht einstürzt, wachen verschiedene Instanzen über ihre Gr
 
 Ein wichtiger Unterschied: Hält ein Fachgericht ein **Parlamentsgesetz** für verfassungswidrig, darf es nicht selbst entscheiden. Es muss das Verfahren aussetzen und dem Bundesverfassungsgericht vorlegen. Dieses **Verwerfungsmonopol** schützt die Entscheidung des Gesetzgebers davor, von jedem einzelnen Gericht beiseitegeschoben zu werden. Wie das organisatorisch abläuft, sehen wir in Einheit 8.
 
-# Abrufteil: Glossar und Selbstkontrolle
+# Glossar und Selbstkontrolle
+
+## Glossar
 
 | Begriff | Kurzerklärung |
 |---|---|

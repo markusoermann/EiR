@@ -269,7 +269,9 @@ Die Subsumtion funktioniert, solange wir uns über die Definitionen einig sind. 
 
 Wenn der Wortlaut allein nicht verrät, was gemeint ist, und wenn Jurist/-innen darüber streiten, wie eine Norm zu verstehen ist, verlassen wir die reine Logik und betreten das Feld der **Auslegung**. Das ist das Thema der nächsten Einheit.
 
-# Abrufteil: Glossar und Selbstkontrolle
+# Glossar und Selbstkontrolle
+
+## Glossar
 
 | Begriff | Kurzerklärung |
 |---|---|

@@ -81,6 +81,8 @@ Nach [Art. 1 Abs. 3 GG](https://www.gesetze-im-internet.de/gg/art_1.html){target
 
 Wer ist eigentlich „der Staat", wenn wir von Verwaltung sprechen?
 
+## Hoheitliches und privatrechtliches Handeln
+
 ::: {.flip-card}
 #### Sonderrechtstheorie
 Eine Norm gehört zum öffentlichen Recht, wenn sie **ausschließlich** einen Träger öffentlicher Gewalt in dieser Eigenschaft berechtigt oder verpflichtet. Das Privatrecht wendet sich dagegen an beliebige Rechtssubjekte. Entscheidend ist nicht, wer handelt, sondern an wen sich die Norm richtet.
@@ -248,7 +250,9 @@ Der Bescheid ist voraussichtlich **ermessensfehlerhaft**. Ein vollständiges Ver
 :::
 :::
 
-# Abrufteil: Glossar und Selbstkontrolle
+# Glossar und Selbstkontrolle
+
+## Glossar
 
 | Begriff | Kurzerklärung |
 |---|---|

@@ -261,7 +261,9 @@ Wer entscheidet am Ende des Ermittlungsverfahrens, ob Anklage erhoben wird?
 - Das Opfer durch Strafantrag
 :::
 
-# Abrufteil: Glossar und Selbstkontrolle
+# Glossar und Selbstkontrolle
+
+## Glossar
 
 | Begriff | Kurzerklärung |
 |---|---|
