@@ -173,7 +173,7 @@ Behalten Sie dabei im Blick, was Sie aus Einheit 3 wissen: Die herrschende Meinu
 
 ## Wie man einen Meinungsstreit darstellt
 
-Wenn die Methoden auseinanderlaufen, bilden sich Meinungen, und irgendwann stehen Sie bei einer Falllösung vor einem Streitstand. Dafür gibt es eine bewährte Reihenfolge:
+Wenn die Methoden auseinanderlaufen, bilden sich Meinungen, und irgendwann stehen Sie bei einer Falllösung bzw. dem Lesen eines Gutachtens vor einem Streitstand. Dafür gibt es eine bewährte Reihenfolge:
 
 1. **Problem benennen.** Ein Satz, der sagt, woran sich der Streit entzündet. Nicht „Hier ist strittig, ob § 90 BGB anwendbar ist", sondern „Fraglich ist, ob der Sachbegriff auch unkörperliche Gegenstände erfasst."
 2. **Ansichten darstellen**, jeweils mit ihrem tragenden Argument. Eine Ansicht ohne Begründung ist eine Behauptung und wertlos.
